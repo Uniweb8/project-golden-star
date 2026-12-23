@@ -56,6 +56,19 @@
     { "id": "WF-13", "stepNo": "Step 11–12", "phase": "Phase IV: Release", "title": "11.A Launch / 11.B Schedule & Multi-Platform Upload", "description": "Immediate publish or Indian peak-time scheduling across YouTube, X, Instagram & Facebook (pausing if 2FA/CAPTCHA appears)." },
     { "id": "WF-14", "stepNo": "Step 13–14", "phase": "Phase IV: Close", "title": "Everything Checkup & Portal Confirmation", "description": "Verify live uploads & zero copyright claims; record final confirmation in Master Hub Daily Register, History Logger & HANDOFF.md." }
   ],
+  "scoreRegister": [
+    {
+      "date": "2026-12-23",
+      "cycle": "Test Cycle (Day 1)",
+      "combinedScore": 5.1,
+      "youtubeScore": "Audit PDF",
+      "xScore": "7.0 / 10",
+      "igScore": "—",
+      "fbScore": "—",
+      "trend": "Baseline",
+      "remarks": "First live launch across all 4 platforms. X baseline 7/10; YouTube/Reels Audio, Safe Zone & Dark Cinematic overhaul locked under Article 26."
+    }
+  ],
   "dailyRegister": [
     {
       "date": "2026-12-23",
