@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<title>BharatLens 9:16 Centered Documentary Master — ISRO Gaganyaan Dec 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700;800&family=Noto+Sans+Devanagari:wght@700;800;900&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    width:1080px;height:1920px;overflow:hidden;
+    background:#0B1120;color:#F8FAFC;
+    font-family:'Poppins','Noto Sans Devanagari',sans-serif;
+    position:relative;
+  }
+
+  /* 20% Opacity Animated Documentary Space / Orbital Backdrop + Subtle Grid */
+  .doc-bg{position:absolute;inset:-40px;z-index:0;opacity:0.24;will-change:transform;}
+  .grid-bg{
+    position:absolute;inset:-60px;z-index:1;
+    background-image:
+      linear-gradient(rgba(56,189,248,.06) 1.5px,transparent 1.5px),
+      linear-gradient(90deg,rgba(56,189,248,.06) 1.5px,transparent 1.5px);
+    background-size:48px 48px;
+  }
+  .glow-a{position:absolute;top:-120px;right:-100px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.18),transparent 68%);z-index:2;}
+  .glow-b{position:absolute;bottom:300px;left:-140px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.15),transparent 68%);z-index:2;}
+  .vignette{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,transparent 48%,rgba(2,6,23,.68) 100%);pointer-events:none;z-index:3;}
+
+  /* Top Centered Header (NO slash bug! Clean 50% opacity watermark) */
+  .wm{
+    position:absolute;top:222px;left:70px;right:70px;z-index:30;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .wm-brand{
+    font-family:'JetBrains Mono',monospace;font-size:21px;font-weight:800;
+    color:rgba(248,250,252,.50);letter-spacing:.06em;display:flex;align-items:center;gap:10px;
+  }
+  .wm-beat{
+    font-family:'JetBrains Mono',monospace;font-size:20px;font-weight:800;
+    color:#38BDF8;background:rgba(15,23,42,.85);border:1.5px solid rgba(56,189,248,.45);
+    padding:6px 16px;border-radius:999px;
+  }
+
+  /* Facebook Mute-Friendly Opening Banner (100% Centered!) */
+  .fb-mute-banner{
+    display:none;position:absolute;top:274px;left:70px;right:70px;z-index:35;
+    background:#FACC15;color:#0F172A;border:3px solid #FEF08A;
+    border-radius:18px;padding:14px 22px;text-align:center;
+    font-size:34px;font-weight:900;box-shadow:0 12px 32px rgba(250,204,21,.35);
+    align-items:center;justify-content:center;gap:14px;
+  }
+
+  /* 100% HORIZONTALLY CENTERED STAGE (left:70px right:70px, focal height 18%-58%!) */
+  .stage{
+    position:absolute;top:310px;left:70px;right:70px;bottom:730px;
+    z-index:10;will-change:transform;
+  }
+  .beat{
+    position:absolute;inset:0;opacity:0;
+    display:flex;flex-direction:column;justify-content:center;gap:22px;
+    will-change:transform,opacity;
+  }
+
+  .tag{
+    display:inline-flex;align-items:center;gap:10px;width:fit-content;
+    font-family:'JetBrains Mono',monospace;font-size:23px;font-weight:800;
+    padding:9px 20px;border-radius:999px;letter-spacing:.04em;
+  }
+  .tag-gold{background:rgba(245,158,11,.16);color:#FBBF24;border:1.5px solid rgba(245,158,11,.55);}
+  .tag-cyan{background:rgba(56,189,248,.16);color:#38BDF8;border:1.5px solid rgba(56,189,248,.50);}
+  .tag-emerald{background:rgba(16,185,129,.16);color:#34D399;border:1.5px solid rgba(16,185,129,.55);}
+
+  /* 20-25% Larger Premium Dark Documentary Cards + Docked 3px Micro-Progress Bar */
+  .dcard{
+    background:rgba(15,23,42,.90);
+    border:2.5px solid rgba(148,163,184,.28);
+    border-radius:26px;padding:28px 32px;
+    box-shadow:0 20px 44px rgba(0,0,0,.48);
+    position:relative;overflow:hidden;
+    will-change:transform,opacity,border-color;
+  }
+  .dcard.hi-gold{border-color:#F59E0B!important;box-shadow:0 0 40px rgba(245,158,11,.30)!important;}
+  .dcard.hi-cyan{border-color:#38BDF8!important;box-shadow:0 0 40px rgba(56,189,248,.30)!important;}
+  .dcard.hi-green{border-color:#10B981!important;box-shadow:0 0 40px rgba(16,185,129,.30)!important;}
+
+  .src-tag{
+    font-family:'JetBrains Mono',monospace;font-size:15px;font-weight:700;
+    color:#94A3B8;text-align:right;margin-top:8px;letter-spacing:.02em;
+  }
+
+  /* Clean Inline SVG Subscribe Pill (ZERO Warning Emoji!) + Debatable Question */
+  .sub-area{
+    position:absolute;bottom:680px;left:150px;right:150px;z-index:42;
+    display:none;flex-direction:column;align-items:center;gap:12px;
+  }
+  .sub-pop{
+    background:#DC2626;color:#FFFFFF;border:2.5px solid #FCA5A5;
+    border-radius:999px;padding:12px 30px;
+    display:inline-flex;align-items:center;justify-content:center;gap:14px;
+    font-size:26px;font-weight:900;box-shadow:0 14px 36px rgba(220,38,38,.45);
+  }
+  .debate-strip{
+    background:rgba(15,23,42,.92);border:2px solid #FACC15;
+    color:#F8FAFC;padding:10px 22px;border-radius:14px;
+    font-size:23px;font-weight:800;text-align:center;
+  }
+
+  /* 100% Centered Dynamic 2-3 Word Kinetic Captions (<=70% width, generous gap:14px!) */
+  .kcap-wrap{
+    position:absolute;bottom:528px;left:150px;right:150px;z-index:45;
+    display:flex;justify-content:center;align-items:center;min-height:112px;
+  }
+  .kcap{
+    background:rgba(2,6,23,.88);border:2.5px solid rgba(250,204,21,.62);
+    border-radius:22px;padding:18px 30px;text-align:center;
+    font-size:44px;font-weight:900;line-height:1.28;
+    box-shadow:0 16px 38px rgba(0,0,0,.58);
+    display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;
+    column-gap:16px;row-gap:8px;max-width:760px;
+    will-change:transform;
+  }
+  .kw{color:#E2E8F0;display:inline-block;}
+  .kw.active{color:#FACC15;transform:scale(1.10);text-shadow:0 0 18px rgba(250,204,21,.6);}
+
+  /* Facebook Larger Typography Class */
+  body.mode-fb .kcap{font-size:50px;}
+  body.mode-fb .fb-mute-banner{display:flex;}
+  body.mode-fb .stage{top:372px;}
+</style>
+</head>
+<body>
+  <!-- 20% Opacity Animated Documentary Space / Earth-Orbit SVG Backdrop -->
+  <svg class="doc-bg" id="doc-bg" width="1160" height="2000" viewBox="0 0 1160 2000">
+    <!-- Starfield -->
+    <g fill="#E2E8F0">
+      <circle cx="140" cy="280" r="2.2"/><circle cx="320" cy="190" r="1.8"/><circle cx="780" cy="240" r="2.5"/>
+      <circle cx="960" cy="360" r="2.0"/><circle cx="210" cy="540" r="1.6"/><circle cx="890" cy="610" r="2.4"/>
+      <circle cx="170" cy="980" r="2.0"/><circle cx="990" cy="1080" r="1.8"/><circle cx="480" cy="310" r="1.7"/>
+      <circle cx="640" cy="140" r="2.3"/><circle cx="840" cy="860" r="1.9"/><circle cx="280" cy="1260" r="2.1"/>
+    </g>
+    <!-- Earth Horizon Curvature & Glowing Orbital Arc -->
+    <circle cx="580" cy="2350" r="1580" fill="none" stroke="#38BDF8" stroke-width="5" opacity="0.55"/>
+    <circle cx="580" cy="2350" r="1660" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="14 14" opacity="0.5"/>
+    <ellipse cx="580" cy="860" rx="510" ry="210" fill="none" stroke="#10B981" stroke-width="2.5" stroke-dasharray="10 10" transform="rotate(-14 580 860)" opacity="0.6"/>
+    <!-- Telemetry Radar Rings -->
+    <circle cx="580" cy="760" r="260" fill="none" stroke="#38BDF8" stroke-width="1.8" opacity="0.35"/>
+    <circle cx="580" cy="760" r="420" fill="none" stroke="#38BDF8" stroke-width="1.4" opacity="0.25"/>
+  </svg>
+
+  <div class="grid-bg" id="grid"></div>
+  <div class="glow-a" id="ga"></div>
+  <div class="glow-b" id="gb"></div>
+  <div class="vignette"></div>
+
+  <!-- Top Watermark (NO '/' slash bug!) -->
+  <div class="wm">
+    <div class="wm-brand">
+      <svg width="30" height="20" viewBox="0 0 27 18" style="border-radius:3px;">
+        <rect width="27" height="6" fill="#FF9933"/><rect y="6" width="27" height="6" fill="#FFFFFF"/><rect y="12" width="27" height="6" fill="#138808"/><circle cx="13.5" cy="9" r="2.1" fill="none" stroke="#000080" stroke-width="0.9"/>
+      </svg>
+      <span>@BharatLens_HQ</span>
+    </div>
+    <div class="wm-beat" id="beat-ind">01 / 07</div>
+  </div>
+
+  <!-- FB Mute-Friendly Opening Banner -->
+  <div class="fb-mute-banner" id="fb-banner">
+    <svg width="36" height="24" viewBox="0 0 27 18" style="border-radius:3px;border:1px solid #0F172A;">
+      <rect width="27" height="6" fill="#FF9933"/><rect y="6" width="27" height="6" fill="#FFFFFF"/><rect y="12" width="27" height="6" fill="#138808"/><circle cx="13.5" cy="9" r="2.1" fill="none" stroke="#000080" stroke-width="0.9"/>
+    </svg>
+    <span>8,000+ टेस्ट पास! ISRO गगनयान तैयार</span>
+  </div>
+
+  <!-- 100% CENTERED MAIN STAGE -->
+  <div class="stage" id="stage">
+
+    <!-- BEAT 1: 0s EXPLOSIVE SHOCK COUNTER (8,000+ Tests & #4 Club) -->
+    <section class="beat" id="beat-1">
+      <div class="tag tag-gold">ISRO GAGANYAAN • DEC 2026</div>
+      <div style="font-size:74px;font-weight:900;line-height:1.05;color:#FFFFFF;">
+        <span style="color:#FACC15;">8,000+</span> टेस्ट पूरे!
+      </div>
+      <svg width="880" height="16" viewBox="0 0 880 16">
+        <path id="b1-line" d="M 4 10 Q 440 2 876 10" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round" stroke-dasharray="880" stroke-dashoffset="880"/>
+      </svg>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+        <div class="dcard hi-gold" style="text-align:center;">
+          <div id="cnt-8000" style="font-family:'JetBrains Mono',monospace;font-size:86px;font-weight:800;color:#FACC15;">0+</div>
+          <div style="font-size:26px;font-weight:800;color:#CBD5E1;margin-top:4px;">Safety Qualification<br>Tests Cleared</div>
+        </div>
+        <div class="dcard hi-green" style="text-align:center;">
+          <div id="cnt-4" style="font-family:'JetBrains Mono',monospace;font-size:86px;font-weight:800;color:#10B981;">#4</div>
+          <div style="font-size:26px;font-weight:800;color:#CBD5E1;margin-top:4px;">Human Spaceflight<br>Superpower Club</div>
+        </div>
+      </div>
+      <div class="src-tag">Data: ISRO / Dept. of Space (Dec 2026)</div>
+    </section>
+
+    <!-- BEAT 2: DEC 2026 BREAKTHROUGH BANNER -->
+    <section class="beat" id="beat-2">
+      <div class="tag tag-cyan">BREAKING • DECEMBER 2026</div>
+      <div class="dcard hi-cyan" style="padding:36px;text-align:center;">
+        <div style="display:flex;justify-content:center;align-items:center;gap:22px;margin-bottom:20px;">
+          <!-- Inline SVG Rocket Icon -->
+          <svg width="78" height="78" viewBox="0 0 64 64" fill="none">
+            <path d="M32 6C24 16 20 28 20 40H44C44 28 40 16 32 6Z" fill="#38BDF8" stroke="#F8FAFC" stroke-width="2.5"/>
+            <circle cx="32" cy="26" r="5" fill="#0B1120" stroke="#FACC15" stroke-width="2.5"/>
+            <path d="M20 34L12 44H20V34ZM44 34L52 44H44V34Z" fill="#F59E0B"/>
+            <path d="M26 44L32 58L38 44H26Z" fill="#10B981"/>
+          </svg>
+          <div style="text-align:left;">
+            <div style="font-family:'JetBrains Mono';font-size:26px;color:#38BDF8;font-weight:800;">HUMAN SPACEFLIGHT</div>
+            <div style="font-size:52px;font-weight:900;color:#FFFFFF;line-height:1.05;">2 बड़े सुरक्षा टेस्ट पास!</div>
+          </div>
+        </div>
+        <div style="background:rgba(16,185,129,.16);border:2px solid #10B981;border-radius:18px;padding:18px;font-size:30px;font-weight:900;color:#34D399;">
+          अंतरिक्ष यात्रियों की 100% सेफ़ लैंडिंग वेरिफाई!
+        </div>
+        <div class="src-tag">Data: ISRO Official Release (Dec 2026)</div>
+      </div>
+    </section>
+
+    <!-- BEAT 3: STAGGERED 1-BY-1 SAFETY TESTS (15 Dec Parachute -> 18 Dec CMUS) -->
+    <section class="beat" id="beat-3">
+      <div class="tag tag-emerald">CRITICAL SAFETY VALIDATIONS</div>
+      <div class="dcard hi-gold" id="m-test1" style="border-left:12px solid #F59E0B;opacity:0;transform:translateY(30px);">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-family:'JetBrains Mono';font-size:24px;color:#FACC15;font-weight:800;">15 DEC 2026 • SHEOPUR, MP</span>
+          <span style="font-family:'JetBrains Mono';font-size:22px;color:#10B981;font-weight:800;">PASSED ✓</span>
+        </div>
+        <div style="font-size:38px;font-weight:900;color:#FFFFFF;margin-top:8px;">2-Stage Main Parachute Test</div>
+        <div style="font-size:25px;color:#CBD5E1;margin-top:6px;">DRDO, IAF &amp; Army के साथ सुरक्षित स्पीड कंट्रोल ट्रायल</div>
+      </div>
+      <div class="dcard hi-cyan" id="m-test2" style="border-left:12px solid #38BDF8;opacity:0;transform:translateY(30px);">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-family:'JetBrains Mono';font-size:24px;color:#38BDF8;font-weight:800;">18 DEC 2026 • LPSC KERALA</span>
+          <span style="font-family:'JetBrains Mono';font-size:22px;color:#10B981;font-weight:800;">PASSED ✓</span>
+        </div>
+        <div style="font-size:38px;font-weight:900;color:#FFFFFF;margin-top:8px;">6-Tonne Capsule CMUS Test</div>
+        <div style="font-size:25px;color:#CBD5E1;margin-top:6px;">समुद्र में लैंडिंग के बाद कैप्सूल सीधा रखने वाला सिस्टम</div>
+      </div>
+      <div class="src-tag">Data: ISRO / LPSC &amp; DRDO (Dec 2026)</div>
+    </section>
+
+    <!-- BEAT 4: STAGGERED HLVM3 ROCKET STAGES (Pop 1-by-1!) -->
+    <section class="beat" id="beat-4">
+      <div class="tag tag-cyan">HLVM3 HUMAN-RATED ROCKET</div>
+      <div style="font-size:52px;font-weight:900;line-height:1.08;">पूरी तरह <span style="color:#38BDF8;">Integrated</span> सिस्टम!</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+        <div class="dcard" id="rk-1" style="border-left:10px solid #F59E0B;"><div style="font-size:34px;font-weight:900;color:#FACC15;">HS200 Boosters</div><div style="font-size:23px;color:#CBD5E1;margin-top:4px;">सॉलिड स्ट्रैप-ऑन पावर</div></div>
+        <div class="dcard" id="rk-2" style="border-left:10px solid #38BDF8;"><div style="font-size:34px;font-weight:900;color:#38BDF8;">L110 Core Stage</div><div style="font-size:23px;color:#CBD5E1;margin-top:4px;">ट्विन विकास इंजन</div></div>
+        <div class="dcard" id="rk-3" style="border-left:10px solid #10B981;"><div style="font-size:34px;font-weight:900;color:#34D399;">C32 Cryogenic</div><div style="font-size:23px;color:#CBD5E1;margin-top:4px;">अपर ऑर्बिटल स्टेज</div></div>
+        <div class="dcard" id="rk-4" style="border-left:10px solid #F43F5E;"><div style="font-size:34px;font-weight:900;color:#FB7185;">Crew Escape</div><div style="font-size:23px;color:#CBD5E1;margin-top:4px;">इमरजेंसी सेफ्टी शील्ड</div></div>
+      </div>
+      <div class="src-tag">Data: ISRO G1 Launch Campaign</div>
+    </section>
+
+    <!-- BEAT 5: OFFICIAL TIMELINE (Q1 2027 G1 -> G2/G3 -> Nov 2028 H1) -->
+    <section class="beat" id="beat-5">
+      <div class="tag tag-gold">OFFICIAL LOK SABHA TIMELINE</div>
+      <div class="dcard hi-gold" id="tl-1" style="opacity:0;transform:translateY(28px);">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div style="font-size:36px;font-weight:900;color:#FFFFFF;">G1 Uncrewed Flight</div>
+          <span style="font-family:'JetBrains Mono';font-size:30px;font-weight:800;color:#FACC15;">Q1 2027</span>
+        </div>
+        <div style="font-size:24px;color:#CBD5E1;margin-top:6px;">ह्यूमनॉइड रोबोट के साथ पहला ऑर्बिटल टेस्ट (+ G2 &amp; G3 ट्रायल्स)</div>
+      </div>
+      <div class="dcard hi-green" id="tl-2" style="opacity:0;transform:translateY(28px);">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div style="font-size:36px;font-weight:900;color:#FFFFFF;">H1 Crewed Mission</div>
+          <span style="font-family:'JetBrains Mono';font-size:30px;font-weight:800;color:#10B981;">NOV 2028</span>
+        </div>
+        <div style="font-size:24px;color:#CBD5E1;margin-top:6px;">भारतीय अंतरिक्ष यात्री खुद के रॉकेट से अंतरिक्ष में!</div>
+      </div>
+      <div class="src-tag">Data: Lok Sabha Space Ministry Reply (Dec 2026)</div>
+    </section>
+
+    <!-- BEAT 6: ELITE 4-NATION CLUB WITH SVG FLAGS & YEARS -->
+    <section class="beat" id="beat-6">
+      <div class="tag tag-emerald">ELITE GLOBAL SPACE CLUB</div>
+      <div class="dcard" style="display:flex;flex-direction:column;gap:16px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:rgba(30,41,59,.7);border-radius:14px;">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <svg width="42" height="28" viewBox="0 0 27 18" style="border-radius:4px;"><rect width="27" height="6" fill="#FFF"/><rect y="6" width="27" height="6" fill="#0039A6"/><rect y="12" width="27" height="6" fill="#D52B1E"/></svg>
+            <span style="font-size:30px;font-weight:800;">#1 Russia (USSR)</span>
+          </div>
+          <span style="font-family:'JetBrains Mono';font-size:26px;color:#94A3B8;font-weight:800;">1961</span>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:rgba(30,41,59,.7);border-radius:14px;">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <svg width="42" height="28" viewBox="0 0 27 18" style="border-radius:4px;"><rect width="27" height="18" fill="#B22234"/><path d="M0 3H27M0 7H27M0 11H27M0 15H27" stroke="#FFF" stroke-width="1.8"/><rect width="12" height="10" fill="#3C3B6E"/></svg>
+            <span style="font-size:30px;font-weight:800;">#2 United States</span>
+          </div>
+          <span style="font-family:'JetBrains Mono';font-size:26px;color:#94A3B8;font-weight:800;">1961</span>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:rgba(30,41,59,.7);border-radius:14px;">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <svg width="42" height="28" viewBox="0 0 27 18" style="border-radius:4px;"><rect width="27" height="18" fill="#DE2910"/><circle cx="6" cy="5.5" r="2.2" fill="#FFDE00"/></svg>
+            <span style="font-size:30px;font-weight:800;">#3 China</span>
+          </div>
+          <span style="font-family:'JetBrains Mono';font-size:26px;color:#94A3B8;font-weight:800;">2003</span>
+        </div>
+        <div class="hi-green" style="display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:rgba(16,185,129,.20);border:2.5px solid #10B981;border-radius:16px;">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <svg width="46" height="30" viewBox="0 0 27 18" style="border-radius:4px;border:1.5px solid #FFF;"><rect width="27" height="6" fill="#FF9933"/><rect y="6" width="27" height="6" fill="#FFF"/><rect y="12" width="27" height="6" fill="#138808"/><circle cx="13.5" cy="9" r="2.1" fill="none" stroke="#000080" stroke-width="0.9"/></svg>
+            <span style="font-size:34px;font-weight:900;color:#FFFFFF;">#4 INDIA (ISRO)</span>
+          </div>
+          <span style="font-family:'JetBrains Mono';font-size:30px;color:#FACC15;font-weight:900;">2028 ★</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 7: MODULAR ENDING (Exact Visual-Voice Match!) -->
+    <section class="beat" id="beat-7">
+      <!-- YT Mode: Exact Visual-Voice Loop Match + Debatable Comment Question -->
+      <div id="end-yt-box" class="dcard hi-gold" style="text-align:center;padding:38px;display:none;">
+        <div style="font-family:'JetBrains Mono';font-size:22px;color:#38BDF8;font-weight:800;">ISRO GAGANYAAN • HISTORY IN MAKING</div>
+        <div style="font-size:52px;font-weight:900;color:#FFFFFF;margin-top:14px;line-height:1.18;">
+          …और इसी इतिहास के लिए<br>ISRO ने कर लिए हैं <span style="color:#FACC15;">➔</span>
+        </div>
+        <div style="margin-top:22px;background:rgba(56,189,248,.14);border:2px solid #38BDF8;border-radius:16px;padding:14px 20px;font-size:26px;font-weight:800;color:#F8FAFC;">
+          क्या सुरक्षा के लिए 2028 तक इंतज़ार सही है? हाँ / नहीं — कमेंट करें!
+        </div>
+      </div>
+
+      <!-- IG Mode: 1-Screen Value Card + Save/Share CTA -->
+      <div id="end-ig-box" class="dcard hi-cyan" style="padding:30px;display:none;">
+        <div style="font-family:'JetBrains Mono';font-size:22px;color:#38BDF8;font-weight:800;margin-bottom:12px;">SAVE THIS GAGANYAAN TIMELINE</div>
+        <div style="font-size:29px;font-weight:800;line-height:1.48;color:#FFFFFF;">
+          • Dec 2026: 8,000+ Tests + Parachute &amp; CMUS Pass<br>
+          • Q1 2027: G1 Uncrewed Orbital Flight<br>
+          • Nov 2028: H1 Crewed — India Becomes #4 Nation!
+        </div>
+        <div style="margin-top:18px;background:#FACC15;color:#0F172A;padding:16px;border-radius:16px;text-align:center;font-size:28px;font-weight:900;">
+          SAVE करें • SHARE करें • FOLLOW @bharatlens_hq
+        </div>
+      </div>
+
+      <!-- FB Mode: High-Engagement Pride Debate Card -->
+      <div id="end-fb-box" class="dcard hi-gold" style="text-align:center;padding:34px;display:none;">
+        <div style="font-size:28px;font-weight:800;color:#38BDF8;">बड़ा सवाल — आपकी क्या राय है?</div>
+        <div style="font-size:48px;font-weight:900;color:#FFFFFF;margin-top:12px;line-height:1.18;">क्या सुरक्षा के लिए <span style="color:#FACC15;">2028 तक इंतज़ार</span> सही फैसला है?</div>
+        <div style="margin-top:20px;background:#10B981;color:#022C22;padding:16px;border-radius:16px;font-size:30px;font-weight:900;">
+          'हाँ' या 'नहीं' — कमेंट में कारण लिखें!
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Clean Inline SVG Play Icon Subscribe Pill (YT Beat 6 — ZERO Warning Emoji!) -->
+  <div class="sub-area" id="sub-area">
+    <div class="sub-pop">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF"><polygon points="6,4 20,12 6,20"/></svg>
+      <span>SUBSCRIBE @BharatLens_HQ</span>
+    </div>
+    <div class="debate-strip">क्या 2028 में भारत बनेगा #4 स्पेस सुपरपावर? हाँ / नहीं</div>
+  </div>
+
+  <!-- Centered 2-3 Word Dynamic Kinetic Captions (Generous 16px Word Gap!) -->
+  <div class="kcap-wrap">
+    <div class="kcap" id="kcap"></div>
+  </div>
+
+<script>
+  window.PLATFORM_MODE = 'yt';
+  window.BEAT_TIMINGS = [];
+  window.WORD_CHUNKS = [];
+
+  const clamp01 = v => Math.max(0, Math.min(1, v));
+  const easeOut = t => 1 - Math.pow(1 - clamp01(t), 3);
+  const lerp = (a, b, t) => a + (b - a) * clamp01(t);
+
+  window.initMode = function(mode){
+    window.PLATFORM_MODE = mode;
+    document.body.classList.remove('mode-yt','mode-ig','mode-fb');
+    document.body.classList.add('mode-' + mode);
+    document.getElementById('end-yt-box').style.display = mode==='yt' ? 'block' : 'none';
+    document.getElementById('end-ig-box').style.display = mode==='ig' ? 'block' : 'none';
+    document.getElementById('end-fb-box').style.display = mode==='fb' ? 'block' : 'none';
+  };
+
+  window.renderAt = function(t){
+    const B = window.BEAT_TIMINGS;
+    const total = B[B.length - 1].end;
+
+    // Animated Documentary Orbital Backdrop + Slow Continuous Zoom
+    document.getElementById('doc-bg').style.transform = `scale(${lerp(1.00, 1.07, t/total)}) rotate(${t*0.28}deg)`;
+    document.getElementById('grid').style.transform = `translate(${-t*14}px, ${-t*10}px)`;
+    document.getElementById('ga').style.transform = `translate(${Math.sin(t*1.3)*22}px, ${Math.cos(t*1.1)*18}px)`;
+    document.getElementById('gb').style.transform = `translate(${Math.cos(t*1.2)*22}px, ${Math.sin(t*1.4)*18}px)`;
+
+    let idx = B.length - 1;
+    for(let i=0;i<B.length;i++){ if(t>=B[i].start && t<B[i].end){ idx=i; break; } }
+    const b = B[idx];
+    const u = clamp01((t - b.start) / Math.max(0.08, b.end - b.start));
+    document.getElementById('beat-ind').textContent = `0${idx+1} / 07`;
+
+    const zoom = lerp(1.00, 1.045, easeOut(u));
+    for(let i=0;i<7;i++){
+      const el = document.getElementById(`beat-${i+1}`);
+      if(i===idx){
+        const alpha = Math.min(i===0 ? 1 : easeOut((t-b.start)/0.14), i<6 ? easeOut((b.end-t)/0.12) : 1);
+        el.style.opacity = alpha;
+        el.style.transform = `scale(${zoom})`;
+      } else {
+        el.style.opacity = 0;
+      }
+    }
+
+    // Per-beat Staggered Micro-Animations!
+    if(idx===0){
+      const p = easeOut(u / 0.50);
+      document.getElementById('cnt-8000').textContent = Math.round(8000 * p).toLocaleString('en-US') + '+';
+      document.getElementById('b1-line').style.strokeDashoffset = 880 * (1 - easeOut((u-0.04)/0.42));
+    } else if(idx===2){
+      // Staggered 1-by-1: 15 Dec Parachute first, 18 Dec CMUS second!
+      const p1 = easeOut(u / 0.25);
+      const p2 = easeOut((u - 0.42) / 0.25);
+      const t1 = document.getElementById('m-test1');
+      const t2 = document.getElementById('m-test2');
+      t1.style.opacity = p1; t1.style.transform = `translateY(${lerp(28, 0, p1)}px)`;
+      t2.style.opacity = p2; t2.style.transform = `translateY(${lerp(28, 0, p2)}px)`;
+    } else if(idx===3){
+      ['rk-1','rk-2','rk-3','rk-4'].forEach((id, k) => {
+        const el = document.getElementById(id);
+        const on = u >= k*0.21 && u < (k+1)*0.25 + 0.08;
+        el.classList.toggle('hi-cyan', on);
+        el.style.transform = on ? 'scale(1.05)' : 'scale(1.0)';
+      });
+    } else if(idx===4){
+      const p1 = easeOut(u / 0.22);
+      const p2 = easeOut((u - 0.45) / 0.24);
+      const tl1 = document.getElementById('tl-1');
+      const tl2 = document.getElementById('tl-2');
+      tl1.style.opacity = p1; tl1.style.transform = `translateY(${lerp(28, 0, p1)}px)`;
+      tl2.style.opacity = p2; tl2.style.transform = `translateY(${lerp(28, 0, p2)}px)`;
+    }
+
+    // Silent SVG Play Subscribe Pill + Debate Strip on YT Beat 6
+    const sa = document.getElementById('sub-area');
+    if(window.PLATFORM_MODE === 'yt' && idx === 5){
+      sa.style.display = 'flex';
+      sa.style.transform = `scale(${lerp(0.88, 1.0, easeOut(u / 0.22))})`;
+    } else {
+      sa.style.display = 'none';
+    }
+
+    // Centered 2-3 Word Kinetic Captions with generous 16px gap
+    let chunk = null;
+    for(const c of window.WORD_CHUNKS){ if(t >= c.start && t < c.end){ chunk = c; break; } }
+    const kcap = document.getElementById('kcap');
+    if(!chunk && window.WORD_CHUNKS.length) chunk = window.WORD_CHUNKS[window.WORD_CHUNKS.length - 1];
+    if(chunk){
+      const age = clamp01((t - chunk.start) / 0.10);
+      kcap.style.transform = `scale(${lerp(0.93, 1.0, easeOut(age))})`;
+      kcap.innerHTML = chunk.words.map((w, wi) =>
+        `<span class="kw ${wi === chunk.activeIdx ? 'active' : ''}">${w}</span>`
+      ).join('');
+    }
+  };
+</script>
+</body>
+</html>
