@@ -23,4 +23,7 @@
 - **Next Cycle (Day 2 — Regular Daily Format + Continuous Improvement per Articles 14 & 22):**
   1. Run **Step 1–3**: Check Governing Body rating for Loop 2 (log in `scoreRegister` vs `5.1/10` baseline!), audit 24h views/retention/CTR comparing Cycle 1 vs Loop 2 across all 4 platforms.
   2. Confirm YouTube **Advanced Features** 24h review approval and pin the debatable comment on `MGvafyiwGKo` (and all future Shorts).
-  3. Minor visual polish for Cycle 3: increase `.kcap` kinetic caption word spacing from `10px` to `14px`, keep FB/IG uploads cleanly `< 48 MB` (`10–11 Mbps`) to stay well under browser 50 MB upload cap, and optionally configure free **YouTube Data API v3** for 100% silent zero-click YouTube uploads.
+  3. **Loop 2 Postmortem Fixes (Section 7 of `QUALITY_BLACKLIST.md` — 100% Binding for Loop 3 / Day 2):**
+     - **Audio Engine ALREADY Fixed in `audio_pro_engine.py`:** Removed harsh white-noise whoosh/riser friction (replaced with silky `-10 dB` low-frequency air sweep + audible `-19.5 dB` gentle-ducking BGM). Always write `जी-सेवन` (not `जी-सात`), `सीपा` (not `सी-पी-ए`), and leave `0.08s` clean breath tail for seamless loop.
+     - **Layout & Documentary Polish:** 100% horizontally centered cards (`left: 70px; right: 70px;`, focal area 18%–58% height, caption width `<= 70%`), 20–25% larger cards/fonts, 100% inline SVG icons (ZERO raw `🔔`/`🤝` emojis), `gap: 14px` caption spacing, no duplicate progress bar, staggered 1-by-1 card animations, 20% opacity animated documentary map/backdrop, `12px` Source tags, exact stat attribution (`$24T` = India–EU, never G7), and on-screen debatable question matching Pinned Comment.
+     - Keep FB/IG uploads cleanly `< 48 MB` (`10–11 Mbps`) to stay under browser 50 MB upload cap.

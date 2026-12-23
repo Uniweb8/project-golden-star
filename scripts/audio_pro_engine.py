@@ -36,17 +36,13 @@ def generate_sfx_bank(sfx_dir: str) -> dict:
     sf.write(p_boom, np.clip(boom, -0.95, 0.95), SR)
     paths["boom"] = p_boom
 
-    # 3. Cinematic Whoosh / Whip Pan (filtered swept noise)
-    n = int(0.32 * SR)
+    # 3. Silky Soft Cinematic Air-Sweep (ZERO harsh white-noise friction!)
+    n = int(0.24 * SR)
     t = np.arange(n, dtype=np.float32) / SR
-    rng = np.random.default_rng(42)
-    noise = rng.normal(0, 1, n).astype(np.float32)
-    # Smooth envelope peaked in center
-    win = np.sin(np.pi * np.arange(n) / n) ** 1.6
-    # Simple Resonant sweep via AM + lowpass smoothing
-    sweep = np.sin(2 * np.pi * (180 + 950 * (t / 0.32)) * t) * 0.25
-    whoosh = np.convolve(noise, np.ones(18, dtype=np.float32) / 18.0, mode="same") * 0.55 + sweep
-    whoosh = whoosh * win
+    win = np.sin(np.pi * np.arange(n) / n) ** 2.2
+    # Warm low-frequency sine sweep (120Hz -> 340Hz) — buttery smooth, never grating
+    f_sw = 120.0 + 220.0 * (t / 0.24)
+    whoosh = 0.22 * np.sin(2 * np.pi * np.cumsum(f_sw) / SR) * win
     p_whoosh = os.path.join(sfx_dir, "whoosh.wav")
     sf.write(p_whoosh, np.clip(whoosh, -0.95, 0.95), SR)
     paths["whoosh"] = p_whoosh
@@ -60,12 +56,12 @@ def generate_sfx_bank(sfx_dir: str) -> dict:
     sf.write(p_pop, np.clip(pop, -0.95, 0.95), SR)
     paths["pop"] = p_pop
 
-    # 5. Rising Pitch Sweep / Riser (2.2s)
-    n = int(2.2 * SR)
+    # 5. Subtle Warm Riser (1.8s, smooth low harmonic swell — zero harsh noise)
+    n = int(1.8 * SR)
     t = np.arange(n, dtype=np.float32) / SR
-    u = t / 2.2
-    f_rise = 140.0 + 780.0 * (u ** 2.2)
-    riser = (0.35 * np.sin(2 * np.pi * np.cumsum(f_rise) / SR) + 0.12 * rng.normal(0, 1, n)) * (u ** 1.4)
+    u = t / 1.8
+    f_rise = 110.0 + 310.0 * (u ** 2.0)
+    riser = 0.16 * np.sin(2 * np.pi * np.cumsum(f_rise) / SR) * (u ** 1.8) * np.exp(-np.maximum(0, u - 0.85) * 14.0)
     p_riser = os.path.join(sfx_dir, "riser.wav")
     sf.write(p_riser, np.clip(riser, -0.95, 0.95), SR)
     paths["riser"] = p_riser
@@ -215,9 +211,10 @@ def build_broadcast_mix(voice_wav: str, sfx_events: list, total_dur: float, work
         "-i", sfx_wav,
         "-filter_complex", (
             f"[0:a]asplit=2[v_sc][v_mix];"
-            f"[1:a]atrim=0:{total_dur:.3f},volume=-21dB[bgm_lvl];"
-            f"[bgm_lvl][v_sc]sidechaincompress=threshold=0.025:ratio=6:attack=15:release=260[bgm_duck];"
-            f"[v_mix][bgm_duck][2:a]amix=inputs=3:duration=first:normalize=0,"
+            f"[1:a]atrim=0:{total_dur:.3f},volume=-19.5dB[bgm_lvl];"
+            f"[bgm_lvl][v_sc]sidechaincompress=threshold=0.035:ratio=3.0:attack=25:release=320[bgm_duck];"
+            f"[2:a]volume=-10dB[sfx_soft];"
+            f"[v_mix][bgm_duck][sfx_soft]amix=inputs=3:duration=first:normalize=0,"
             f"loudnorm=I=-14:TP=-1.0:LRA=7"
         ),
         "-ar", str(SR), "-ac", "1", out_final_wav

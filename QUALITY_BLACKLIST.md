@@ -85,3 +85,25 @@
   - **Golden 10-Minute Rule:** Reply within 5–10 minutes of major breaking tweets with **2 lines of sharp data + clean Bharat Lens Data Card** (NEVER generic *"Great point"*).
   - **Daily Mandatory X Engagement Quota:** **20–40** thoughtful, original, data-backed replies/quote-tweets per day (spaced naturally to prevent new-account shadowban). *(IG: optional ~10 comments; FB: optional.)*
   - **Profile Polish:** Authority Bio + flagship 5-tweet **Pinned Thread** + unified Dark Navy & Gold banner/cards.
+
+---
+
+## 7. Loop 2 Postmortem — Center-Layout, Soft-SFX & Viral Documentary Standards (Article 26 Binding)
+- [ ] **100% Horizontally Centered Layout (NO Off-Center Left Shift):** Center main cards & captions horizontally (`left: 70px; right: 70px;`). Keep primary card focal area in upper-middle **18%–58%** height (above right-side buttons) and keep caption width **`<= 70%` centered** so right UI never overlaps.
+- [ ] **Eliminate 60% Dead Space:** Scale main card width & typography **20–25% larger** so visuals dominate mobile screens.
+- [ ] **100% Inline SVG Icons (ZERO System Emojis in Video HTML):** NEVER use raw `🔔`, `🤝`, or `🇮🇳` emoji glyphs in Chromium video renders (they break or look like warning icons/blurry blobs). Always embed clean inline **SVG** icons (`▶` Play / Bell SVG, glowing connector line, SVG flags).
+- [ ] **Caption Word Spacing (`gap: 14px` / `margin-right: 0.28em`):** Guarantee generous spacing between every `<span>` word so active scaled yellow words NEVER collide (`बड़ी अर्थव्यवस्था`, `दिया इतिहास`).
+- [ ] **No Duplicate Floating Progress Bar:** Do NOT float a thick progress bar under captions (YouTube already renders one at bottom); either omit or use a subtle `3px` bar docked to the card edge. Keep English/Hindi clean (`Dairy & Agriculture`, never awkward `व`).
+- [ ] **Fix Harsh/Irritating Slide-Change SFX & Audible BGM:**
+  - Keep ALL transition SFX (`whoosh`, `riser`) **`-10 dB` to `-12 dB` below voice** (silky low-pass-filtered soft air sweep, ZERO harsh white-noise friction, NEVER overpowering speech!).
+  - Maintain an **actually audible Dark Documentary / News Pulse BGM** (`-19 dB` to `-21 dB`, gentle `ratio=3` sidechain ducking so it never drops into dead silence) + clean **Deep Sub-Bass Boom** on major stat locks.
+  - **Exact Acronym Phonetics:** Always write `जी-सेवन` (never `जी-सात`), `सीपा` (never `सी-पी-ए`), and natural phrasing (`भारत और यूरोप की फ्री ट्रेड डील`, never mashed acronyms).
+- [ ] **Staggered Micro-Animations + 20% Opacity Documentary Backdrop:**
+  - Reveal sector/deal cards **one-by-one** synced to exact voice cues (never freeze 4 cards together for 4s).
+  - Add estimated GDP figures (`$30T`, `$19T`, `$4.7T`) + tiny SVG flags on ranking bars.
+  - Layer a subtle **15–22% opacity** animated map/trade-corridor/documentary backdrop behind the dark navy tint + continuous slow zoom (`1.00 → 1.05`).
+- [ ] **Credibility, 10/10 Loop & On-Screen Comment Trigger:**
+  - Zero stat conflation (e.g., `$24T` = India–EU combined market, NEVER attribute to G7's `$50T+`).
+  - Add subtle `12px` grey **Source Tag** on every major data card (`Data: Commerce Ministry / IMF`).
+  - Match final card text 100% to spoken loop line + leave **`0.08s` clean breath tail** so the last word never clips.
+  - Include a clear **on-screen debatable question** matching the Pinned Comment (`क्या अब China का विकल्प बनेगा भारत? 💬 हाँ / नहीं`).
