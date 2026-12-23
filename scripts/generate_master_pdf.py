@@ -215,7 +215,7 @@ HTML = r"""<!DOCTYPE html>
       </tr>
       <tr>
         <td><strong>Firebase Sync Status</strong></td>
-        <td>Placeholder ready in <span class="mono">data/firebase-config.js</span> (Free Spark Plan can be connected anytime on order).</td>
+        <td><strong>Connected (100% Free Spark Plan)</strong> &mdash; Project ID: <span class="mono">project-golden-star-2026</span> | Web App: <em>Golden Star Portals</em> (Text/Register/Admin sync only; zero heavy media).</td>
       </tr>
     </tbody>
   </table>

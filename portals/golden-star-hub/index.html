@@ -113,6 +113,10 @@
 </div>
 <script src="../../data/firebase-config.js"></script>
 <script>
+if (window.GOLDEN_STAR_LIVE_ENABLED) {
+  const b = document.getElementById('sync-status');
+  if (b) b.textContent = '🔥 Firebase Connected (' + window.GOLDEN_STAR_FIREBASE_CONFIG.projectId + ')';
+}
 const FALLBACK = {
   grapStage: "Stage 0 — Building Phase",
   dailyRegister: [{date:"2026-12-23",platform:"System Setup",title:"Project Golden Star Foundation + Bharat Lens Samples",mode:"Building Phase",status:"Confirmed",reach:"—",remarks:"Rule Book (23 Ch), Workflow Order (14 Steps), 4 Portals initialized."}],
