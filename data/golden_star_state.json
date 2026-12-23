@@ -35,7 +35,8 @@
     { "id": "ART-20", "artNo": "Article 20", "title": "Code of Conduct of Antigravity", "category": "Ethics", "content": "Guided in spirit by the Central Civil Services (Conduct) Rules, 1964 (India): integrity, constitutional dignity, neutrality, politeness, and zero abusive language." },
     { "id": "ART-21", "artNo": "Article 21", "title": "Exceptions of Antigravity", "category": "Emergency", "content": "In severe emergency where channel/system collapse is imminent (e.g., live policy/copyright hazard), Antigravity may take immediate protective action and log it on Admin Portal." },
     { "id": "ART-22", "artNo": "Article 22", "title": "Continuous Improvement Rule", "category": "Growth", "content": "Mandatory: After every cycle, compare today's report vs yesterday's and implement at least one concrete upgrade in audio, retention, visuals, or SEO." },
-    { "id": "ART-23", "artNo": "Article 23", "title": "Jurisdiction Area for Antigravity", "category": "Scope", "content": "To be formally defined by Governing Body in a future amendment (Chapters 24–25 reserved for expansion)." }
+    { "id": "ART-23", "artNo": "Article 23", "title": "Jurisdiction Area for Antigravity", "category": "Scope", "content": "To be formally defined by Governing Body in a future amendment." },
+    { "id": "ART-24", "artNo": "Article 24", "title": "Verbal / Chat Approval Equivalence (Mandatory)", "category": "Governance", "content": "If Governing Body (Human/Umang) gives oral/chat approval, rejection, revision, or discretion directly in chat instead of clicking Review Portal buttons, it carries 100% equal authority. Antigravity shall update the Review Portal status accordingly and execute immediately." }
   ],
   "workflowOrder": [
     { "id": "WF-01", "stepNo": "Step 1", "phase": "Phase I: Init", "title": "Rule Book & Remote Sync Check", "description": "Read RULE_BOOK.md and check for any remote edits from the Digital Constitution portal; sync changes locally & to GitHub." },
@@ -101,14 +102,64 @@
   ],
   "reviewQueue": [
     {
-      "id": "REV-001",
+      "id": "REV-YT-SHORT",
       "platform": "YouTube",
-      "type": "Sample Video (1080p HD)",
-      "title": "India's 9th UNSC Term Bid (2028–29) — Bharat Lens Expressive Sample",
-      "localFile": "../../../content-studio/output/long/BharatLens_Claribel_Expressive_Sample.mp4",
+      "type": "YouTube Short (9:16 Vertical HD • 60s)",
+      "title": "India's 9th UNSC Term Bid (2028–29) — Why It Matters! 🇮🇳📊 #Shorts #BharatLens",
+      "localFile": "../../workspace/05_finished_good/test_cycle_2026_12_23/BharatLens_UNSC_Short_9x16.mp4",
       "duration": "60.6s",
       "status": "Ready for Review",
-      "notes": "Claribel Dervla expressive voice + smart breath spacing + synced captions + UNSC Pie & 8-Term Timeline."
+      "notes": "SEO Description: भारत 2028–29 कार्यकाल के लिए UNSC में अपनी 9वीं दावेदारी पेश कर रहा है! जानिए 60 सेकंड में 3 बड़े कारण और UNSC के 15 सीटों का पूरा गणित। | Tags: #BharatLens #UNSC #IndiaGeopolitics #CurrentAffairs #UPSC #Shorts"
+    },
+    {
+      "id": "REV-YT-THUMB",
+      "platform": "YouTube",
+      "type": "YouTube Thumbnail (1280x720 HD)",
+      "title": "High-CTR Thumbnail — India's 9th UNSC Bid (2028–29)",
+      "localFile": "../../workspace/05_finished_good/test_cycle_2026_12_23/YT_Thumbnail_UNSC_9th_Bid.png",
+      "duration": "Image",
+      "status": "Ready for Review",
+      "notes": "100% Original Vector Whiteboard + UNSC 15-Seat Donut Chart Thumbnail (0% copyright/AI-look risk)."
+    },
+    {
+      "id": "REV-IGFB-POST",
+      "platform": "Instagram",
+      "type": "IG + FB Infographic Poster (1080x1350 4:5)",
+      "title": "India's 9th UNSC Term Bid (2028–29) — 3 Key Strategic Drivers",
+      "localFile": "../../workspace/05_finished_good/test_cycle_2026_12_23/IG_FB_Infographic_UNSC_9th_Bid.png",
+      "duration": "Image",
+      "status": "Ready for Review",
+      "notes": "Caption (IG & FB Business Suite): भारत 2028–29 में UNSC की 9वीं टर्म बिड के लिए तैयार है 🇮🇳📊 2021–22 में 184/192 वोट जीतने के बाद, जानिए यह सीट भारत और Global South के लिए क्यों अहम है। Save & Share! #BharatLens #Geopolitics #India #UNSC #CurrentAffairs"
+    },
+    {
+      "id": "REV-X-POST1",
+      "platform": "X (Twitter)",
+      "type": "X Post #1 (Fact Card + 3-Line Copy)",
+      "title": "X Post #1 — India's 8-Term Track Record to 9th UNSC Bid",
+      "localFile": "../../workspace/05_finished_good/test_cycle_2026_12_23/X_Post1_UNSC_FactCard.png",
+      "duration": "Image",
+      "status": "Ready for Review",
+      "notes": "Copy (238 chars): India is bidding for its 9th UNSC non-permanent term (2028–29) from the Asia-Pacific seat. 🇮🇳📊\n\nWith 8 completed terms since 1950 & 184/192 votes won in 2021–22, global diplomatic trust in India stands stronger than ever.\n\n#India #UNSC #Geopolitics"
+    },
+    {
+      "id": "REV-X-POST2",
+      "platform": "X (Twitter)",
+      "type": "X Post #2 (Reform Chart + 3-Line Copy)",
+      "title": "X Post #2 — Why 1945 UNSC Structure Needs 21st Century Reform",
+      "localFile": "../../workspace/05_finished_good/test_cycle_2026_12_23/X_Post2_UNSC_ReformChart.png",
+      "duration": "Image",
+      "status": "Ready for Review",
+      "notes": "Copy (244 chars): Only 5 nations hold permanent veto power at the UNSC (33% of 15 seats), shaped in 1945. 📊\n\nAs the world's #1 population & 5th largest economy, India is championing UNSC reform and the voice of the Global South.\n\n#UNSCReform #GlobalSouth #BharatLens"
+    },
+    {
+      "id": "REV-FB-REEL",
+      "platform": "Facebook",
+      "type": "Facebook & Instagram Reel (9:16 Vertical • 60s)",
+      "title": "India's 9th UNSC Term Bid (2028–29) — 60s Data Explainer Reel",
+      "localFile": "../../workspace/05_finished_good/test_cycle_2026_12_23/BharatLens_UNSC_Short_9x16.mp4",
+      "duration": "60.6s",
+      "status": "Ready for Review",
+      "notes": "Same 9:16 Vertical HD Reel to be cross-posted simultaneously to Facebook Page (Bharat Lens) & Instagram (@bharatlens_hq) via Meta Business Suite!"
     }
   ]
 }

@@ -225,8 +225,8 @@ function renderReports(){
 }
 
 function persist(){
-  localStorage.setItem('gs_rulebook_v2', JSON.stringify(state.ruleBook));
-  localStorage.setItem('gs_workflow_v2', JSON.stringify(state.workflowOrder));
+  localStorage.setItem('gs_rulebook_v3', JSON.stringify(state.ruleBook));
+  localStorage.setItem('gs_workflow_v3', JSON.stringify(state.workflowOrder));
 }
 
 function openRuleModal(idx){
@@ -322,8 +322,8 @@ function exportBackup(){
 }
 
 fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{
-  const savedRB = JSON.parse(localStorage.getItem('gs_rulebook_v2') || 'null');
-  const savedWF = JSON.parse(localStorage.getItem('gs_workflow_v2') || 'null');
+  const savedRB = JSON.parse(localStorage.getItem('gs_rulebook_v3') || 'null');
+  const savedWF = JSON.parse(localStorage.getItem('gs_workflow_v3') || 'null');
   state.ruleBook = savedRB || d.ruleBook || [];
   state.workflowOrder = savedWF || d.workflowOrder || [];
   state.reports = d.reports || [];

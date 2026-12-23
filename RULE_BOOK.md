@@ -109,5 +109,7 @@
 ## Chapter 23: Jurisdiction Area for Antigravity
 - *(To be formally defined by the Governing Body in a future amendment.)*
 
-## Chapter 24: [Reserved for Future Amendment]
+## Chapter 24: Verbal / Chat Approval Equivalence (Mandatory)
+- If the Governing Body (Human / Umang) does not click Accept/Reject buttons on the Review Portal and instead provides approval, rejection, revision instructions, or discretion orally/in chat (e.g., *"All accepted"*, *"Accept A, change B"*, or *"Proceed at your own discretion"*), such chat/verbal approval carries **100% equal legal and operational weight** to Review Portal button actions. Antigravity shall automatically update the Review Portal status, log it in the History Logger, and execute immediately.
+
 ## Chapter 25: [Reserved for Future Amendment]
