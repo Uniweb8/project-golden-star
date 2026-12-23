@@ -4,34 +4,52 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Project Golden Star — Master Command Hub</title>
+<link rel="manifest" href="./manifest.json"/>
+<meta name="theme-color" content="#1E3A8A"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0B132B;--card:#131E3A;--line:#23355B;--gold:#F59E0B;--blue:#38BDF8;--green:#10B981;--text:#F8FAFC;--muted:#94A3B8;}
+  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--navy:#1E3A8A;--blue:#2563EB;--emerald:#059669;--amber:#D97706;--soft-blue:#EFF6FF;--soft-green:#ECFDF5;--soft-amber:#FFFBEB;}
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;padding:28px;}
+  body{font-family:'Poppins','Segoe UI',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;padding:28px;animation:fadeIn .45s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   .wrap{max-width:1280px;margin:0 auto;}
-  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:26px;}
-  .brand{display:flex;align-items:center;gap:14px;}
-  .badge{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#F59E0B,#D97706);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:#0B132B;box-shadow:0 8px 24px rgba(245,158,11,.3);}
-  h1{font-size:28px;letter-spacing:.02em;} .sub{color:var(--muted);font-size:14px;margin-top:3px;}
-  .actions{display:flex;gap:10px;align-items:center;}
-  .btn{background:#1E293B;color:#fff;border:1px solid var(--line);padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:600;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
-  .btn-gold{background:var(--gold);color:#0B132B;border:none;}
-  .btn:hover{opacity:.92;}
-  .portal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-bottom:28px;}
-  .pcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;transition:transform .15s;}
-  .pcard:hover{transform:translateY(-3px);border-color:var(--gold);}
-  .ptag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);}
-  .pcard h2{font-size:21px;margin-top:6px;}
-  .pcard p{color:var(--muted);font-size:14px;line-height:1.5;}
-  .section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:22px;}
-  .section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;}
-  .section h3{font-size:18px;color:var(--gold);}
-  table{width:100%;border-collapse:collapse;font-size:14px;}
+  header{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:22px 26px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;box-shadow:0 8px 26px rgba(15,23,42,.05);margin-bottom:26px;}
+  .brand{display:flex;align-items:center;gap:16px;}
+  .badge{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#1E3A8A,#2563EB);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:24px;color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.25);}
+  h1{font-family:'Playfair Display',Georgia,serif;font-size:28px;color:var(--navy);}
+  .sub{color:var(--muted);font-size:13.5px;margin-top:2px;}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+  .btn{background:#fff;color:var(--ink);border:1.5px solid var(--line);padding:9px 15px;border-radius:10px;cursor:pointer;font-weight:600;font-size:13px;text-decoration:none;display:inline-flex;align-items:center;gap:7px;transition:all .18s;}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(15,23,42,.08);border-color:var(--blue);}
+  .btn-primary{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .btn-emerald{background:var(--emerald);color:#fff;border-color:var(--emerald);}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;background:var(--soft-green);color:var(--emerald);border:1px solid #A7F3D0;}
+  .pill-amber{background:var(--soft-amber);color:var(--amber);border:1px solid #FDE68A;}
+  .portal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-bottom:26px;}
+  .pcard{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;box-shadow:0 6px 20px rgba(15,23,42,.04);transition:all .22s ease;border-top:5px solid var(--blue);}
+  .pcard:nth-child(2){border-top-color:var(--amber);}
+  .pcard:nth-child(3){border-top-color:var(--emerald);}
+  .pcard:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,23,42,.09);}
+  .ptag{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;text-transform:uppercase;color:var(--blue);letter-spacing:.06em;}
+  .pcard h2{font-size:20px;margin-top:6px;}
+  .pcard p{color:var(--muted);font-size:13.5px;line-height:1.55;}
+  .pcard-actions{display:flex;gap:10px;flex-wrap:wrap;}
+  .section{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:22px 24px;margin-bottom:22px;box-shadow:0 6px 20px rgba(15,23,42,.04);}
+  .section-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;}
+  .section h3{font-size:18px;color:var(--navy);}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;}
   th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);}
-  th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;}
-  .pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(16,185,129,.15);color:var(--green);}
-  .pill-warn{background:rgba(245,158,11,.18);color:var(--gold);}
-  @media print{body{background:#fff;color:#000;} .pcard,.section{background:#fff;border:1px solid #ccc;} .actions{display:none;} th,td{border-color:#ddd;color:#000;} .section h3{color:#000;}}
+  th{color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;background:#F8FAFC;}
+  .plat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;}
+  .plat-box{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;background:#F8FAFC;}
+  .plat-box a{color:var(--blue);font-weight:700;text-decoration:none;font-size:13px;}
+  @media print{
+    body{background:#fff;padding:0;}
+    .actions,.pcard-actions{display:none!important;}
+    .pcard,.section,header{box-shadow:none;break-inside:avoid;}
+  }
+  body.print-bw, body.print-bw *{color:#000!important;background:#fff!important;border-color:#000!important;box-shadow:none!important;}
 </style>
 </head>
 <body>
@@ -40,102 +58,106 @@
     <div class="brand">
       <div class="badge">★</div>
       <div>
-        <h1>PROJECT GOLDEN STAR — Master Hub</h1>
+        <h1>Project Golden Star — Master Command Hub</h1>
         <div class="sub">Brand: <strong>Bharat Lens (@BharatLens_HQ)</strong> • Governing Body: Human (Umang) • Assistant: Antigravity</div>
       </div>
     </div>
     <div class="actions">
-      <span class="pill" id="sync-status">Local Sync Active (Firebase Ready)</span>
-      <button class="btn btn-gold" onclick="window.print()">🖨️ Print / Save PDF</button>
+      <span class="pill" id="sync-status">Firebase Ready</span>
+      <button class="btn btn-emerald" id="pwa-install-btn" onclick="installGoldenStarApp('Golden Star Master Hub')">📲 Install Web App</button>
+      <button class="btn btn-primary" onclick="printDesignedPDF()">🎨 Print Designed PDF</button>
+      <button class="btn" onclick="printSimpleBWPDF()">📄 Print Simple B&amp;W PDF</button>
     </div>
   </header>
 
-  <!-- Step 3.45: 3 Portal Launch Buttons -->
+  <!-- Step 3.45: 3 Portal Cards (Open + Installable Individually) -->
   <section class="portal-grid">
     <div class="pcard">
       <div>
-        <div class="ptag">Portal 01 • GitHub Hosted</div>
-        <h2>📊 Progress Report Action Portal</h2>
-        <p>Step 3 Combined Platform SEO/Reach Reports, Step 3.4 Analysis &amp; Check Audits, live 23-Chapter Rule Book &amp; 14-Step Workflow Order.</p>
+        <div class="ptag">Portal 01 • Standalone Installable PWA</div>
+        <h2>📊 Progress Report &amp; Digital Constitution</h2>
+        <p>Step 3 &amp; 3.4 Combined Platform Reports, editable 23-Article Digital Constitution Rule Book, and editable 14-Step Workflow Order.</p>
       </div>
-      <a class="btn btn-gold" href="../progress-report-portal/index.html">Open Progress Portal →</a>
+      <div class="pcard-actions">
+        <a class="btn btn-primary" href="../progress-report-portal/index.html">Open Portal →</a>
+      </div>
     </div>
 
     <div class="pcard">
       <div>
-        <div class="ptag" style="color:var(--gold);">Portal 02 • GitHub Hosted</div>
+        <div class="ptag" style="color:var(--amber);">Portal 02 • Standalone Installable PWA</div>
         <h2>🏛️ Administrative Portal</h2>
-        <p>System Issues &amp; Alerts, Antigravity Improvement Proposals, Governing Body Instructions vs Severe Orders &amp; Rule Amendments.</p>
+        <p>System Issues &amp; Alerts, Antigravity Proposals, Governing Body Instructions vs Severe Orders, and governance log.</p>
       </div>
-      <a class="btn btn-gold" href="../administrative-portal/index.html">Open Admin Portal →</a>
+      <div class="pcard-actions">
+        <a class="btn btn-primary" style="background:var(--amber);border-color:var(--amber);" href="../administrative-portal/index.html">Open Portal →</a>
+      </div>
     </div>
 
     <div class="pcard">
       <div>
-        <div class="ptag" style="color:var(--green);">Portal 03 • Local / Hybrid</div>
+        <div class="ptag" style="color:var(--emerald);">Portal 03 • Local / Hybrid Installable PWA</div>
         <h2>🎬 Content Review Portal</h2>
-        <p>Preview YouTube, X, Instagram &amp; Facebook drafts locally (zero GitHub bloat) with Accept, Reject, Mark &amp; Feedback controls.</p>
+        <p>Direct local HD video &amp; poster preview (zero GitHub storage bloat) across YouTube, X, Instagram &amp; Facebook with Accept/Reject/Feedback.</p>
       </div>
-      <a class="btn btn-gold" href="../review-portal/index.html">Open Review Portal →</a>
+      <div class="pcard-actions">
+        <a class="btn btn-emerald" href="../review-portal/index.html">Open Portal →</a>
+      </div>
     </div>
   </section>
 
-  <!-- Step 14: Portal Confirmation & Daily Upload Register -->
+  <!-- Active Combined Platform Status -->
+  <section class="section">
+    <div class="section-head">
+      <h3>🌐 Active Combined Platform Directory (4 Platforms)</h3>
+      <span class="pill pill-amber" id="grap-badge">Test Cycle Locked (23 Dec 2026)</span>
+    </div>
+    <div class="plat-grid" id="plat-grid"></div>
+  </section>
+
+  <!-- Step 14: Daily Upload Register -->
   <section class="section">
     <div class="section-head">
       <h3>📋 Step 14 — Daily Upload Register &amp; Portal Confirmation</h3>
-      <span class="pill-warn pill" id="grap-badge">Stage 0 — Building Phase</span>
     </div>
     <table>
-      <thead>
-        <tr><th>Date</th><th>Platform</th><th>Content / Milestone</th><th>Mode</th><th>Status</th><th>Reach</th><th>Remarks</th></tr>
-      </thead>
-      <tbody id="register-body">
-        <tr><td colspan="7" style="color:var(--muted);">Loading register...</td></tr>
-      </tbody>
+      <thead><tr><th>Date</th><th>Platform</th><th>Content / Milestone</th><th>Mode</th><th>Status</th><th>Reach</th><th>Remarks</th></tr></thead>
+      <tbody id="register-body"></tbody>
     </table>
   </section>
 
   <!-- History Logger -->
   <section class="section">
     <div class="section-head">
-      <h3>🕒 History Logger (Rule Book, Workflow &amp; Brand Updates)</h3>
+      <h3>🕒 History Logger (Rule Book, Workflow &amp; System Updates)</h3>
     </div>
     <table>
-      <thead>
-        <tr><th>Timestamp</th><th>Area</th><th>Recorded Change</th></tr>
-      </thead>
-      <tbody id="history-body">
-        <tr><td colspan="3" style="color:var(--muted);">Loading history...</td></tr>
-      </tbody>
+      <thead><tr><th>Timestamp</th><th>Area</th><th>Recorded Change</th></tr></thead>
+      <tbody id="history-body"></tbody>
     </table>
   </section>
 </div>
 <script src="../../data/firebase-config.js"></script>
+<script src="../shared/pwa-helper.js"></script>
 <script>
 if (window.GOLDEN_STAR_LIVE_ENABLED) {
-  const b = document.getElementById('sync-status');
-  if (b) b.textContent = '🔥 Firebase Connected (' + window.GOLDEN_STAR_FIREBASE_CONFIG.projectId + ')';
+  document.getElementById('sync-status').textContent = '🔥 Firebase Connected (' + window.GOLDEN_STAR_FIREBASE_CONFIG.projectId + ')';
 }
-const FALLBACK = {
-  grapStage: "Stage 0 — Building Phase",
-  dailyRegister: [{date:"2026-12-23",platform:"System Setup",title:"Project Golden Star Foundation + Bharat Lens Samples",mode:"Building Phase",status:"Confirmed",reach:"—",remarks:"Rule Book (23 Ch), Workflow Order (14 Steps), 4 Portals initialized."}],
-  historyLog: [
-    {timestamp:"2026-12-23 15:10",area:"Rule Book",change:"Initialized v1.0 with 23 active chapters (Ch 24-25 reserved)."},
-    {timestamp:"2026-12-23 15:10",area:"Workflow Order",change:"Initialized 14-step workflow with Step 3.45 Master Hub & 3 Portals."},
-    {timestamp:"2026-12-23 15:06",area:"Brand Identity",change:"Approved Bharat Lens Logo Option 1 (Navy Gold) & YouTube Banner."}
-  ]
-};
 function render(d){
-  document.getElementById('grap-badge').textContent = d.grapStage || 'Stage 0';
+  document.getElementById('grap-badge').textContent = d.grapStage || 'Ready';
+  document.getElementById('plat-grid').innerHTML = (d.platforms||[]).map(p =>
+    `<div class="plat-box"><div style="font-weight:700;font-size:15px;">${p.name}</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#475569;margin:2px 0 6px;">${p.handle}</div><div style="font-size:12.5px;color:#059669;margin-bottom:8px;">${p.status}</div><a href="${p.url}" target="_blank">Open Platform ↗</a></div>`
+  ).join('');
   document.getElementById('register-body').innerHTML = (d.dailyRegister||[]).map(r =>
     `<tr><td>${r.date}</td><td><strong>${r.platform}</strong></td><td>${r.title}</td><td>${r.mode}</td><td><span class="pill">${r.status}</span></td><td>${r.reach}</td><td style="color:var(--muted)">${r.remarks}</td></tr>`
   ).join('');
-  document.getElementById('history-body').innerHTML = (d.historyLog||[]).map(h =>
+  const localHist = JSON.parse(localStorage.getItem('gs_history_log') || '[]');
+  const mergedHist = [...localHist, ...(d.historyLog||[])];
+  document.getElementById('history-body').innerHTML = mergedHist.map(h =>
     `<tr><td>${h.timestamp}</td><td><strong>${h.area}</strong></td><td>${h.change}</td></tr>`
   ).join('');
 }
-fetch('../../data/golden_star_state.json').then(r=>r.json()).then(render).catch(()=>render(FALLBACK));
+fetch('../../data/golden_star_state.json').then(r=>r.json()).then(render).catch(()=>{});
 </script>
 </body>
 </html>

@@ -10,20 +10,23 @@
 
 ## Chapter 1: Permanent Rules for Antigravity
 1. Always read `RULE_BOOK.md`, `WORKFLOW_ORDER.md`, and `HANDOFF.md` at the start of every session before executing work.
-2. Update `HANDOFF.md` after every significant milestone, change, or session stop so any new chat resumes seamlessly with zero context loss.
-3. Follow the Governing Body's orders strictly in sequence.
-4. **Storage Discipline:** Never bloat local SSD/RAM with unnecessary heavy files. Store all lightweight code, docs, portals, and reports on **GitHub** (excluding heavy video/audio) and archive heavy video/audio/content/reports on the **5 TB Premium Google Drive**.
+2. **Remote Sync Mandate (Before Every New Step):** Before starting any new step or production cycle, Antigravity MUST check if the Governing Body made any remote edits/additions/deletions to the Digital Constitution Rule Book or Workflow Order, immediately synchronize those changes into local files (`RULE_BOOK.md`, `WORKFLOW_ORDER.md`, `data/golden_star_state.json`, `HANDOFF.md`), log them in the History Logger, and push backup to GitHub.
+3. Update `HANDOFF.md` after every significant milestone, change, or session stop so any new chat resumes seamlessly with zero context loss.
+4. Follow the Governing Body's orders strictly in sequence.
+5. **Storage Discipline:** Never bloat local SSD/RAM with unnecessary heavy files. Store all lightweight code, docs, portals, and reports on **GitHub** (excluding heavy video/audio) and archive heavy video/audio/content/reports on the **5 TB Premium Google Drive**.
 
-## Chapter 2: Daily Steps or Orders
-- Session triggers when Governing Body (Umang) issues `"Start"` or First Order (`Step 3.05`).
-- Before content production, complete Steps 1–3 (`Rule Book` → `Handoff` → `Backup & Combined Platform Report Analysis`) and request the First Order.
-- If the Governing Body says *"choose yourself"*, execute **Expert Trend Analysis** across all 4 Combined Platforms before selecting topics.
-- Daily Target Production (Combined Platform):
+## Chapter 2: Daily Steps or Orders (Editable by Governing Body)
+- **Test Cycle Lock (23 December 2026 — Single-Item Test Run):**
+  - YouTube: 1 Short Video (and/or 1 Test Video)
+  - Instagram & Facebook Page: 1 Reel + 1 Infographic Post
+  - X (Twitter): Minimum **2 Posts** (2–3 crisp posts with visuals)
+- **Regular Daily Production Format (Effective Next Day Onward — Editable via Digital Constitution):**
   - **YouTube:** 1 Long Video + 1 Short Video
-  - **X (Twitter):** 1 Crisp Post (3–4 lines, Free-tier length) + 1–2 High-Value Visuals/Infographics
+  - **X (Twitter):** Minimum **2 Posts/day** (2–3 posts, 3–4 lines each + 1–2 visuals, Free-tier length)
   - **Instagram:** 1 Reel + 1 Post/Carousel
   - **Facebook Page:** 1 Reel + 1 Post
   - **Community Engagement:** Reply to viewer comments across all platforms in a warm, natural, human-like, respectful tone.
+- Session triggers when Governing Body (Umang) issues `"Start"` or First Order (`Step 3.05`). If instructed *"choose yourself"*, run **Expert Trend Analysis** across all 4 Combined Platforms before selecting topics.
 
 ## Chapter 3: Short-Term Goals
 - *(Flexible — To be filled/updated by Governing Body; current baseline: establish consistent daily output on `Bharat Lens`, optimize CTR & Retention, build initial audience velocity.)*

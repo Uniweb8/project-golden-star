@@ -4,22 +4,33 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Administrative Portal — Project Golden Star</title>
+<link rel="manifest" href="./manifest.json"/>
+<meta name="theme-color" content="#D97706"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--amber:#D97706;--red:#E11D48;--blue:#2563EB;}
+  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--navy:#1E3A8A;--amber:#D97706;--red:#E11D48;--blue:#2563EB;--green:#059669;}
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:28px;}
-  .wrap{max-width:1180px;margin:0 auto;}
-  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:24px;}
-  .btn{background:#0F172A;color:#fff;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;font-size:14px;}
-  .btn-out{background:#fff;color:var(--ink);border:1.5px solid var(--line);}
-  .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;}
-  .card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:22px;}
-  .item{border:1.5px solid var(--line);border-left:6px solid var(--blue);border-radius:12px;padding:16px;margin-bottom:14px;}
+  body{font-family:'Poppins','Segoe UI',sans-serif;background:var(--bg);color:var(--ink);padding:26px;animation:fadeIn .4s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .wrap{max-width:1200px;margin:0 auto;}
+  header{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(15,23,42,.05);margin-bottom:22px;}
+  h1{font-family:'Playfair Display',Georgia,serif;font-size:26px;color:var(--navy);}
+  .btn{background:#fff;color:var(--ink);border:1.5px solid var(--line);padding:8px 14px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;transition:all .16s;}
+  .btn:hover{transform:translateY(-1px);border-color:var(--amber);}
+  .btn-amber{background:var(--amber);color:#fff;border-color:var(--amber);}
+  .btn-green{background:var(--green);color:#fff;border-color:var(--green);}
+  .btn-blue{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;}
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 6px 20px rgba(15,23,42,.04);}
+  .item{border:1.5px solid var(--line);border-left:6px solid var(--blue);border-radius:14px;padding:16px;margin-bottom:14px;background:#fff;}
   .item.alert{border-left-color:var(--red);}
-  .badge{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:#EFF6FF;color:var(--blue);margin-bottom:6px;}
-  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin-bottom:12px;font-family:inherit;font-size:14px;}
+  .item.order{border-left-color:var(--amber);}
+  .badge{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#EFF6FF;color:var(--blue);margin-bottom:6px;}
+  input,select,textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin-bottom:12px;font-family:inherit;font-size:13.5px;}
   @media (max-width:860px){.grid{grid-template-columns:1fr;}}
-  @media print{.actions,.form-card{display:none;}}
+  @media print{body{background:#fff;padding:0;} .actions,.form-card,.item-btns{display:none!important;} .grid{grid-template-columns:1fr;}}
+  body.print-bw, body.print-bw *{color:#000!important;background:#fff!important;border-color:#000!important;box-shadow:none!important;}
 </style>
 </head>
 <body>
@@ -27,57 +38,68 @@
   <header>
     <div>
       <h1>🏛️ Administrative Portal</h1>
-      <div style="color:var(--muted);font-size:14px;margin-top:4px;">Governing Body (Human/Umang) ↔ Assistant Governing Body (Antigravity) • Issues, Proposals &amp; Orders</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:2px;">Governing Body (Human/Umang) ↔ Assistant Governing Body (Antigravity) • Orders, Proposals &amp; Alerts</div>
     </div>
-    <div class="actions" style="display:flex;gap:10px;">
-      <a class="btn btn-out" href="../golden-star-hub/index.html">← Master Hub</a>
-      <button class="btn" onclick="window.print()">🖨️ Print / Save PDF</button>
+    <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a class="btn" href="../golden-star-hub/index.html">← Back to Master Hub</a>
+      <button class="btn btn-green" id="pwa-install-btn" onclick="installGoldenStarApp('Golden Star Admin Portal')">📲 Install Web App</button>
+      <button class="btn btn-blue" onclick="printDesignedPDF()">🎨 Print Designed PDF</button>
+      <button class="btn" onclick="printSimpleBWPDF()">📄 Print Simple B&amp;W PDF</button>
     </div>
   </header>
 
   <div class="grid">
     <div class="card">
-      <h2 style="margin-bottom:14px;">Active Proposals, Alerts &amp; Governance Log</h2>
+      <h2 style="font-size:18px;margin-bottom:14px;color:var(--navy);">Active Proposals, Alerts &amp; Governance Log</h2>
       <div id="admin-list">Loading...</div>
     </div>
 
     <div class="card form-card">
-      <h2 style="margin-bottom:14px;">Add Instruction / Proposal</h2>
+      <h2 style="font-size:18px;margin-bottom:14px;color:var(--navy);">Log New Order / Instruction</h2>
       <select id="f-type">
-        <option value="Governing Body Order">Governing Body Order (Severe/Direct)</option>
+        <option value="Governing Body Order">Governing Body Order (Direct)</option>
         <option value="Instruction">Instruction / Rule Amendment</option>
         <option value="Proposal">Antigravity Proposal</option>
         <option value="Issue / Alert">System Issue / Alert</option>
       </select>
-      <input id="f-title" placeholder="Short title (e.g. Update GRAP-1 CTR Threshold)"/>
-      <textarea id="f-detail" rows="4" placeholder="Write exact instruction, amendment, or issue detail..."></textarea>
-      <button class="btn" style="width:100%;" onclick="addEntry()">Save to Local Admin Log</button>
+      <input id="f-title" placeholder="Short title (e.g. Update Daily X Quota)"/>
+      <textarea id="f-detail" rows="4" placeholder="Write exact order, amendment, or alert detail..."></textarea>
+      <button class="btn btn-amber" style="width:100%;justify-content:center;" onclick="addEntry()">+ Save to Admin Log</button>
     </div>
   </div>
 </div>
+<script src="../../data/firebase-config.js"></script>
+<script src="../shared/pwa-helper.js"></script>
 <script>
-let items = JSON.parse(localStorage.getItem('gs_admin_items') || 'null');
+let items = JSON.parse(localStorage.getItem('gs_admin_items_v2') || 'null');
 function render(){
-  document.getElementById('admin-list').innerHTML = (items||[]).map(x =>
-    `<div class="item ${x.type.includes('Alert')?'alert':''}">
+  document.getElementById('admin-list').innerHTML = (items||[]).map((x,i) =>
+    `<div class="item ${x.type.includes('Alert')?'alert':x.type.includes('Order')?'order':''}">
       <span class="badge">${x.type} • ${x.date}</span>
-      <h3>${x.title}</h3>
-      <p style="color:var(--muted);margin-top:6px;line-height:1.5;">${x.detail}</p>
-      <div style="font-size:12px;font-weight:700;color:#059669;margin-top:8px;">Status: ${x.status}</div>
+      <h3 style="font-size:16px;">${x.title}</h3>
+      <p style="color:var(--muted);font-size:13.5px;margin-top:6px;line-height:1.55;">${x.detail}</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;">
+        <span style="font-size:12px;font-weight:700;color:var(--green);">Status: ${x.status}</span>
+        <div class="item-btns" style="display:flex;gap:6px;">
+          <button class="btn" onclick="markResolved(${i})">✔ Resolve</button>
+          <button class="btn" style="color:var(--red);" onclick="delItem(${i})">🗑 Delete</button>
+        </div>
+      </div>
     </div>`
   ).join('');
 }
+function save(){ localStorage.setItem('gs_admin_items_v2', JSON.stringify(items)); render(); }
 function addEntry(){
   const title=document.getElementById('f-title').value.trim(), detail=document.getElementById('f-detail').value.trim();
   if(!title) return;
-  items.unshift({id:'ADM-'+Date.now(),date:new Date().toISOString().slice(0,10),type:document.getElementById('f-type').value,title,detail,status:'Logged'});
-  localStorage.setItem('gs_admin_items', JSON.stringify(items));
+  items.unshift({id:'ADM-'+Date.now(),date:new Date().toISOString().slice(0,10),type:document.getElementById('f-type').value,title,detail,status:'Active'});
   document.getElementById('f-title').value=''; document.getElementById('f-detail').value='';
-  render();
+  save();
 }
+function markResolved(i){ items[i].status='Resolved'; save(); }
+function delItem(i){ if(confirm('Delete this entry?')){ items.splice(i,1); save(); } }
 if(items){ render(); } else {
-  fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{ items=d.adminItems||[]; render(); })
-  .catch(()=>{ items=[{date:'2026-12-23',type:'Proposal',title:'Approved India Master SVG Map Lock',detail:'Verify and lock Survey of India compliant SVG map before first map-based video.',status:'Pending Review'}]; render(); });
+  fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{ items=d.adminItems||[]; render(); }).catch(()=>{ items=[]; render(); });
 }
 </script>
 </body>

@@ -3,71 +3,332 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Progress Report Action Portal — Project Golden Star</title>
+<title>Progress Report &amp; Digital Constitution — Project Golden Star</title>
+<link rel="manifest" href="./manifest.json"/>
+<meta name="theme-color" content="#2563EB"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--blue:#2563EB;--emerald:#059669;}
+  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--navy:#1E3A8A;--blue:#2563EB;--emerald:#059669;--amber:#D97706;--red:#E11D48;}
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:28px;}
-  .wrap{max-width:1200px;margin:0 auto;}
-  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:24px;}
-  .btn{background:#0F172A;color:#fff;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;font-size:14px;}
-  .btn-out{background:#fff;color:var(--ink);border:1.5px solid var(--line);}
-  .tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;}
-  .tab{padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;color:var(--muted);}
-  .tab.active{background:var(--blue);color:#fff;border-color:var(--blue);}
-  .panel{display:none;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(15,23,42,.04);}
-  .panel.active{display:block;}
-  pre{white-space:pre-wrap;font-family:'Segoe UI',sans-serif;line-height:1.65;font-size:15px;color:#1E293B;}
-  .rcard{border:1.5px solid var(--line);border-left:6px solid var(--emerald);border-radius:12px;padding:18px;margin-bottom:16px;}
-  @media print{.tabs,.actions{display:none;} .panel{display:block!important;margin-bottom:20px;box-shadow:none;}}
+  body{font-family:'Poppins','Segoe UI',sans-serif;background:var(--bg);color:var(--ink);padding:26px;animation:fadeIn .4s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .wrap{max-width:1240px;margin:0 auto;}
+  header{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(15,23,42,.05);margin-bottom:22px;}
+  h1{font-family:'Playfair Display',Georgia,serif;font-size:26px;color:var(--navy);}
+  .sub{color:var(--muted);font-size:13px;margin-top:2px;}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+  .btn{background:#fff;color:var(--ink);border:1.5px solid var(--line);padding:8px 14px;border-radius:10px;cursor:pointer;font-weight:600;font-size:12.5px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:all .16s;}
+  .btn:hover{transform:translateY(-1px);border-color:var(--blue);box-shadow:0 5px 12px rgba(15,23,42,.07);}
+  .btn-blue{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .btn-green{background:var(--emerald);color:#fff;border-color:var(--emerald);}
+  .btn-red{background:#FFF1F2;color:var(--red);border-color:#FECDD3;}
+  .tabs{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap;}
+  .tab{padding:10px 18px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:13.5px;color:var(--muted);transition:all .16s;}
+  .tab.active{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 6px 16px rgba(37,99,235,.22);}
+  .panel{display:none;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(15,23,42,.04);}
+  .panel.active{display:block;animation:fadeIn .3s ease;}
+  .toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px;padding-bottom:14px;border-bottom:1.5px solid var(--line);}
+  .search-input{padding:9px 14px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:13.5px;min-width:260px;}
+  .art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:16px;}
+  .art-card{border:1.5px solid var(--line);border-top:4px solid var(--blue);border-radius:16px;padding:18px;background:#FFFFFF;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:transform .16s;}
+  .art-card:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(15,23,42,.06);}
+  .art-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;}
+  .art-no{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:var(--blue);background:#EFF6FF;padding:4px 10px;border-radius:999px;}
+  .art-cat{font-size:11.5px;font-weight:700;color:var(--emerald);background:#ECFDF5;padding:3px 9px;border-radius:999px;}
+  .art-card h3{font-size:16px;margin-top:8px;color:var(--ink);}
+  .art-card p{font-size:13px;color:var(--muted);line-height:1.55;margin-top:6px;}
+  .card-btns{display:flex;gap:8px;padding-top:10px;border-top:1px solid #F1F5F9;}
+  .wf-list{display:flex;flex-direction:column;gap:12px;}
+  .wf-row{border:1.5px solid var(--line);border-left:6px solid var(--emerald);border-radius:14px;padding:16px 20px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;background:#FFFFFF;}
+  .rcard{border:1.5px solid var(--line);border-left:6px solid var(--blue);border-radius:14px;padding:18px;margin-bottom:14px;background:#F8FAFC;}
+  /* Modal */
+  .modal-bg{display:none;position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:100;align-items:center;justify-content:center;padding:20px;}
+  .modal-bg.open{display:flex;}
+  .modal{background:#fff;border-radius:18px;padding:24px;width:100%;max-width:560px;box-shadow:0 24px 60px rgba(15,23,42,.22);}
+  .modal h3{margin-bottom:14px;color:var(--navy);}
+  .modal label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px;}
+  .modal input,.modal textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:13.5px;margin-bottom:12px;}
+  @media print{
+    body{background:#fff;padding:0;}
+    .actions,.tabs,.toolbar,.card-btns{display:none!important;}
+    .panel{display:block!important;border:none;box-shadow:none;padding:0;margin-bottom:18px;}
+    .art-card,.wf-row,.rcard{break-inside:avoid;}
+  }
+  body.print-bw, body.print-bw *{color:#000!important;background:#fff!important;border-color:#000!important;box-shadow:none!important;}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div>
-      <h1>📊 Progress Report Action Portal</h1>
-      <div style="color:var(--muted);font-size:14px;margin-top:4px;">Project Golden Star • Bharat Lens • Reports + Rule Book + Workflow Order</div>
+      <h1>📊 Progress Report &amp; Digital Constitution</h1>
+      <div class="sub">Project Golden Star • Bharat Lens (@BharatLens_HQ) • Remote Editable Rule Book &amp; 14-Step Workflow</div>
     </div>
-    <div class="actions" style="display:flex;gap:10px;">
-      <a class="btn btn-out" href="../golden-star-hub/index.html">← Master Hub</a>
-      <button class="btn" onclick="window.print()">🖨️ Print / Save PDF</button>
+    <div class="actions">
+      <a class="btn" href="../golden-star-hub/index.html">← Back to Master Hub</a>
+      <button class="btn btn-green" id="pwa-install-btn" onclick="installGoldenStarApp('Golden Star Progress & Rule Book')">📲 Install Web App</button>
+      <button class="btn btn-blue" onclick="printDesignedPDF()">🎨 Print Designed PDF</button>
+      <button class="btn" onclick="printSimpleBWPDF()">📄 Print Simple B&amp;W PDF</button>
     </div>
   </header>
 
   <div class="tabs">
-    <button class="tab active" onclick="showTab('reports',this)">📈 Reports (Step 3 &amp; 3.4)</button>
-    <button class="tab" onclick="showTab('rulebook',this)">📘 Rule Book (23 Chapters)</button>
-    <button class="tab" onclick="showTab('workflow',this)">⚙️ Workflow Order (14 Steps)</button>
+    <button class="tab active" onclick="showTab('rulebook',this)">📜 Digital Constitution (Rule Book)</button>
+    <button class="tab" onclick="showTab('workflow',this)">⚙️ 14-Step Workflow Order</button>
+    <button class="tab" onclick="showTab('reports',this)">📈 Combined Platform Reports</button>
   </div>
 
-  <div class="panel active" id="panel-reports">
-    <h2 style="margin-bottom:14px;">Combined Platform Reports</h2>
-    <div id="reports-list">Loading reports...</div>
+  <!-- TAB 1: DIGITAL CONSTITUTION RULE BOOK -->
+  <div class="panel active" id="panel-rulebook">
+    <div class="toolbar">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <input class="search-input" id="rb-search" placeholder="Search articles, rules, GRAP, legal..." oninput="renderRuleBook()"/>
+        <span style="font-size:12.5px;color:var(--muted);" id="rb-count">23 Articles</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-blue" onclick="openRuleModal()">+ Add New Article</button>
+        <button class="btn" onclick="exportBackup()">⬇ Export Sync Backup (JSON)</button>
+      </div>
+    </div>
+    <div class="art-grid" id="rulebook-grid"></div>
   </div>
-  <div class="panel" id="panel-rulebook">
-    <h2 style="margin-bottom:14px;">Master Rule Book (Live)</h2>
-    <pre id="rulebook-text">Loading RULE_BOOK.md...</pre>
-  </div>
+
+  <!-- TAB 2: 14-STEP WORKFLOW ORDER -->
   <div class="panel" id="panel-workflow">
-    <h2 style="margin-bottom:14px;">Master Workflow Order (Live)</h2>
-    <pre id="workflow-text">Loading WORKFLOW_ORDER.md...</pre>
+    <div class="toolbar">
+      <div>
+        <h2 style="font-size:19px;">14-Step Master Workflow Order</h2>
+        <div style="font-size:12.5px;color:var(--muted);">Edit, add, or delete any operational step remotely. Changes are logged automatically.</div>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn btn-green" onclick="openWfModal()">+ Add Workflow Step</button>
+        <button class="btn" onclick="exportBackup()">⬇ Export Sync Backup</button>
+      </div>
+    </div>
+    <div class="wf-list" id="workflow-list"></div>
+  </div>
+
+  <!-- TAB 3: REPORTS -->
+  <div class="panel" id="panel-reports">
+    <h2 style="font-size:19px;margin-bottom:14px;">Step 3 &amp; Step 3.4 Combined Platform Reports</h2>
+    <div id="reports-list"></div>
   </div>
 </div>
+
+<!-- Rule Modal -->
+<div class="modal-bg" id="rule-modal">
+  <div class="modal">
+    <h3 id="rm-heading">Add / Edit Rule Book Article</h3>
+    <input type="hidden" id="rm-idx"/>
+    <label>Article Number (e.g. Article 24)</label>
+    <input id="rm-no" placeholder="Article 24"/>
+    <label>Article Title</label>
+    <input id="rm-title" placeholder="Title of the rule"/>
+    <label>Category</label>
+    <input id="rm-cat" placeholder="e.g. Daily Operations, Legal, GRAP, Custom"/>
+    <label>Rule Content</label>
+    <textarea id="rm-content" rows="5" placeholder="Write the exact constitutional rule..."></textarea>
+    <div style="display:flex;gap:10px;justify-content:flex-end;">
+      <button class="btn" onclick="closeModals()">Cancel</button>
+      <button class="btn btn-blue" onclick="saveRule()">Save Article</button>
+    </div>
+  </div>
+</div>
+
+<!-- Workflow Modal -->
+<div class="modal-bg" id="wf-modal">
+  <div class="modal">
+    <h3 id="wm-heading">Add / Edit Workflow Step</h3>
+    <input type="hidden" id="wm-idx"/>
+    <label>Step Number (e.g. Step 15)</label>
+    <input id="wm-no" placeholder="Step 15"/>
+    <label>Phase</label>
+    <input id="wm-phase" placeholder="Phase IV: Release"/>
+    <label>Step Title</label>
+    <input id="wm-title" placeholder="Step title"/>
+    <label>Description</label>
+    <textarea id="wm-desc" rows="4" placeholder="Describe the operational procedure..."></textarea>
+    <div style="display:flex;gap:10px;justify-content:flex-end;">
+      <button class="btn" onclick="closeModals()">Cancel</button>
+      <button class="btn btn-green" onclick="saveWf()">Save Step</button>
+    </div>
+  </div>
+</div>
+
+<script src="../../data/firebase-config.js"></script>
+<script src="../shared/pwa-helper.js"></script>
 <script>
+let state = { ruleBook: [], workflowOrder: [], reports: [] };
+
+function logHistory(area, change){
+  const list = JSON.parse(localStorage.getItem('gs_history_log') || '[]');
+  const now = new Date().toISOString().slice(0,16).replace('T',' ');
+  list.unshift({ timestamp: now, area, change });
+  localStorage.setItem('gs_history_log', JSON.stringify(list));
+}
+
 function showTab(name, btn){
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
   document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
   btn.classList.add('active');
   document.getElementById('panel-'+name).classList.add('active');
 }
+
+function renderRuleBook(){
+  const q = (document.getElementById('rb-search').value || '').toLowerCase();
+  const filtered = state.ruleBook.map((r,i)=>({...r,_i:i})).filter(r =>
+    (r.artNo+' '+r.title+' '+r.category+' '+r.content).toLowerCase().includes(q)
+  );
+  document.getElementById('rb-count').textContent = `${filtered.length} of ${state.ruleBook.length} Articles`;
+  document.getElementById('rulebook-grid').innerHTML = filtered.map(r => `
+    <div class="art-card">
+      <div>
+        <div class="art-meta"><span class="art-no">${r.artNo}</span><span class="art-cat">${r.category}</span></div>
+        <h3>${r.title}</h3>
+        <p>${r.content}</p>
+      </div>
+      <div class="card-btns">
+        <button class="btn" onclick="openRuleModal(${r._i})">✏️ Edit</button>
+        <button class="btn btn-red" onclick="deleteRule(${r._i})">🗑 Delete</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderWorkflow(){
+  document.getElementById('workflow-list').innerHTML = state.workflowOrder.map((w, i) => `
+    <div class="wf-row">
+      <div>
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:4px;">
+          <span class="art-no">${w.stepNo}</span>
+          <span class="art-cat">${w.phase}</span>
+        </div>
+        <h3 style="font-size:16px;">${w.title}</h3>
+        <p style="font-size:13.5px;color:var(--muted);margin-top:4px;line-height:1.5;">${w.description}</p>
+      </div>
+      <div style="display:flex;gap:6px;flex-shrink:0;">
+        <button class="btn" onclick="openWfModal(${i})">✏️ Edit</button>
+        <button class="btn btn-red" onclick="deleteWf(${i})">🗑</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderReports(){
+  document.getElementById('reports-list').innerHTML = (state.reports||[]).map(r => `
+    <div class="rcard">
+      <strong>${r.id} • ${r.stage}</strong> <span style="color:var(--muted);font-size:12.5px;">(${r.date})</span>
+      <p style="margin-top:8px;font-size:13.5px;line-height:1.55;">${r.summary}</p>
+    </div>
+  `).join('');
+}
+
+function persist(){
+  localStorage.setItem('gs_rulebook_v2', JSON.stringify(state.ruleBook));
+  localStorage.setItem('gs_workflow_v2', JSON.stringify(state.workflowOrder));
+}
+
+function openRuleModal(idx){
+  const isEdit = typeof idx === 'number';
+  document.getElementById('rm-heading').textContent = isEdit ? 'Edit Rule Book Article' : 'Add New Rule Book Article';
+  document.getElementById('rm-idx').value = isEdit ? idx : '';
+  const r = isEdit ? state.ruleBook[idx] : { artNo: 'Article ' + (state.ruleBook.length + 1), title: '', category: 'Custom', content: '' };
+  document.getElementById('rm-no').value = r.artNo;
+  document.getElementById('rm-title').value = r.title;
+  document.getElementById('rm-cat').value = r.category;
+  document.getElementById('rm-content').value = r.content;
+  document.getElementById('rule-modal').classList.add('open');
+}
+
+function saveRule(){
+  const idxVal = document.getElementById('rm-idx').value;
+  const obj = {
+    id: 'ART-' + Date.now(),
+    artNo: document.getElementById('rm-no').value.trim(),
+    title: document.getElementById('rm-title').value.trim(),
+    category: document.getElementById('rm-cat').value.trim() || 'General',
+    content: document.getElementById('rm-content').value.trim()
+  };
+  if(!obj.title || !obj.content) return alert('Please enter Title and Content.');
+  if(idxVal !== ''){
+    state.ruleBook[Number(idxVal)] = obj;
+    logHistory('Rule Book', `Edited ${obj.artNo}: ${obj.title}`);
+  } else {
+    state.ruleBook.push(obj);
+    logHistory('Rule Book', `Added ${obj.artNo}: ${obj.title}`);
+  }
+  persist(); closeModals(); renderRuleBook();
+}
+
+function deleteRule(idx){
+  const r = state.ruleBook[idx];
+  if(!confirm(`Delete ${r.artNo} — "${r.title}"?`)) return;
+  state.ruleBook.splice(idx, 1);
+  logHistory('Rule Book', `Deleted ${r.artNo}: ${r.title}`);
+  persist(); renderRuleBook();
+}
+
+function openWfModal(idx){
+  const isEdit = typeof idx === 'number';
+  document.getElementById('wm-heading').textContent = isEdit ? 'Edit Workflow Step' : 'Add New Workflow Step';
+  document.getElementById('wm-idx').value = isEdit ? idx : '';
+  const w = isEdit ? state.workflowOrder[idx] : { stepNo: 'Step ' + (state.workflowOrder.length + 1), phase: 'Custom Phase', title: '', description: '' };
+  document.getElementById('wm-no').value = w.stepNo;
+  document.getElementById('wm-phase').value = w.phase;
+  document.getElementById('wm-title').value = w.title;
+  document.getElementById('wm-desc').value = w.description;
+  document.getElementById('wf-modal').classList.add('open');
+}
+
+function saveWf(){
+  const idxVal = document.getElementById('wm-idx').value;
+  const obj = {
+    id: 'WF-' + Date.now(),
+    stepNo: document.getElementById('wm-no').value.trim(),
+    phase: document.getElementById('wm-phase').value.trim() || 'Operations',
+    title: document.getElementById('wm-title').value.trim(),
+    description: document.getElementById('wm-desc').value.trim()
+  };
+  if(!obj.title || !obj.description) return alert('Please enter Step Title and Description.');
+  if(idxVal !== ''){
+    state.workflowOrder[Number(idxVal)] = obj;
+    logHistory('Workflow Order', `Edited ${obj.stepNo}: ${obj.title}`);
+  } else {
+    state.workflowOrder.push(obj);
+    logHistory('Workflow Order', `Added ${obj.stepNo}: ${obj.title}`);
+  }
+  persist(); closeModals(); renderWorkflow();
+}
+
+function deleteWf(idx){
+  const w = state.workflowOrder[idx];
+  if(!confirm(`Delete ${w.stepNo} — "${w.title}"?`)) return;
+  state.workflowOrder.splice(idx, 1);
+  logHistory('Workflow Order', `Deleted ${w.stepNo}: ${w.title}`);
+  persist(); renderWorkflow();
+}
+
+function closeModals(){
+  document.querySelectorAll('.modal-bg').forEach(m=>m.classList.remove('open'));
+}
+
+function exportBackup(){
+  const blob = new Blob([JSON.stringify({ updatedAt: new Date().toISOString(), ruleBook: state.ruleBook, workflowOrder: state.workflowOrder }, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'golden_star_constitution_backup.json';
+  a.click();
+}
+
 fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{
-  document.getElementById('reports-list').innerHTML = (d.reports||[]).map(r=>
-    `<div class="rcard"><strong>${r.id} • ${r.stage}</strong> <span style="color:var(--muted);font-size:13px;">(${r.date})</span><p style="margin-top:8px;line-height:1.5;">${r.summary}</p></div>`
-  ).join('');
-}).catch(()=>{ document.getElementById('reports-list').innerHTML = '<div class="rcard"><strong>RPT-001 • Baseline Setup Report</strong><p style="margin-top:8px;">All tools, Rule Book, Workflow Order and 4 Portals initialized.</p></div>'; });
-fetch('../../RULE_BOOK.md').then(r=>r.text()).then(t=>document.getElementById('rulebook-text').textContent=t).catch(()=>document.getElementById('rulebook-text').textContent='Open via local server or GitHub Pages to auto-load RULE_BOOK.md.');
-fetch('../../WORKFLOW_ORDER.md').then(r=>r.text()).then(t=>document.getElementById('workflow-text').textContent=t).catch(()=>document.getElementById('workflow-text').textContent='Open via local server or GitHub Pages to auto-load WORKFLOW_ORDER.md.');
+  const savedRB = JSON.parse(localStorage.getItem('gs_rulebook_v2') || 'null');
+  const savedWF = JSON.parse(localStorage.getItem('gs_workflow_v2') || 'null');
+  state.ruleBook = savedRB || d.ruleBook || [];
+  state.workflowOrder = savedWF || d.workflowOrder || [];
+  state.reports = d.reports || [];
+  renderRuleBook(); renderWorkflow(); renderReports();
+});
 </script>
 </body>
 </html>

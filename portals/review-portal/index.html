@@ -3,25 +3,36 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Review Portal (Local) — Project Golden Star</title>
+<title>Content Review Portal — Project Golden Star</title>
+<link rel="manifest" href="./manifest.json"/>
+<meta name="theme-color" content="#059669"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--blue:#2563EB;--green:#059669;--red:#E11D48;--amber:#D97706;}
+  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--navy:#1E3A8A;--blue:#2563EB;--green:#059669;--red:#E11D48;--amber:#D97706;}
   *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:28px;}
+  body{font-family:'Poppins','Segoe UI',sans-serif;background:var(--bg);color:var(--ink);padding:26px;animation:fadeIn .4s ease;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   .wrap{max-width:1240px;margin:0 auto;}
-  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:22px;}
-  .btn{background:#0F172A;color:#fff;border:none;padding:9px 16px;border-radius:10px;cursor:pointer;font-weight:700;text-decoration:none;font-size:13px;}
-  .btn-out{background:#fff;color:var(--ink);border:1.5px solid var(--line);}
-  .btn-accept{background:var(--green);} .btn-reject{background:var(--red);} .btn-mark{background:var(--amber);}
+  header{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(15,23,42,.05);margin-bottom:20px;}
+  h1{font-family:'Playfair Display',Georgia,serif;font-size:26px;color:var(--navy);}
+  .btn{background:#fff;color:var(--ink);border:1.5px solid var(--line);padding:8px 14px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;transition:all .16s;}
+  .btn:hover{transform:translateY(-1px);border-color:var(--green);}
+  .btn-accept{background:var(--green);color:#fff;border-color:var(--green);}
+  .btn-reject{background:var(--red);color:#fff;border-color:var(--red);}
+  .btn-mark{background:var(--amber);color:#fff;border-color:var(--amber);}
+  .btn-blue{background:var(--blue);color:#fff;border-color:var(--blue);}
   .ptabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;}
-  .ptab{padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;color:var(--muted);}
-  .ptab.active{background:#0F172A;color:#fff;border-color:#0F172A;}
-  .rcard{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:22px;margin-bottom:20px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start;}
-  video,img{width:100%;border-radius:12px;border:1px solid var(--line);background:#000;}
+  .ptab{padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:13px;color:var(--muted);}
+  .ptab.active{background:var(--navy);color:#fff;border-color:var(--navy);}
+  .rcard{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px;margin-bottom:20px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start;box-shadow:0 6px 20px rgba(15,23,42,.04);}
+  video,img{width:100%;border-radius:12px;border:1.5px solid var(--line);background:#F1F5F9;}
   .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;}
-  textarea{width:100%;padding:10px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:14px;}
-  .status-pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700;background:#EFF6FF;color:var(--blue);}
+  textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:13.5px;}
+  .status-pill{display:inline-block;font-family:'JetBrains Mono',monospace;padding:4px 12px;border-radius:999px;font-size:11.5px;font-weight:700;background:#EFF6FF;color:var(--blue);}
   @media (max-width:860px){.rcard{grid-template-columns:1fr;}}
+  @media print{body{background:#fff;padding:0;} .actions,.ptabs,.controls{display:none!important;}}
+  body.print-bw, body.print-bw *{color:#000!important;background:#fff!important;border-color:#000!important;box-shadow:none!important;}
 </style>
 </head>
 <body>
@@ -29,10 +40,13 @@
   <header>
     <div>
       <h1>🎬 Local Content Review Portal</h1>
-      <div style="color:var(--muted);font-size:14px;margin-top:4px;">Direct local preview (Zero GitHub upload bloat) • Accept / Reject / Mark / Feedback</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:2px;">Direct Local HD Media Preview (Zero GitHub Bloat) • Accept / Reject / Mark / Feedback</div>
     </div>
-    <div style="display:flex;gap:10px;">
-      <a class="btn btn-out" href="../golden-star-hub/index.html">← Master Hub</a>
+    <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a class="btn" href="../golden-star-hub/index.html">← Back to Master Hub</a>
+      <button class="btn btn-accept" id="pwa-install-btn" onclick="installGoldenStarApp('Golden Star Review Portal')">📲 Install Web App</button>
+      <button class="btn btn-blue" onclick="printDesignedPDF()">🎨 Print Designed PDF</button>
+      <button class="btn" onclick="printSimpleBWPDF()">📄 Print Simple B&amp;W PDF</button>
       <button class="btn btn-accept" onclick="copyDoneSummary()">✅ Export "DONE" Summary</button>
     </div>
   </header>
@@ -47,15 +61,16 @@
 
   <div id="queue">Loading review queue...</div>
 </div>
+<script src="../../data/firebase-config.js"></script>
+<script src="../shared/pwa-helper.js"></script>
 <script>
-let queue = [];
-let currentFilter = 'All';
-let decisions = JSON.parse(localStorage.getItem('gs_review_decisions') || '{}');
+let queue = [], currentFilter = 'All';
+let decisions = JSON.parse(localStorage.getItem('gs_review_decisions_v2') || '{}');
 
 function setDecision(id, status){
   const fb = document.getElementById('fb-'+id)?.value || '';
   decisions[id] = { status, feedback: fb, at: new Date().toLocaleTimeString() };
-  localStorage.setItem('gs_review_decisions', JSON.stringify(decisions));
+  localStorage.setItem('gs_review_decisions_v2', JSON.stringify(decisions));
   render();
 }
 function filterPlat(p, btn){
@@ -66,7 +81,7 @@ function filterPlat(p, btn){
 }
 function render(){
   const list = currentFilter === 'All' ? queue : queue.filter(x => x.platform === currentFilter);
-  if(!list.length){ document.getElementById('queue').innerHTML = '<p style="color:var(--muted);">No drafts queued for this platform yet.</p>'; return; }
+  if(!list.length){ document.getElementById('queue').innerHTML = '<div class="rcard" style="display:block;"><p style="color:var(--muted);">No drafts queued for this platform yet.</p></div>'; return; }
   document.getElementById('queue').innerHTML = list.map(item => {
     const dec = decisions[item.id] || { status: item.status, feedback: '' };
     const isVid = item.localFile.endsWith('.mp4');
@@ -75,14 +90,14 @@ function render(){
       <div>${media}</div>
       <div>
         <span class="status-pill">${item.platform} • ${item.type} • ${dec.status}</span>
-        <h2 style="margin:10px 0 6px;">${item.title}</h2>
-        <p style="color:var(--muted);font-size:14px;line-height:1.5;">${item.notes}</p>
+        <h2 style="font-size:20px;margin:10px 0 6px;">${item.title}</h2>
+        <p style="color:var(--muted);font-size:13.5px;line-height:1.55;">${item.notes}</p>
         <div class="controls">
           <button class="btn btn-accept" onclick="setDecision('${item.id}','Accepted')">✔ Accept</button>
           <button class="btn btn-mark" onclick="setDecision('${item.id}','Marked for Revision')">⚑ Mark</button>
           <button class="btn btn-reject" onclick="setDecision('${item.id}','Rejected')">✖ Reject</button>
         </div>
-        <textarea id="fb-${item.id}" rows="3" placeholder="Write instruction / change request for Antigravity...">${dec.feedback||''}</textarea>
+        <textarea id="fb-${item.id}" rows="3" placeholder="Write instruction or revision note for Antigravity...">${dec.feedback||''}</textarea>
       </div>
     </div>`;
   }).join('');
@@ -93,7 +108,7 @@ function copyDoneSummary(){
     return `${i.id} (${i.platform} - ${i.title}): ${d.status}${d.feedback ? ' | Note: '+d.feedback : ''}`;
   }).join('\n');
   navigator.clipboard?.writeText("DONE — Governing Body Review:\n" + summary);
-  alert("Review summary copied! Paste in chat or tell Antigravity 'Done'.\n\n" + summary);
+  alert("Review summary copied! Tell Antigravity 'Done'.\n\n" + summary);
 }
 fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{ queue=d.reviewQueue||[]; render(); })
 .catch(()=>{ queue=[{id:'REV-001',platform:'YouTube',type:'Sample Video (1080p HD)',title:"India's 9th UNSC Term Bid — Bharat Lens",localFile:'../../../content-studio/output/long/BharatLens_Claribel_Expressive_Sample.mp4',status:'Ready for Review',notes:'Claribel Dervla expressive voice sample.'}]; render(); });
