@@ -14,7 +14,7 @@
 
 ## Changed Files
 - `QUALITY_BLACKLIST.md` — **NEW (Article 26 Binding):** Permanent Zero-Repeat Checklist encoding all 18 engineering fixes from Governing Body's 5-page Video Audit PDF.
-- `RULE_BOOK.md` — Added Chapters 24, 25, 26 & **27 (X Strategic Engagement & 4-Hour Auto-Stop Continuous Reply Mode)**.
+- `RULE_BOOK.md` — Added Chapters 24, 25, 26, 27 & **28 (Multi-Cycle Daily Execution: up to 4 editable cycles/day, upload-first parallel priority)**.
 - `data/golden_star_state.json` — Step 14 Portal Confirmation, live URLs, Article 25, Date-wise `reviewQueue` marked Published.
 - `portals/golden-star-hub/index.html` — Added Master Reference PDF download buttons & 25-Article label.
 - `portals/review-portal/index.html` — Added Date-wise filter bar, date headers, and Art. 24 auto-sync visual states.

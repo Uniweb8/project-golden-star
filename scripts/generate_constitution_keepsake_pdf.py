@@ -434,7 +434,7 @@ HTML = r"""<!DOCTYPE html>
 <div class="page-break"></div>
 <div class="part-head">
   <strong>Part I — The Digital Constitution (Rule Book)</strong>
-  <span>ARTICLES 20 TO 27 • ETHICS &amp; GOVERNANCE AMENDMENTS</span>
+  <span>ARTICLES 20 TO 28 • ETHICS &amp; GOVERNANCE AMENDMENTS</span>
 </div>
 
 <div class="art-box">
@@ -495,6 +495,15 @@ HTML = r"""<!DOCTYPE html>
   <ul>
     <li><strong>Daily Quotas:</strong> Mandatory <strong>20–40</strong> original, data-backed replies/quote-tweets daily on trending &amp; major geopolitics accounts (IG ~10 optional; FB optional).</li>
     <li><strong>Special Command ("Twitter Automated Unlimited Comment"):</strong> When explicitly ordered by the Governing Body, runs continuous human-paced strategic replying with a mandatory <strong>4-hour auto-stop cap</strong> (resumes only on <em>"Continue"</em>), plus instant stop on user command, app close, network/credit limit, or any X rate-limit/CAPTCHA warning.</li>
+  </ul>
+</div>
+
+<div class="art-box">
+  <div class="art-title-row"><span class="art-title">Article 28 — Multi-Cycle Daily Execution &amp; Editable Cap (Max 4/Day)</span><span class="art-cat">Amendment • 23 Dec 2026</span></div>
+  <p>Authorizes multiple production-and-upload cycles within a single day whenever directed by the Governing Body:</p>
+  <ul>
+    <li><strong>Default Daily Cap:</strong> Up to <strong>4 complete Workflow Cycles per day</strong> (remotely adjustable up or down in the Digital Constitution by the Governing Body).</li>
+    <li><strong>Upload-First Priority:</strong> Always finish scheduled platform uploads first using parallel agents, followed by strategic engagement/replies, maintaining healthy 3–4 hour spacing between posts to avoid algorithmic cannibalization.</li>
   </ul>
 </div>
 
@@ -672,7 +681,7 @@ HTML = r"""<!DOCTYPE html>
 
 <div class="footer">
   <span><strong>Project Golden Star</strong> • Brand: Bharat Lens (@BharatLens_HQ)</span>
-  <span>Private Keepsake Edition (Pure B&amp;W) • 27 Articles &amp; 14-Step Workflow • 23 Dec 2026</span>
+  <span>Private Keepsake Edition (Pure B&amp;W) • 28 Articles &amp; 14-Step Workflow • 23 Dec 2026</span>
 </div>
 
 </body>

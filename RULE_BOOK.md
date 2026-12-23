@@ -133,3 +133,9 @@
   - **Mandatory 4-Hour Auto-Stop Cap:** Automatically pauses after **4 hours** of continuous operation and waits for an explicit *"Continue"* order from the Governing Body before starting another 4-hour block.
   - **Immediate Safety Stop Conditions:** Halts instantly if the Governing Body says *"Stop"*, the app closes, network disconnects, credit/usage limits are reached, or X displays any rate-limit / CAPTCHA / account-safety prompt.
   - **Anti-Shadowban Human Pacing:** To protect `@BharatLens_HQ` (new account) from spam locks or shadowbans, replies MUST be spaced naturally (100% unique text, human-like 3–6 minute intervals, zero repetitive bot behavior).
+
+## Chapter 28: Multi-Cycle Daily Execution & Editable Daily Cap
+- **Not Limited to Once Daily:** The 14-Step Workflow Order is not restricted to a single run per day. The Governing Body (Human / Umang) may issue multiple daily orders to run multiple full production-and-upload cycles on the same day.
+- **Default Constitutional Cap (4 Cycles/Day):** A maximum of **4 complete Workflow Cycles per calendar day** is permitted by default (to preserve craft quality, prevent platform spam-throttling, and maintain healthy 3–4 hour spacing between posts).
+- **Remotely Editable Cap:** The Governing Body holds sole authority to increase or decrease this daily cycle cap at any time via the Digital Constitution portal.
+- **Upload-First Parallel Execution:** Whenever multiple tasks run (including X engagement), Antigravity shall prioritize completing scheduled content uploads FIRST (leveraging parallel agents where appropriate), followed by strategic engagement/replies.
