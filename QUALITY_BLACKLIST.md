@@ -49,6 +49,25 @@
 ---
 
 ## 4. Export & Upload Technical Standards
-- [ ] **Broadcast Render Spec:** `1080×1920` (9:16), **`60fps`** (smooth motion graphics), H.264 MP4 **`15–20 Mbps`**, Audio **`48 kHz / 320 kbps AAC`**.
+- [ ] **Broadcast Render Spec (YouTube Shorts):** `1080×1920` (9:16), **`60fps`** (smooth motion graphics), H.264 MP4 **`15–20 Mbps`**, Audio **`48 kHz / 320 kbps AAC`**.
 - [ ] **Short Punchy Title (`<= 60 chars`):** Curiosity + primary keyword + `#shorts #geopolitics`.
 - [ ] **Pinned Comment:** Immediately pin the debatable engagement question right after publishing.
+
+---
+
+## 5. "1 Master Video → 3 Platform-Native Viral Versions" (NEVER Upload Same File to YT, IG & FB!)
+- [ ] **Universal Safe Zone (Master Edit `1080×1920`):** Keep ALL core graphics & captions inside: **Top `220px`**, **Bottom `520px`**, **Right `180px`**, **Left `60px`** clear (safe on YT `480px`, IG `420px`, and FB's heaviest `520px` UI).
+- [ ] **Zero Cross-App Watermarks:** NEVER re-upload a downloaded YT/IG video. Export 3 clean native files directly from our render pipeline (optional subtle 40% opacity `@BharatLens_HQ` in top safe corner).
+- [ ] **Version A — YouTube Shorts (`28–35s` | `60fps`, `15–20 Mbps`):**
+  - **Seamless Loop** ending grammatically tied to `00:00` + silent Subscribe popup at ~25s (NEVER say *"Follow"*).
+- [ ] **Version B — Instagram Reels (`25–35s` | `30fps` SAFE, `10–15 Mbps` Rec.709):**
+  - Export at **`30fps`** (prevents IG's 60fps blur compression!).
+  - Custom high-contrast **Cover Image (`1080×1920` with main text strictly inside center `1080×1350` 4:5 grid box)** — never leave a random video frame!
+  - Include **1-Screen Fact Summary Value Card** (`00:25–00:30`) + `"Save & Share + Follow"` CTA (optional Keyword Comment DM trigger).
+  - **Caption SEO Format:** Line 1 Hook + 4–5 extra value bullets (triggers 2–3x background replays while reading!) + **only 3–5 precise hashtags** + max 3 Topics.
+  - *(Optional in-app boost: Add Trending Instrumental/News Audio `↗️` at 3–5% volume with Original Audio at 100%; keep "Upload at highest quality" ON.)*
+- [ ] **Version C — Facebook Reels (`35–55s` or Modular FB Edit | `30/60fps`, `12–16 Mbps` — Native Upload!):**
+  - **Upload Natively & Separately** in Meta Business Suite (do NOT blindly cross-post from IG) so FB gets its own custom thumbnail, question-first caption, and monetization tags.
+  - **00:00 Mute-Friendly Opening Banner:** Bold high-contrast yellow/black Hindi banner in upper-middle frame at `00:00` (50%+ FB users scroll muted!).
+  - **15–20% Larger Font Size** for Tier-2/3 small-screen readability + strong curiosity/pride hook + explicit debatable CTA (*"हाँ या नहीं — कमेंट में अपनी राय लिखें!"*).
+- [ ] **Golden 15 Minutes Rule (All 3 Platforms):** Within 1 minute of publishing, post & pin the debatable question as the first comment; reply to the first 5–10 comments within 30 minutes.
