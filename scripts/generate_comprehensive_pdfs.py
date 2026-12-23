@@ -66,7 +66,7 @@ def build_html(bw: bool = False) -> str:
   .mono {{ font-family: Consolas, monospace; font-size: 8pt; }}
   .grid2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }}
   .box {{ border-radius: 10px; padding: 10px 12px; }}
-  .compact td, .compact th {{ padding: 3px 5px; font-size: 7.6pt; line-height: 1.28; }}
+  .compact td, .compact th {{ padding: 2.2px 5px; font-size: 7.3pt; line-height: 1.24; }}
   .footer {{ margin-top: 8px; border-top: 1px solid #94A3B8; padding-top: 4px; font-size: 8pt; display: flex; justify-content: space-between; }}
   {theme_css}
 </style>
