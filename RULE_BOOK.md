@@ -112,4 +112,7 @@
 ## Chapter 24: Verbal / Chat Approval Equivalence (Mandatory)
 - If the Governing Body (Human / Umang) does not click Accept/Reject buttons on the Review Portal and instead provides approval, rejection, revision instructions, or discretion orally/in chat (e.g., *"All accepted"*, *"Accept A, change B"*, or *"Proceed at your own discretion"*), such chat/verbal approval carries **100% equal legal and operational weight** to Review Portal button actions. Antigravity shall automatically update the Review Portal status, log it in the History Logger, and execute immediately.
 
-## Chapter 25: [Reserved for Future Amendment]
+## Chapter 25: Full-Auto Mode (Pre-Approved End-to-End Execution)
+- On days when the Governing Body (Human / Umang) is busy and **explicitly orders at Step 3.05 (First Order)** to run **100% Automated / Start-to-End Automatic** (pre-approving the cycle in Phase I), the **Manual Review Stage (Step 6)** is formally **skipped** for that day.
+- Under Article 25 Full-Auto Mode, Antigravity is authorized to execute the entire daily cycle end-to-end: Production (Step 3.1–3.3) → Deep Compliance & Quality Audit (Step 3.4 & Step 9) → Auto-Approve in the Local Review Portal (tagged `Auto-Approved — Art. 25`) → Launch/Schedule across all active platforms (Step 11–12) → Checkup & Portal Confirmation (Step 13–14).
+- **Normal Days Safeguard:** If the Governing Body simply says *"Start"* without explicitly invoking 100% Full-Auto Mode, standard Step 6 Governing Body Review remains mandatory.

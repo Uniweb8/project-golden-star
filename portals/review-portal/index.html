@@ -14,7 +14,7 @@
   body{font-family:'Poppins','Segoe UI',sans-serif;background:var(--bg);color:var(--ink);padding:26px;animation:fadeIn .4s ease;}
   @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   .wrap{max-width:1240px;margin:0 auto;}
-  header{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(15,23,42,.05);margin-bottom:20px;}
+  header{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:20px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(15,23,42,.05);margin-bottom:18px;}
   h1{font-family:'Playfair Display',Georgia,serif;font-size:26px;color:var(--navy);}
   .btn{background:#fff;color:var(--ink);border:1.5px solid var(--line);padding:8px 14px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;font-size:12.5px;display:inline-flex;align-items:center;gap:6px;transition:all .16s;}
   .btn:hover{transform:translateY(-1px);border-color:var(--green);}
@@ -22,16 +22,24 @@
   .btn-reject{background:var(--red);color:#fff;border-color:var(--red);}
   .btn-mark{background:var(--amber);color:#fff;border-color:var(--amber);}
   .btn-blue{background:var(--blue);color:#fff;border-color:var(--blue);}
-  .ptabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;}
-  .ptab{padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:13px;color:var(--muted);}
+  .filter-bar{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:20px;display:flex;flex-direction:column;gap:12px;}
+  .filter-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+  .flabel{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-right:4px;}
+  .ptab,.dtab{padding:7px 15px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:12.5px;color:var(--muted);transition:all .15s;}
   .ptab.active{background:var(--navy);color:#fff;border-color:var(--navy);}
-  .rcard{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px;margin-bottom:20px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start;box-shadow:0 6px 20px rgba(15,23,42,.04);}
+  .dtab.active{background:var(--green);color:#fff;border-color:var(--green);}
+  .date-heading{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:800;color:var(--navy);background:#EFF6FF;border-left:5px solid var(--blue);padding:9px 16px;border-radius:10px;margin:20px 0 12px;display:flex;justify-content:space-between;align-items:center;}
+  .rcard{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:22px;margin-bottom:18px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start;box-shadow:0 6px 20px rgba(15,23,42,.04);}
+  .rcard.is-accepted{border-color:#A7F3D0;background:#FAFFFC;}
   video,img{width:100%;border-radius:12px;border:1.5px solid var(--line);background:#F1F5F9;}
   .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;}
   textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:13.5px;}
-  .status-pill{display:inline-block;font-family:'JetBrains Mono',monospace;padding:4px 12px;border-radius:999px;font-size:11.5px;font-weight:700;background:#EFF6FF;color:var(--blue);}
+  .status-pill{display:inline-block;font-family:'JetBrains Mono',monospace;padding:5px 12px;border-radius:999px;font-size:11.5px;font-weight:700;background:#EFF6FF;color:var(--blue);}
+  .st-accepted{background:#ECFDF5!important;color:#047857!important;border:1px solid #A7F3D0;}
+  .st-marked{background:#FFFBEB!important;color:#B45309!important;border:1px solid #FDE68A;}
+  .st-rejected{background:#FFF1F2!important;color:#BE123C!important;border:1px solid #FECDD3;}
   @media (max-width:860px){.rcard{grid-template-columns:1fr;}}
-  @media print{body{background:#fff;padding:0;} .actions,.ptabs,.controls{display:none!important;}}
+  @media print{body{background:#fff;padding:0;} .actions,.filter-bar,.controls{display:none!important;}}
   body.print-bw, body.print-bw *{color:#000!important;background:#fff!important;border-color:#000!important;box-shadow:none!important;}
 </style>
 </head>
@@ -40,7 +48,7 @@
   <header>
     <div>
       <h1>🎬 Local Content Review Portal</h1>
-      <div style="color:var(--muted);font-size:13px;margin-top:2px;">Direct Local HD Media Preview (Zero GitHub Bloat) • Accept / Reject / Mark / Feedback</div>
+      <div style="color:var(--muted);font-size:13px;margin-top:2px;">Date-Wise HD Media Preview • Auto-Synced with Verbal Approvals (Article 24)</div>
     </div>
     <div class="actions" style="display:flex;gap:8px;flex-wrap:wrap;">
       <a class="btn" href="../golden-star-hub/index.html">← Back to Master Hub</a>
@@ -51,12 +59,19 @@
     </div>
   </header>
 
-  <div class="ptabs">
-    <button class="ptab active" onclick="filterPlat('All',this)">All Platforms</button>
-    <button class="ptab" onclick="filterPlat('YouTube',this)">YouTube</button>
-    <button class="ptab" onclick="filterPlat('X (Twitter)',this)">X (Twitter)</button>
-    <button class="ptab" onclick="filterPlat('Instagram',this)">Instagram</button>
-    <button class="ptab" onclick="filterPlat('Facebook',this)">Facebook</button>
+  <div class="filter-bar">
+    <div class="filter-row" id="date-tabs">
+      <span class="flabel">📅 Date:</span>
+      <button class="dtab active" onclick="filterDate('All',this)">All Dates</button>
+    </div>
+    <div class="filter-row">
+      <span class="flabel">🌐 Platform:</span>
+      <button class="ptab active" onclick="filterPlat('All',this)">All Platforms</button>
+      <button class="ptab" onclick="filterPlat('YouTube',this)">YouTube</button>
+      <button class="ptab" onclick="filterPlat('X (Twitter)',this)">X (Twitter)</button>
+      <button class="ptab" onclick="filterPlat('Instagram',this)">Instagram</button>
+      <button class="ptab" onclick="filterPlat('Facebook',this)">Facebook</button>
+    </div>
   </div>
 
   <div id="queue">Loading review queue...</div>
@@ -64,7 +79,7 @@
 <script src="../../data/firebase-config.js"></script>
 <script src="../shared/pwa-helper.js"></script>
 <script>
-let queue = [], currentFilter = 'All';
+let queue = [], currentPlat = 'All', currentDate = 'All';
 let decisions = JSON.parse(localStorage.getItem('gs_review_decisions_v2') || '{}');
 
 function setDecision(id, status){
@@ -74,44 +89,85 @@ function setDecision(id, status){
   render();
 }
 function filterPlat(p, btn){
-  currentFilter = p;
+  currentPlat = p;
   document.querySelectorAll('.ptab').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   render();
 }
+function filterDate(d, btn){
+  currentDate = d;
+  document.querySelectorAll('.dtab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  render();
+}
+function buildDateTabs(){
+  const dates = [...new Set(queue.map(x => x.date || '2026-12-23'))].sort().reverse();
+  const bar = document.getElementById('date-tabs');
+  bar.innerHTML = `<span class="flabel">📅 Date:</span>
+    <button class="dtab ${currentDate==='All'?'active':''}" onclick="filterDate('All',this)">All Dates (${queue.length})</button>` +
+    dates.map(d => {
+      const cnt = queue.filter(x => (x.date||'2026-12-23')===d).length;
+      return `<button class="dtab ${currentDate===d?'active':''}" onclick="filterDate('${d}',this)">${d} (${cnt})</button>`;
+    }).join('');
+}
+function statusClass(st){
+  const s = (st||'').toLowerCase();
+  if(s.includes('accept') || s.includes('publish')) return 'st-accepted';
+  if(s.includes('mark') || s.includes('revis')) return 'st-marked';
+  if(s.includes('reject')) return 'st-rejected';
+  return '';
+}
 function render(){
-  const list = currentFilter === 'All' ? queue : queue.filter(x => x.platform === currentFilter);
-  if(!list.length){ document.getElementById('queue').innerHTML = '<div class="rcard" style="display:block;"><p style="color:var(--muted);">No drafts queued for this platform yet.</p></div>'; return; }
-  document.getElementById('queue').innerHTML = list.map(item => {
-    const dec = decisions[item.id] || { status: item.status, feedback: '' };
-    const isVid = item.localFile.endsWith('.mp4');
-    const media = isVid ? `<video controls src="${item.localFile}"></video>` : `<img src="${item.localFile}" alt="${item.title}"/>`;
-    return `<div class="rcard">
-      <div>${media}</div>
-      <div>
-        <span class="status-pill">${item.platform} • ${item.type} • ${dec.status}</span>
-        <h2 style="font-size:20px;margin:10px 0 6px;">${item.title}</h2>
-        <p style="color:var(--muted);font-size:13.5px;line-height:1.55;">${item.notes}</p>
-        <div class="controls">
-          <button class="btn btn-accept" onclick="setDecision('${item.id}','Accepted')">✔ Accept</button>
-          <button class="btn btn-mark" onclick="setDecision('${item.id}','Marked for Revision')">⚑ Mark</button>
-          <button class="btn btn-reject" onclick="setDecision('${item.id}','Rejected')">✖ Reject</button>
+  let list = queue.filter(x => {
+    const okP = currentPlat === 'All' || x.platform === currentPlat;
+    const okD = currentDate === 'All' || (x.date || '2026-12-23') === currentDate;
+    return okP && okD;
+  });
+  if(!list.length){ document.getElementById('queue').innerHTML = '<div class="rcard" style="display:block;"><p style="color:var(--muted);">No drafts queued for this filter.</p></div>'; return; }
+
+  const grouped = {};
+  list.forEach(item => {
+    const dt = item.date || '2026-12-23';
+    if(!grouped[dt]) grouped[dt] = [];
+    grouped[dt].push(item);
+  });
+
+  const html = Object.keys(grouped).sort().reverse().map(dt => {
+    const items = grouped[dt];
+    const cards = items.map(item => {
+      const dec = decisions[item.id] || { status: item.status, feedback: item.approvalNote || '' };
+      const stCls = statusClass(dec.status);
+      const isVid = item.localFile.endsWith('.mp4');
+      const media = isVid ? `<video controls src="${item.localFile}?v=${Date.now()}"></video>` : `<img src="${item.localFile}" alt="${item.title}"/>`;
+      return `<div class="rcard ${stCls==='st-accepted'?'is-accepted':''}">
+        <div>${media}</div>
+        <div>
+          <span class="status-pill ${stCls}">${item.platform} • ${item.type} • ${dec.status}</span>
+          <h2 style="font-size:20px;margin:10px 0 6px;">${item.title}</h2>
+          <p style="color:var(--muted);font-size:13.5px;line-height:1.55;white-space:pre-line;">${item.notes}</p>
+          <div class="controls">
+            <button class="btn btn-accept" onclick="setDecision('${item.id}','Accepted')">✔ Accept</button>
+            <button class="btn btn-mark" onclick="setDecision('${item.id}','Marked for Revision')">⚑ Mark</button>
+            <button class="btn btn-reject" onclick="setDecision('${item.id}','Rejected')">✖ Reject</button>
+          </div>
+          <textarea id="fb-${item.id}" rows="3" placeholder="Write instruction or revision note for Antigravity...">${dec.feedback||''}</textarea>
         </div>
-        <textarea id="fb-${item.id}" rows="3" placeholder="Write instruction or revision note for Antigravity...">${dec.feedback||''}</textarea>
-      </div>
-    </div>`;
+      </div>`;
+    }).join('');
+    return `<div class="date-heading"><span>📅 Batch Date: ${dt}</span><span>${items.length} Asset(s)</span></div>${cards}`;
   }).join('');
+  document.getElementById('queue').innerHTML = html;
 }
 function copyDoneSummary(){
   const summary = queue.map(i => {
-    const d = decisions[i.id] || {status:i.status, feedback:''};
-    return `${i.id} (${i.platform} - ${i.title}): ${d.status}${d.feedback ? ' | Note: '+d.feedback : ''}`;
+    const d = decisions[i.id] || {status:i.status, feedback:i.approvalNote||''};
+    return `[${i.date||'2026-12-23'}] ${i.id} (${i.platform} - ${i.title}): ${d.status}${d.feedback ? ' | Note: '+d.feedback : ''}`;
   }).join('\n');
   navigator.clipboard?.writeText("DONE — Governing Body Review:\n" + summary);
   alert("Review summary copied! Tell Antigravity 'Done'.\n\n" + summary);
 }
-fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{ queue=d.reviewQueue||[]; render(); })
-.catch(()=>{ queue=[{id:'REV-001',platform:'YouTube',type:'Sample Video (1080p HD)',title:"India's 9th UNSC Term Bid — Bharat Lens",localFile:'../../../content-studio/output/long/BharatLens_Claribel_Expressive_Sample.mp4',status:'Ready for Review',notes:'Claribel Dervla expressive voice sample.'}]; render(); });
+fetch('../../data/golden_star_state.json?v='+Date.now()).then(r=>r.json()).then(d=>{ queue=d.reviewQueue||[]; buildDateTabs(); render(); })
+.catch(()=>{ queue=[]; render(); });
 </script>
 </body>
 </html>
