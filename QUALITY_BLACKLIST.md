@@ -71,3 +71,17 @@
   - **00:00 Mute-Friendly Opening Banner:** Bold high-contrast yellow/black Hindi banner in upper-middle frame at `00:00` (50%+ FB users scroll muted!).
   - **15–20% Larger Font Size** for Tier-2/3 small-screen readability + strong curiosity/pride hook + explicit debatable CTA (*"हाँ या नहीं — कमेंट में अपनी राय लिखें!"*).
 - [ ] **Golden 15 Minutes Rule (All 3 Platforms):** Within 1 minute of publishing, post & pin the debatable question as the first comment; reply to the first 5–10 comments within 30 minutes.
+
+---
+
+## 6. X (Twitter) Viral Growth & Zero-Spam Playbook (Article 26 & 27 Binding)
+- [ ] **ZERO Hashtags on X (`0 Hashtags` Rule):** NEVER put hashtags in X posts (even 3–5 hashtags trigger X's bot/spam suppression!). Rely on clean plain-text keywords (`India, UNSC, Veto Power, Geopolitics`) for X Search & Grok indexing.
+- [ ] **No Back-to-Back Posting:** NEVER publish 2 separate posts within the same hour (they cannibalize each other's impressions). Space posts by **3–6+ hours** OR combine related ideas into a single high-dwell **Thread**.
+- [ ] **Dark Mode + 1-Second Visual Shock Cards:** Design X cards on Dark Navy/Charcoal (`#0B1120`) matching our Navy + Gold brand logo, in **`16:9` (`1600×900`)** or **`4:5` (`1080×1350`)** ratio. Zero tiny white-background paragraphs, zero broken date line-wraps (`2028–29` on one line!), and updated **4th Largest Economy** facts.
+- [ ] **Zero External Links in Main Tweet:** Upload **Native Video** directly on X (never paste YouTube links in main tweets — drops reach 80–90%). Put any link ONLY in the first self-reply.
+- [ ] **Sharp Contrast + Debate Copy (English):** Keep X in crisp English for Global + Indian reach; open with a 4-line shock contrast and end with a polarizing debate question (never textbook bulletin phrasing).
+- [ ] **The Reply & Newsjacking Growth Engine (0 → 10,000 Followers):**
+  - Monitor 25–30 top Geopolitics & Data accounts (S. Jaishankar, MEA India, Sidhant Sibal, Aditya Raj Kaul, Firstpost, WION, World of Statistics, Spectator Index, Global Index, UN, etc.) via Private List.
+  - **Golden 10-Minute Rule:** Reply within 5–10 minutes of major breaking tweets with **2 lines of sharp data + clean Bharat Lens Data Card** (NEVER generic *"Great point"*).
+  - **Daily Mandatory X Engagement Quota:** **20–40** thoughtful, original, data-backed replies/quote-tweets per day (spaced naturally to prevent new-account shadowban). *(IG: optional ~10 comments; FB: optional.)*
+  - **Profile Polish:** Authority Bio + flagship 5-tweet **Pinned Thread** + unified Dark Navy & Gold banner/cards.

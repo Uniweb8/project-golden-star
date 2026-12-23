@@ -14,7 +14,7 @@
 
 ## Changed Files
 - `QUALITY_BLACKLIST.md` — **NEW (Article 26 Binding):** Permanent Zero-Repeat Checklist encoding all 18 engineering fixes from Governing Body's 5-page Video Audit PDF.
-- `RULE_BOOK.md` — Added Chapters 24, 25 & **26 (Zero-Repeat Error Mandate)**.
+- `RULE_BOOK.md` — Added Chapters 24, 25, 26 & **27 (X Strategic Engagement & 4-Hour Auto-Stop Continuous Reply Mode)**.
 - `data/golden_star_state.json` — Step 14 Portal Confirmation, live URLs, Article 25, Date-wise `reviewQueue` marked Published.
 - `portals/golden-star-hub/index.html` — Added Master Reference PDF download buttons & 25-Article label.
 - `portals/review-portal/index.html` — Added Date-wise filter bar, date headers, and Art. 24 auto-sync visual states.
@@ -30,6 +30,6 @@
      - **Visuals & Safe Zone:** Dark Cinematic Navy theme (`#0B1120`) for Shorts/Reels, remove floating cartoon pen (`✏️`) completely (use highlight glow/underline sweep/dynamic zoom), inline SVG flags (zero broken `IN`), 2–3s Pattern Interrupts (maps/B-roll), strict `1080×1920` Safe Zone (`Top 220px`, `Bottom 480px`, `Right 180px`), 2–4 word Dynamic Kinetic Captions at `~520px` from bottom.
      - **Script, Facts & Export:** 0–3s shock hook, exact Non-Permanent vs Permanent & updated Economy rank clarity, Seamless Loop (no *"Follow"* or outro retention killer on YT), debatable pinned comment, `60fps` / `15–20 Mbps` H.264 / `48kHz 320kbps AAC`, title `<= 60 chars`.
      - **1 Master → 3 Platform-Native Exports (IG & FB Playbook Locked):** Build inside Universal Safe Zone (`Top 220 / Bottom 520 / Right 180 / Left 60`), export **Version A (YT 60fps Seamless Loop)**, **Version B (IG 30fps `10–15 Mbps` + custom `1080×1350` centered Cover + Value Card + 3–5 hashtag bullet SEO caption)**, and **Version C (FB Native separate upload + `00:00` Mute-Friendly bold Hindi banner + 15–20% bigger font + debatable CTA)** + **Golden 15 Minutes** pinned comment.
-     - **X Posts Upgrade:** Elevate from `7/10` baseline to `9/10+` editorial visual cards & micro-threads.
+     - **X (Twitter) Overhaul & Article 27 Engine:** **0 Hashtags** on X, Dark Navy (`#0B1120`) `16:9`/`4:5` shock cards, no back-to-back posts (3–6h spacing or Thread), Native Video (no external links in main tweet), Authority Bio + 5-tweet Pinned Thread, Private List of 25–30 Geopolitics accounts, and **20–40 daily data-backed replies** (+ `"Twitter Automated Unlimited Comment"` mode with 4h auto-stop & anti-shadowban pacing when ordered).
   3. **Receive Step 3.05 First Order** (Normal Review Mode OR Article 25 Full-Auto Mode) for the first Regular Daily Quota (**YouTube 1 Long + 1 Short, X min 2–3 posts, IG 1 Reel + 1 Post, FB 1 Reel + 1 Post**).
   4. Always mirror ready-to-upload YouTube videos into `C:\Users\HP\Videos\BharatLens_Ready` (and optionally configure free **YouTube Data API v3** for silent zero-prompt uploads).

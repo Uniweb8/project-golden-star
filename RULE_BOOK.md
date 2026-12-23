@@ -121,3 +121,15 @@
 - Every error, technical bug, factual inconsistency, audio flaw, or UX gap flagged by the Governing Body (via Audit PDFs or chat review) is immediately codified into `QUALITY_BLACKLIST.md` and becomes **permanently prohibited from recurring**.
 - Antigravity is strictly bound to verify 100% compliance against `QUALITY_BLACKLIST.md` at **Step 3.3 (Collectoral)** and **Step 3.4 (Analysis & Check)** before any future video or graphic can move to Review or Launch.
 - Repeating a previously documented mistake is treated as a constitutional compliance failure requiring immediate self-correction before release.
+
+## Chapter 27: X (Twitter) Strategic Engagement & Continuous Reply Mode
+- **Daily Mandatory Engagement Quotas:**
+  - **X (Twitter):** Mandatory **20 to 40** high-value, original, data-backed replies/quote-tweets daily on trending & major geopolitics accounts (following the Golden 10-Minute Rule and attaching Bharat Lens Data Cards where relevant — zero generic spam).
+  - **Instagram:** Optional (target ~10 thoughtful comments when beneficial).
+  - **Facebook:** Optional (at Antigravity's discretion).
+- **Special Command — `"Twitter Automated Unlimited Comment"` Mode:**
+  - Triggered ONLY when explicitly ordered by the Governing Body (either at session start or after daily uploads).
+  - Antigravity continuously monitors trending & major geopolitics posts on X and posts original, insightful, data-backed replies/quote-tweets.
+  - **Mandatory 4-Hour Auto-Stop Cap:** Automatically pauses after **4 hours** of continuous operation and waits for an explicit *"Continue"* order from the Governing Body before starting another 4-hour block.
+  - **Immediate Safety Stop Conditions:** Halts instantly if the Governing Body says *"Stop"*, the app closes, network disconnects, credit/usage limits are reached, or X displays any rate-limit / CAPTCHA / account-safety prompt.
+  - **Anti-Shadowban Human Pacing:** To protect `@BharatLens_HQ` (new account) from spam locks or shadowbans, replies MUST be spaced naturally (100% unique text, human-like 3–6 minute intervals, zero repetitive bot behavior).

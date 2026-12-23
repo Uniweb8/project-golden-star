@@ -434,7 +434,7 @@ HTML = r"""<!DOCTYPE html>
 <div class="page-break"></div>
 <div class="part-head">
   <strong>Part I — The Digital Constitution (Rule Book)</strong>
-  <span>ARTICLES 20 TO 26 • ETHICS &amp; GOVERNANCE AMENDMENTS</span>
+  <span>ARTICLES 20 TO 27 • ETHICS &amp; GOVERNANCE AMENDMENTS</span>
 </div>
 
 <div class="art-box">
@@ -486,6 +486,15 @@ HTML = r"""<!DOCTYPE html>
   <ul>
     <li><strong>Permanent Blacklist Registry:</strong> Every flagged error (audio pacing/pronunciation bugs, Safe Zone caption clipping, floating cartoon pen, broken text emojis, static slides, factual/CTA mismatches) is logged in <span class="mono">QUALITY_BLACKLIST.md</span> and permanently banned from recurring.</li>
     <li><strong>Mandatory Pre-Flight Audit:</strong> Antigravity must verify 100% compliance against <span class="mono">QUALITY_BLACKLIST.md</span> at Step 3.3 (Collectoral) and Step 3.4 (Analysis &amp; Check) before any asset advances.</li>
+  </ul>
+</div>
+
+<div class="art-box">
+  <div class="art-title-row"><span class="art-title">Article 27 — X (Twitter) Strategic Engagement &amp; Continuous Reply Mode</span><span class="art-cat">Amendment • 23 Dec 2026</span></div>
+  <p>Establishes X (Twitter) as Bharat Lens's primary high-velocity discovery engine through daily high-value engagement:</p>
+  <ul>
+    <li><strong>Daily Quotas:</strong> Mandatory <strong>20–40</strong> original, data-backed replies/quote-tweets daily on trending &amp; major geopolitics accounts (IG ~10 optional; FB optional).</li>
+    <li><strong>Special Command ("Twitter Automated Unlimited Comment"):</strong> When explicitly ordered by the Governing Body, runs continuous human-paced strategic replying with a mandatory <strong>4-hour auto-stop cap</strong> (resumes only on <em>"Continue"</em>), plus instant stop on user command, app close, network/credit limit, or any X rate-limit/CAPTCHA warning.</li>
   </ul>
 </div>
 
@@ -663,7 +672,7 @@ HTML = r"""<!DOCTYPE html>
 
 <div class="footer">
   <span><strong>Project Golden Star</strong> • Brand: Bharat Lens (@BharatLens_HQ)</span>
-  <span>Private Keepsake Edition (Pure B&amp;W) • 26 Articles &amp; 14-Step Workflow • 23 Dec 2026</span>
+  <span>Private Keepsake Edition (Pure B&amp;W) • 27 Articles &amp; 14-Step Workflow • 23 Dec 2026</span>
 </div>
 
 </body>
