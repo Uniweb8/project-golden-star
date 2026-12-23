@@ -1,35 +1,26 @@
 # Project Golden Star — Handoff
 
 ## Done
-- **Test Cycle (23 Dec 2026) 100% COMPLETE across all 4 Combined Platforms (`Bharat Lens`) — Official Governing Body Baseline Score: `5.1 / 10`:**
-  - **YouTube Short (41.44s Viral v2):** Published Public at `https://www.youtube.com/shorts/sPNyn3hlIEE` (Title, Viral Hindi Description, 15 SEO Tags, Hindi, Education, 100% Original).
-  - **X (`@BharatLens_HQ`):** Published Post #1 (`https://x.com/BharatLens_HQ/status/2135692852697158030`, Fact Card) & Post #2 (`https://x.com/BharatLens_HQ/status/2135693101020958885`, Reform Chart). Governing Body baseline rating: **7/10** (target **9/10+** next cycle per Articles 14 & 22).
-  - **Facebook Page (`Bharat Lens`) & Instagram (`@bharatlens_hq`):** Crossposted 41.44s Viral Reel (`122096348391600310`) + 1080×1350 Infographic Post (`122096348799600310`) via Meta Business Suite (Copyright check: 100% Clear).
-- **Digital Constitution & Portal Upgrades:**
-  - Added **Article 24** (Verbal/Chat Approval Equivalence with Review Portal auto-sync) & **Article 25** (Full-Auto Mode — skips Step 6 manual review ONLY when explicitly ordered at Step 3.05).
-  - Upgraded **Content Review Portal** with **Date-Wise Categorization** + green auto-synced Accepted status badges.
-  - Added direct **Master Reference PDF (Designed + Simple B&W)** download buttons to **Master Command Hub**.
-  - Generated private 10-page A4 Keepsake PDF (`workspace/private_keepsake/Project_Golden_Star_Constitution_and_Workflow_Rule.pdf`, local-only, never pushed to GitHub).
-  - Configured easy-access Windows Videos staging folder (`BharatLens_Ready` inside OneDrive/Videos) so future manual YouTube picks take 1 click.
+- **Loop 2 (23 Dec 2026 — Article 25 Full-Auto Mode + 100% Article 26 Zero-Repeat Compliance) COMPLETE across all 4 Combined Platforms (`Bharat Lens`):**
+  - **Topic (Dec 2026 Breaking Trend):** India's Historic Mega Trade Deals Hat-Trick (Dec 16 India–EU FTA 99%+ Duty-Free / 2B Market / $24T GDP + Dec 12 India–Canada CEPA + US Interim Pact + #4 Nominal / #3 PPP Economy).
+  - **Audio Overhaul (`audio_pro_engine.py` + `hi-IN-MadhurNeural`):** Caught XTTS hallucination in Step 3.3 listening audit, switched to crisp native Hindi `hi-IN-MadhurNeural`, auto-trimmed pauses `>0.12s`, applied EQ/Compressor/`-14.6 LUFS`, `-21 dB` sidechain-ducked Dark Documentary News Pulse BGM, and Micro-SFX (`tick`, `boom`, `whoosh`, `pop`, `riser`).
+  - **YouTube Short (`60fps`, `31.70s`, Seamless Loop):** Published Public at `https://www.youtube.com/shorts/MGvafyiwGKo` — Title `<= 60 chars`, 15 SEO Tags, Copyright **100% Clear**, debatable first comment posted (`pin` gated until 24h Advanced Features video verification approves).
+  - **X (`@BharatLens_HQ`):** Updated **Authority Bio** + published & **Pinned** 0-Hashtag **5-Tweet Flagship Thread** (`https://x.com/BharatLens_HQ/status/2135723892413198639`) with 3 Dark Navy `16:9` Shock Cards.
+  - **Instagram (`@bharatlens_hq`):** Published Native **`30fps` Blur-Safe Reel** (`18212031439373197`, `0:34`) with Custom Grid-Safe Cover (`1080×1920`) + Save/Share Value Card + 4-Hashtag SEO Caption (0 Copyright Issues) + Dark Cinematic `4:5` Infographic (`18149249326610144`).
+  - **Facebook Page (`Bharat Lens`):** Published separate **Native FB Reel** (`122096447475600310`, `0:36`, `Not a crosspost`) with `00:00` Mute-Friendly Yellow Hindi Banner + 18% larger font + Custom Cover + Debate CTA (0 Copyright Issues) + Dark Cinematic `4:5` Infographic (`122096441757600310`).
+- **Cycle 1 (Test Cycle, earlier 23 Dec 2026) Baseline:** Official Governing Body Score **`5.1 / 10`** logged permanently in Master Hub `scoreRegister`; live Step 3 analytics logged (`RPT-002`: YT 5 views / 60% Stayed / 0 claims; X 5+4 impressions; IG/FB 2 views).
+- **Digital Constitution (28 Articles) & Playbooks:** Articles 24–28 enacted, `QUALITY_BLACKLIST.md` codified from all 3 Governing Body Audit PDFs (YT, IG/FB, X), Pure B&W 28-Article Keepsake PDF saved locally (`workspace/private_keepsake/`), and `C:\Users\HP\Videos\BharatLens_Ready` easy upload folder active.
 
 ## Changed Files
-- `QUALITY_BLACKLIST.md` — **NEW (Article 26 Binding):** Permanent Zero-Repeat Checklist encoding all 18 engineering fixes from Governing Body's 5-page Video Audit PDF.
-- `RULE_BOOK.md` — Added Chapters 24, 25, 26, 27 & **28 (Multi-Cycle Daily Execution: up to 4 editable cycles/day, upload-first parallel priority)**.
-- `data/golden_star_state.json` — Step 14 Portal Confirmation, live URLs, Article 25, Date-wise `reviewQueue` marked Published.
-- `portals/golden-star-hub/index.html` — Added Master Reference PDF download buttons & 25-Article label.
-- `portals/review-portal/index.html` — Added Date-wise filter bar, date headers, and Art. 24 auto-sync visual states.
-- `scripts/unsc_short_9x16.html` & `scripts/render_unsc_short_9x16.py` — Upgraded 41.44s v2 viral Short/Reel renderer (0s hook, kinetic counters, safe-zone captions).
-- `scripts/generate_constitution_keepsake_pdf.py` — Generates 10-page private Keepsake Constitution & Workflow PDF.
-- `HANDOFF.md` — Updated for Step 14 closeout.
+- `scripts/audio_pro_engine.py` — Broadcast audio mastering (`silenceremove`, EQ/Comp, sidechain-ducked News Pulse BGM, Micro-SFX bank, `-14 LUFS`).
+- `scripts/build_edge_voice_loop2.py` — Clean retry-enabled `hi-IN-MadhurNeural` modular voice synthesizer.
+- `scripts/trade_short_9x16.html` & `scripts/render_loop2_videos.py` — Dark Cinematic `#0B1120` Universal Safe-Zone (`Top 220 / Bottom 520 / Right 180 / Left 60`) 3-native-version renderer (`YT 60fps`, `IG 30fps`, `FB 30fps`).
+- `scripts/produce_loop2_graphics.py` — Dark Navy `16:9` X Shock Cards, `1080×1920` Grid-Safe IG Cover, `4:5` Infographic.
+- `data/golden_star_state.json` — Step 14 Loop 2 confirmation, live URLs/IDs, `RPT-002` analytics, `scoreRegister`, 28 Articles.
+- `HANDOFF.md` — Updated for Loop 2 closeout.
 
 ## Next Step
-- **Next Day (Day 2 — Regular Daily Cycle Begins — Mandatory Articles 14 & 22 Escalation from `5.1 / 10` → `8+ / 10`):**
-  1. **Run Step 1–3:** Rule Book remote sync check + Handoff + 24h Combined Platform Report on Test Cycle views/CTR/retention + verify YouTube copyright check cleared + confirm Advanced Features video verification approval.
-  2. **Mandatory Quality Overhaul (Binding per Article 26 & `QUALITY_BLACKLIST.md`):**
-     - **Audio & Sound Design:** Auto-trim pauses `> 0.15s`, `1.10x–1.15x` speed (30–35s crisp Shorts), hyphenated Hindi phonetics (`यू-एन-एस-सी`), full EQ/Compressor/`-14 LUFS` mastering, `-22 dB` Cinematic Tension BGM with sidechain ducking, and micro-SFX (counter ticks, bass hits, whooshes, pops, risers).
-     - **Visuals & Safe Zone:** Dark Cinematic Navy theme (`#0B1120`) for Shorts/Reels, remove floating cartoon pen (`✏️`) completely (use highlight glow/underline sweep/dynamic zoom), inline SVG flags (zero broken `IN`), 2–3s Pattern Interrupts (maps/B-roll), strict `1080×1920` Safe Zone (`Top 220px`, `Bottom 480px`, `Right 180px`), 2–4 word Dynamic Kinetic Captions at `~520px` from bottom.
-     - **Script, Facts & Export:** 0–3s shock hook, exact Non-Permanent vs Permanent & updated Economy rank clarity, Seamless Loop (no *"Follow"* or outro retention killer on YT), debatable pinned comment, `60fps` / `15–20 Mbps` H.264 / `48kHz 320kbps AAC`, title `<= 60 chars`.
-     - **1 Master → 3 Platform-Native Exports (IG & FB Playbook Locked):** Build inside Universal Safe Zone (`Top 220 / Bottom 520 / Right 180 / Left 60`), export **Version A (YT 60fps Seamless Loop)**, **Version B (IG 30fps `10–15 Mbps` + custom `1080×1350` centered Cover + Value Card + 3–5 hashtag bullet SEO caption)**, and **Version C (FB Native separate upload + `00:00` Mute-Friendly bold Hindi banner + 15–20% bigger font + debatable CTA)** + **Golden 15 Minutes** pinned comment.
-     - **X (Twitter) Overhaul & Article 27 Engine:** **0 Hashtags** on X, Dark Navy (`#0B1120`) `16:9`/`4:5` shock cards, no back-to-back posts (3–6h spacing or Thread), Native Video (no external links in main tweet), Authority Bio + 5-tweet Pinned Thread, Private List of 25–30 Geopolitics accounts, and **20–40 daily data-backed replies** (+ `"Twitter Automated Unlimited Comment"` mode with 4h auto-stop & anti-shadowban pacing when ordered).
-  3. **Receive Step 3.05 First Order** (Normal Review Mode OR Article 25 Full-Auto Mode) for the first Regular Daily Quota (**YouTube 1 Long + 1 Short, X min 2–3 posts, IG 1 Reel + 1 Post, FB 1 Reel + 1 Post**).
-  4. Always mirror ready-to-upload YouTube videos into `C:\Users\HP\Videos\BharatLens_Ready` (and optionally configure free **YouTube Data API v3** for silent zero-prompt uploads).
+- **Next Cycle (Day 2 — Regular Daily Format + Continuous Improvement per Articles 14 & 22):**
+  1. Run **Step 1–3**: Check Governing Body rating for Loop 2 (log in `scoreRegister` vs `5.1/10` baseline!), audit 24h views/retention/CTR comparing Cycle 1 vs Loop 2 across all 4 platforms.
+  2. Confirm YouTube **Advanced Features** 24h review approval and pin the debatable comment on `MGvafyiwGKo` (and all future Shorts).
+  3. Minor visual polish for Cycle 3: increase `.kcap` kinetic caption word spacing from `10px` to `14px`, keep FB/IG uploads cleanly `< 48 MB` (`10–11 Mbps`) to stay well under browser 50 MB upload cap, and optionally configure free **YouTube Data API v3** for 100% silent zero-click YouTube uploads.
