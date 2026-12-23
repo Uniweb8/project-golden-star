@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Review Portal (Local) — Project Golden Star</title>
+<style>
+  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--blue:#2563EB;--green:#059669;--red:#E11D48;--amber:#D97706;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:28px;}
+  .wrap{max-width:1240px;margin:0 auto;}
+  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:22px;}
+  .btn{background:#0F172A;color:#fff;border:none;padding:9px 16px;border-radius:10px;cursor:pointer;font-weight:700;text-decoration:none;font-size:13px;}
+  .btn-out{background:#fff;color:var(--ink);border:1.5px solid var(--line);}
+  .btn-accept{background:var(--green);} .btn-reject{background:var(--red);} .btn-mark{background:var(--amber);}
+  .ptabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;}
+  .ptab{padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;color:var(--muted);}
+  .ptab.active{background:#0F172A;color:#fff;border-color:#0F172A;}
+  .rcard{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:22px;margin-bottom:20px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start;}
+  video,img{width:100%;border-radius:12px;border:1px solid var(--line);background:#000;}
+  .controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;}
+  textarea{width:100%;padding:10px;border:1.5px solid var(--line);border-radius:10px;font-family:inherit;font-size:14px;}
+  .status-pill{display:inline-block;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700;background:#EFF6FF;color:var(--blue);}
+  @media (max-width:860px){.rcard{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>🎬 Local Content Review Portal</h1>
+      <div style="color:var(--muted);font-size:14px;margin-top:4px;">Direct local preview (Zero GitHub upload bloat) • Accept / Reject / Mark / Feedback</div>
+    </div>
+    <div style="display:flex;gap:10px;">
+      <a class="btn btn-out" href="../golden-star-hub/index.html">← Master Hub</a>
+      <button class="btn btn-accept" onclick="copyDoneSummary()">✅ Export "DONE" Summary</button>
+    </div>
+  </header>
+
+  <div class="ptabs">
+    <button class="ptab active" onclick="filterPlat('All',this)">All Platforms</button>
+    <button class="ptab" onclick="filterPlat('YouTube',this)">YouTube</button>
+    <button class="ptab" onclick="filterPlat('X (Twitter)',this)">X (Twitter)</button>
+    <button class="ptab" onclick="filterPlat('Instagram',this)">Instagram</button>
+    <button class="ptab" onclick="filterPlat('Facebook',this)">Facebook</button>
+  </div>
+
+  <div id="queue">Loading review queue...</div>
+</div>
+<script>
+let queue = [];
+let currentFilter = 'All';
+let decisions = JSON.parse(localStorage.getItem('gs_review_decisions') || '{}');
+
+function setDecision(id, status){
+  const fb = document.getElementById('fb-'+id)?.value || '';
+  decisions[id] = { status, feedback: fb, at: new Date().toLocaleTimeString() };
+  localStorage.setItem('gs_review_decisions', JSON.stringify(decisions));
+  render();
+}
+function filterPlat(p, btn){
+  currentFilter = p;
+  document.querySelectorAll('.ptab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  render();
+}
+function render(){
+  const list = currentFilter === 'All' ? queue : queue.filter(x => x.platform === currentFilter);
+  if(!list.length){ document.getElementById('queue').innerHTML = '<p style="color:var(--muted);">No drafts queued for this platform yet.</p>'; return; }
+  document.getElementById('queue').innerHTML = list.map(item => {
+    const dec = decisions[item.id] || { status: item.status, feedback: '' };
+    const isVid = item.localFile.endsWith('.mp4');
+    const media = isVid ? `<video controls src="${item.localFile}"></video>` : `<img src="${item.localFile}" alt="${item.title}"/>`;
+    return `<div class="rcard">
+      <div>${media}</div>
+      <div>
+        <span class="status-pill">${item.platform} • ${item.type} • ${dec.status}</span>
+        <h2 style="margin:10px 0 6px;">${item.title}</h2>
+        <p style="color:var(--muted);font-size:14px;line-height:1.5;">${item.notes}</p>
+        <div class="controls">
+          <button class="btn btn-accept" onclick="setDecision('${item.id}','Accepted')">✔ Accept</button>
+          <button class="btn btn-mark" onclick="setDecision('${item.id}','Marked for Revision')">⚑ Mark</button>
+          <button class="btn btn-reject" onclick="setDecision('${item.id}','Rejected')">✖ Reject</button>
+        </div>
+        <textarea id="fb-${item.id}" rows="3" placeholder="Write instruction / change request for Antigravity...">${dec.feedback||''}</textarea>
+      </div>
+    </div>`;
+  }).join('');
+}
+function copyDoneSummary(){
+  const summary = queue.map(i => {
+    const d = decisions[i.id] || {status:i.status, feedback:''};
+    return `${i.id} (${i.platform} - ${i.title}): ${d.status}${d.feedback ? ' | Note: '+d.feedback : ''}`;
+  }).join('\n');
+  navigator.clipboard?.writeText("DONE — Governing Body Review:\n" + summary);
+  alert("Review summary copied! Paste in chat or tell Antigravity 'Done'.\n\n" + summary);
+}
+fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{ queue=d.reviewQueue||[]; render(); })
+.catch(()=>{ queue=[{id:'REV-001',platform:'YouTube',type:'Sample Video (1080p HD)',title:"India's 9th UNSC Term Bid — Bharat Lens",localFile:'../../../content-studio/output/long/BharatLens_Claribel_Expressive_Sample.mp4',status:'Ready for Review',notes:'Claribel Dervla expressive voice sample.'}]; render(); });
+</script>
+</body>
+</html>

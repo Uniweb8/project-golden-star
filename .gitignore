@@ -1,0 +1,21 @@
+# Heavy media strictly excluded from GitHub (stored on 5TB Google Drive instead)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.psd
+*.zip
+node_modules/
+__pycache__/
+.env
+*.secret
+workspace/01_workspace/
+workspace/02_hanger/
+workspace/03_collectoral/
+workspace/04_analysis_check/
+workspace/05_finished_good/

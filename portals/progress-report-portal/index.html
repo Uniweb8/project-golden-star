@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Progress Report Action Portal — Project Golden Star</title>
+<style>
+  :root{--bg:#F8FAFC;--card:#FFFFFF;--line:#E2E8F0;--ink:#0F172A;--muted:#475569;--blue:#2563EB;--emerald:#059669;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:28px;}
+  .wrap{max-width:1200px;margin:0 auto;}
+  header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;border-bottom:2px solid var(--line);padding-bottom:18px;margin-bottom:24px;}
+  .btn{background:#0F172A;color:#fff;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:600;text-decoration:none;font-size:14px;}
+  .btn-out{background:#fff;color:var(--ink);border:1.5px solid var(--line);}
+  .tabs{display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;}
+  .tab{padding:10px 18px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;color:var(--muted);}
+  .tab.active{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .panel{display:none;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 24px rgba(15,23,42,.04);}
+  .panel.active{display:block;}
+  pre{white-space:pre-wrap;font-family:'Segoe UI',sans-serif;line-height:1.65;font-size:15px;color:#1E293B;}
+  .rcard{border:1.5px solid var(--line);border-left:6px solid var(--emerald);border-radius:12px;padding:18px;margin-bottom:16px;}
+  @media print{.tabs,.actions{display:none;} .panel{display:block!important;margin-bottom:20px;box-shadow:none;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>📊 Progress Report Action Portal</h1>
+      <div style="color:var(--muted);font-size:14px;margin-top:4px;">Project Golden Star • Bharat Lens • Reports + Rule Book + Workflow Order</div>
+    </div>
+    <div class="actions" style="display:flex;gap:10px;">
+      <a class="btn btn-out" href="../golden-star-hub/index.html">← Master Hub</a>
+      <button class="btn" onclick="window.print()">🖨️ Print / Save PDF</button>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('reports',this)">📈 Reports (Step 3 &amp; 3.4)</button>
+    <button class="tab" onclick="showTab('rulebook',this)">📘 Rule Book (23 Chapters)</button>
+    <button class="tab" onclick="showTab('workflow',this)">⚙️ Workflow Order (14 Steps)</button>
+  </div>
+
+  <div class="panel active" id="panel-reports">
+    <h2 style="margin-bottom:14px;">Combined Platform Reports</h2>
+    <div id="reports-list">Loading reports...</div>
+  </div>
+  <div class="panel" id="panel-rulebook">
+    <h2 style="margin-bottom:14px;">Master Rule Book (Live)</h2>
+    <pre id="rulebook-text">Loading RULE_BOOK.md...</pre>
+  </div>
+  <div class="panel" id="panel-workflow">
+    <h2 style="margin-bottom:14px;">Master Workflow Order (Live)</h2>
+    <pre id="workflow-text">Loading WORKFLOW_ORDER.md...</pre>
+  </div>
+</div>
+<script>
+function showTab(name, btn){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('panel-'+name).classList.add('active');
+}
+fetch('../../data/golden_star_state.json').then(r=>r.json()).then(d=>{
+  document.getElementById('reports-list').innerHTML = (d.reports||[]).map(r=>
+    `<div class="rcard"><strong>${r.id} • ${r.stage}</strong> <span style="color:var(--muted);font-size:13px;">(${r.date})</span><p style="margin-top:8px;line-height:1.5;">${r.summary}</p></div>`
+  ).join('');
+}).catch(()=>{ document.getElementById('reports-list').innerHTML = '<div class="rcard"><strong>RPT-001 • Baseline Setup Report</strong><p style="margin-top:8px;">All tools, Rule Book, Workflow Order and 4 Portals initialized.</p></div>'; });
+fetch('../../RULE_BOOK.md').then(r=>r.text()).then(t=>document.getElementById('rulebook-text').textContent=t).catch(()=>document.getElementById('rulebook-text').textContent='Open via local server or GitHub Pages to auto-load RULE_BOOK.md.');
+fetch('../../WORKFLOW_ORDER.md').then(r=>r.text()).then(t=>document.getElementById('workflow-text').textContent=t).catch(()=>document.getElementById('workflow-text').textContent='Open via local server or GitHub Pages to auto-load WORKFLOW_ORDER.md.');
+</script>
+</body>
+</html>
