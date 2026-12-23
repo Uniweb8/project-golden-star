@@ -1,6 +1,6 @@
 # Project Golden Star — Zero-Repeat Quality Checklist (Article 26 Binding)
 
-> **Constitutional Mandate (Article 26):** Every error or technical flaw documented below was flagged by the Governing Body (Human / Umang) and is **permanently prohibited from recurring**. Antigravity MUST verify 100% compliance with this checklist at **Step 3.3 (Collectoral)** and **Step 3.4 (Analysis & Check)** before any video/graphic advances to Review or Launch.
+> **Constitutional Mandate (Article 26 — Latest-Instruction Supersedes):** Every error or technical flaw documented below is **permanently prohibited from recurring**. Whenever a newer section below conflicts with an older section, **the newer section automatically overrules** the older conflicting detail while keeping all non-conflicting rules intact. Verify 100% compliance at **Step 3.3** and **Step 3.4** before every release.
 
 ---
 
@@ -107,3 +107,23 @@
   - Add subtle `12px` grey **Source Tag** on every major data card (`Data: Commerce Ministry / IMF`).
   - Match final card text 100% to spoken loop line + leave **`0.08s` clean breath tail** so the last word never clips.
   - Include a clear **on-screen debatable question** matching the Pinned Comment (`क्या अब China का विकल्प बनेगा भारत? 💬 हाँ / नहीं`).
+
+---
+
+## 8. Loop 3 Forensic Audit & 10M+ Viral Blueprint (SUPERSEDES Conflicting Earlier Rules!)
+- [ ] **CRITICAL — ZERO Self-Viewing Trap:** NEVER leave a newly published YouTube Short playing/looping in our PC browser tab (`92.5%` PC watch time / artificial `3:18` AVD corrupts YouTube analytics!). Always preview videos locally BEFORE uploading; after publishing & posting the first comment, **pause/navigate away** from the Shorts player immediately (open Channel Shorts grid instead of auto-looping player!).
+- [ ] **40% Real B-Roll + 60% Minimal Data Card Hybrid (Kill "100% Text-Card Syndrome"):** Layer topic-relevant copyright-free real video/photo B-Roll (rocket launches, sea recovery, defense jets, maps, factories from Pexels/Pixabay/Wikimedia/ISRO public media) at `100%` screen under a **`55%–65%` dark navy (`#070D19`) overlay**. Keep data cards ultra-minimal (**big numbers + max 4–6 words**, upper-middle `20%–58%` height, continuous `1.00 → 1.06` zoom).
+- [ ] **Borderless Extra-Bold Kinetic Captions *(OVERRULES earlier boxed captions)*:** Remove the yellow-bordered outer box completely! Render clean **borderless Extra-Bold white text** with soft black drop-shadow and `#FACC15` / `#22C55E` active word pop at **`65%–74%` height** (safely above `480px–520px` bottom UI).
+- [ ] **28–34s High-Voltage Pacing + 2–2.5s Pattern Interrupts + 100% Audio-Visual Match:**
+  - Open at `0.0s` with a real visual shock + comparative hook (e.g., *"रूस, अमेरिका, चीन के बाद — अब भारत!"*).
+  - ZERO unspoken jargon on screen (`LPSC`, `CMUS`, `HS200`) — show ONLY simple Hindi words matching the voiceover!
+  - Show **only ONE debatable question** per video, clearly visible for **`4–4.5 seconds`** before the seamless loop cut.
+  - Exact phonetic splits: `स्पेस-फ्लाइट` (or `अंतरिक्ष यान`), `जी-वन मिशन`, `एल-वी-एम-थ्री`.
+- [ ] **12-Step Zero-Mistake YouTube Upload SOP:**
+  - **SEO Filename** before upload (e.g., `ISRO-Vyommitra-Robot-Gaganyaan-Hindi.mp4`).
+  - **Link Related Video** on every new Short (point to our best previous Short!).
+  - **Title `<= 55–60 chars`** (curiosity + keyword + max 2 hashtags); **Description:** 2 natural search lines + **3–5 hashtags**; **8–10 focused tags**; **Video Language = Hindi** + fixed Category (**Education**).
+  - **Peak IST Windows & 48-Hour No-Delete Rule:** Aim for `8:00 AM`, `1:30 PM`, or `7:30 PM IST` (optional Unlisted 10–15 min processing); NEVER delete a low-view Short within 48–72 hours.
+- [ ] **Subscriber Conversion & 10-Day High-Viral Topic Bank (Brand Lock: `India's Global Power — Geopolitics • Economy • Space & Defense`):**
+  - Use **2-Part Cliffhanger Series** every 2–3 days to convert viewers into subscribers.
+  - Queued High-Viral Topics: (1) Gaganyaan 4 Astronauts Training, (2) ISRO Vyommitra Robot, (3) India vs China 2027 Economy, (4) AMCA 5th-Gen Stealth Fighter, (5) India–EU FTA 5 Cheaper Items, (6) 5 Veto Nations vs India, (7) BrahMos-2 Hypersonic, (8) UPI vs Visa/Mastercard, (9) ISRO Cheapest Mission vs NASA, (10) Top-3 Economies by 2030.

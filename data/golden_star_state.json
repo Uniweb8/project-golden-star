@@ -38,7 +38,7 @@
     { "id": "ART-23", "artNo": "Article 23", "title": "Jurisdiction Area for Antigravity", "category": "Scope", "content": "To be formally defined by Governing Body in a future amendment." },
     { "id": "ART-24", "artNo": "Article 24", "title": "Verbal / Chat Approval Equivalence (Mandatory)", "category": "Governance", "content": "If Governing Body (Human/Umang) gives oral/chat approval, rejection, revision, or discretion directly in chat instead of clicking Review Portal buttons, it carries 100% equal authority. Antigravity shall update the Review Portal status accordingly and execute immediately." },
     { "id": "ART-25", "artNo": "Article 25", "title": "Full-Auto Mode (Pre-Approved End-to-End Execution)", "category": "Governance", "content": "If Governing Body explicitly orders '100% Automated / Start-to-End Automatic' at Step 3.05 (First Order) due to a busy schedule, Step 6 Manual Review is skipped for that day and Antigravity executes end-to-end (Production -> Audit -> Portal Auto-Approval -> Launch/Schedule -> Confirmation). On normal days without explicit Full-Auto order, Step 6 review remains mandatory." },
-    { "id": "ART-26", "artNo": "Article 26", "title": "Zero-Repeat Error Mandate (Binding Audit Compliance)", "category": "Compliance", "content": "Every error, bug, audio flaw, Safe Zone violation, or factual gap flagged by Governing Body in Audit PDFs or feedback is permanently logged in QUALITY_BLACKLIST.md and strictly prohibited from recurring. Mandatory verification at Step 3.3 & Step 3.4 before every release." },
+    { "id": "ART-26", "artNo": "Article 26", "title": "Zero-Repeat Error Mandate & Latest-Rule Precedence", "category": "Compliance", "content": "Every error, bug, audio flaw, Safe Zone violation, or factual gap flagged in Governing Body Audit PDFs is permanently logged in QUALITY_BLACKLIST.md and strictly prohibited from recurring. Whenever a newer instruction contradicts an older one, the latest instruction automatically overrules the conflicting detail while preserving all non-conflicting rules. Mandatory verification at Step 3.3 & Step 3.4." },
     { "id": "ART-27", "artNo": "Article 27", "title": "X (Twitter) Strategic Engagement & Continuous Reply Mode", "category": "Growth", "content": "Mandatory 20-40 high-value data-backed X replies/quote-tweets daily (IG ~10 optional, FB optional). On explicit Governing Body command 'Twitter Automated Unlimited Comment', run continuous human-paced X engagement with mandatory 4-hour auto-stop cap (resumes only on 'Continue'), plus instant halt on Stop/network/limit/rate-limit/CAPTCHA." },
     { "id": "ART-28", "artNo": "Article 28", "title": "Multi-Cycle Daily Execution & Editable Cap (Max 4/Day)", "category": "Daily Operations", "content": "Workflow Order is not limited to once per day. Governing Body may trigger up to 4 full production-and-upload cycles per day (cap remotely editable in Digital Constitution). Priority: complete primary content uploads first via parallel agents, then run engagement/replies; maintain 3-4h spacing to avoid algorithmic cannibalization." }
   ],
@@ -59,6 +59,17 @@
     { "id": "WF-14", "stepNo": "Step 13–14", "phase": "Phase IV: Close", "title": "Everything Checkup & Portal Confirmation", "description": "Verify live uploads & zero copyright claims; record final confirmation in Master Hub Daily Register, History Logger & HANDOFF.md." }
   ],
   "scoreRegister": [
+    {
+      "date": "2026-12-23",
+      "cycle": "Loop 3 (ISRO Gaganyaan)",
+      "combinedScore": 5.9,
+      "youtubeScore": "30 Views (60m) • 6x Push",
+      "xScore": "0-Tag 5-Tweet Thread",
+      "igScore": "30fps Native + Cover",
+      "fbScore": "Native Mute-Banner",
+      "trend": "+0.5 ↑",
+      "remarks": "Strong jump (+0.5 over 5.4/10; +0.8 over 5.1/10 baseline). Next leap to 7.5+/10: 40% Real B-Roll hybrid, borderless captions, zero Self-Viewing Trap, 28-34s pacing & Related Video linking (Section 8)."
+    },
     {
       "date": "2026-12-23",
       "cycle": "Loop 2 (Art. 25 Full-Auto)",
@@ -193,6 +204,7 @@
     }
   ],
   "historyLog": [
+    { "timestamp": "2026-12-23 22:25", "area": "Score Register & Forensic Blueprint", "change": "Governing Body scored Loop 3 at 5.9 / 10 (+0.5 up from 5.4 / 10!). Updated Article 26 with Latest-Instruction Supersedes Precedence and codified 8-page Forensic Audit Blueprint into QUALITY_BLACKLIST Section 8 (Zero Self-Viewing Trap, 40% Real B-Roll + 60% Minimal Card, Borderless Captions, 28-34s, Related Video, SEO Filename, 10-Day Viral Topic Bank)." },
     { "timestamp": "2026-12-23 21:48", "area": "Loop 3 Step 14 Confirmation", "change": "Loop 3 (ISRO Gaganyaan Dec 2026) 100% COMPLETE! Live across YouTube (zZ1JhvbhHEw, 60fps, 0 copyright issues), X (2135765216806019432, 0-hashtag 5-tweet thread), IG Native Reel (17877387864637317), FB Native Reel (122096579361600310) & Infographic (122096577339600310). 100% of Section 7 Postmortem fixes implemented." },
     { "timestamp": "2026-12-23 19:39", "area": "Article 26 — Loop 2 Postmortem", "change": "Codified 4-page Loop 2 Audit PDF into QUALITY_BLACKLIST.md (Section 7) and permanently fixed harsh slide-change whoosh/riser friction in audio_pro_engine.py (-10dB soft air sweep + audible -19.5dB gentle-ducking BGM). Next cycle locks 100% centered layout, 20-25% larger cards, inline SVG icons only, staggered micro-animations, 20% opacity backdrop, Source tags, and exact G7/CEPA phonetics." },
     { "timestamp": "2026-12-23 19:31", "area": "Score Register", "change": "Governing Body scored Loop 2 at 5.4 / 10 (+0.3 improvement over 5.1 / 10 Test Cycle baseline). Permanently logged in Master Hub Performance Rating Register." },

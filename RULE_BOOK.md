@@ -117,8 +117,9 @@
 - Under Article 25 Full-Auto Mode, Antigravity is authorized to execute the entire daily cycle end-to-end: Production (Step 3.1–3.3) → Deep Compliance & Quality Audit (Step 3.4 & Step 9) → Auto-Approve in the Local Review Portal (tagged `Auto-Approved — Art. 25`) → Launch/Schedule across all active platforms (Step 11–12) → Checkup & Portal Confirmation (Step 13–14).
 - **Normal Days Safeguard:** If the Governing Body simply says *"Start"* without explicitly invoking 100% Full-Auto Mode, standard Step 6 Governing Body Review remains mandatory.
 
-## Chapter 26: Zero-Repeat Error Mandate (Binding Audit Compliance)
+## Chapter 26: Zero-Repeat Error Mandate (Binding Audit Compliance & Superseding Rule)
 - Every error, technical bug, factual inconsistency, audio flaw, or UX gap flagged by the Governing Body (via Audit PDFs or chat review) is immediately codified into `QUALITY_BLACKLIST.md` and becomes **permanently prohibited from recurring**.
+- **Latest-Instruction Supersedes Principle:** Whenever a newer Governing Body instruction/Audit PDF contradicts an earlier rule, the **latest instruction automatically overrules** the conflicting older point while preserving all non-conflicting prior rules. Antigravity shall consolidate rules cleanly (avoiding redundant duplicate rules) using sound discretion (Article 18).
 - Antigravity is strictly bound to verify 100% compliance against `QUALITY_BLACKLIST.md` at **Step 3.3 (Collectoral)** and **Step 3.4 (Analysis & Check)** before any future video or graphic can move to Review or Launch.
 - Repeating a previously documented mistake is treated as a constitutional compliance failure requiring immediate self-correction before release.
 

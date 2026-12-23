@@ -2,7 +2,7 @@
 
 ## Done
 - **3 Complete Multi-Platform Cycles Published on 23 Dec 2026 (`Bharat Lens` — 0 Copyright Claims Across All Uploads):**
-  - **Loop 3 (ISRO Gaganyaan Dec 2026 — Art. 25 Full-Auto + 100% Section 7 Postmortem Fixes):**
+  - **Loop 3 (ISRO Gaganyaan Dec 2026 — Art. 25 Full-Auto + 100% Section 7 Postmortem Fixes) — Official Governing Body Score: `5.9 / 10` (`+0.5 ↑` vs `5.4 / 10`; 30 Views in 60m = 6x YouTube Push!):**
     - **YouTube Short (`60fps`, `39.05s`):** `https://www.youtube.com/shorts/zZ1JhvbhHEw` (100% horizontally centered, 20% animated orbital space backdrop, silky `-10 dB` soft air-sweep SFX + audible `-19.5 dB` BGM, inline SVG Play Subscribe pill, `16px` caption word gap, `Source Tags`, debatable first comment posted).
     - **X (`@BharatLens_HQ`):** 0-Hashtag 5-Tweet Thread (`https://x.com/BharatLens_HQ/status/2135765216806019432`) + 3 Dark Navy `16:9` Space Cards.
     - **Instagram (`@bharatlens_hq`):** Native `30fps` Reel (`17877387864637317`, `46.6 MB`) + Grid-Safe Cover + 4:5 Infographic (`122096577339600310`).
@@ -19,7 +19,8 @@
 - `HANDOFF.md` — Updated for Loop 3 closeout.
 
 ## Next Step
-- **Loop 4 / Day 2:**
-  1. Record Governing Body score & any new postmortem notes for **Loop 3** in `scoreRegister` (`5.4/10` → target `7.5+/10`).
-  2. Run **Step 1–3**: 24h performance comparison across Loops 1, 2 & 3; verify YouTube **Advanced Features** 24h approval and pin debatable comments on `MGvafyiwGKo` and `zZ1JhvbhHEw`.
-  3. Receive **Step 3.05 First Order** for the next cycle (with optional free **YouTube Data API v3** setup if user wants 100% zero-click YouTube uploads).
+- **Loop 4 / Day 2 (Target Score: `7.5+ / 10` — Section 8 Forensic Audit Blueprint Active, Latest Rule Supersedes!):**
+  1. **Zero Self-Viewing Trap:** NEVER leave a published YouTube Short looping in PC browser tabs (open `@BharatLens_HQ/shorts` grid instead of the auto-playing Short!).
+  2. **40% Real B-Roll + 60% Minimal Card Hybrid + Borderless Captions:** Embed real copyright-free B-Roll/images under `55%–65%` `#070D19` overlay, max 4–6 words per card, **borderless Extra-Bold kinetic captions** (`#FACC15`/`#22C55E` pop + black shadow), `28–34s` length, 1 single debatable question (`4+ sec`), keyword SEO filename, and link **Related Video** on YouTube!
+  3. **Run Step 1–3 & Pick from 10-Day High-Viral Topic Bank** (e.g., *ISRO Vyommitra Robot — Part 2 Gaganyaan Cliffhanger*, *India vs China 2027 Economy*, *AMCA 5th Gen Stealth Fighter*, *BrahMos-2 Hypersonic*, *UPI vs Visa/Mastercard*).
+  4. Verify YouTube **Advanced Features** 24h approval and pin debatable comments on `MGvafyiwGKo` and `zZ1JhvbhHEw`.
