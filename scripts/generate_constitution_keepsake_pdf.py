@@ -434,7 +434,7 @@ HTML = r"""<!DOCTYPE html>
 <div class="page-break"></div>
 <div class="part-head">
   <strong>Part I — The Digital Constitution (Rule Book)</strong>
-  <span>ARTICLES 20 TO 25 • ETHICS &amp; GOVERNANCE AMENDMENTS</span>
+  <span>ARTICLES 20 TO 26 • ETHICS &amp; GOVERNANCE AMENDMENTS</span>
 </div>
 
 <div class="art-box">
@@ -477,6 +477,15 @@ HTML = r"""<!DOCTYPE html>
     <li><strong>Explicit Trigger Only:</strong> Activated ONLY when the Governing Body explicitly orders at <strong>Step 3.05 (First Order)</strong> to run <strong>"100% Automated / Start-to-End Automatic"</strong> (pre-approved in Phase I).</li>
     <li><strong>Skip-Review Authority:</strong> On an Article 25 Full-Auto day, <strong>Step 6 (Manual Review) is skipped</strong>. Antigravity executes end-to-end: Production &rarr; Deep Legal/Quality Audit (Steps 3.4 &amp; 9) &rarr; Portal Auto-Approval (<span class="mono">Auto-Approved — Art. 25</span>) &rarr; Launch/Schedule &rarr; Step 14 Confirmation.</li>
     <li><strong>Normal-Day Safeguard:</strong> If the Governing Body simply says <em>"Start"</em> without explicitly ordering 100% Full-Auto Mode, standard Step 6 Governing Body Review remains mandatory.</li>
+  </ul>
+</div>
+
+<div class="art-box">
+  <div class="art-title-row"><span class="art-title">Article 26 — Zero-Repeat Error Mandate (Binding Audit Compliance)</span><span class="art-cat">Amendment • 23 Dec 2026</span></div>
+  <p>Transforms every Governing Body Audit PDF and review note into a permanent, binding engineering prohibition:</p>
+  <ul>
+    <li><strong>Permanent Blacklist Registry:</strong> Every flagged error (audio pacing/pronunciation bugs, Safe Zone caption clipping, floating cartoon pen, broken text emojis, static slides, factual/CTA mismatches) is logged in <span class="mono">QUALITY_BLACKLIST.md</span> and permanently banned from recurring.</li>
+    <li><strong>Mandatory Pre-Flight Audit:</strong> Antigravity must verify 100% compliance against <span class="mono">QUALITY_BLACKLIST.md</span> at Step 3.3 (Collectoral) and Step 3.4 (Analysis &amp; Check) before any asset advances.</li>
   </ul>
 </div>
 
@@ -654,7 +663,7 @@ HTML = r"""<!DOCTYPE html>
 
 <div class="footer">
   <span><strong>Project Golden Star</strong> • Brand: Bharat Lens (@BharatLens_HQ)</span>
-  <span>Private Keepsake Edition (Pure B&amp;W) • 25 Articles &amp; 14-Step Workflow • 23 Dec 2026</span>
+  <span>Private Keepsake Edition (Pure B&amp;W) • 26 Articles &amp; 14-Step Workflow • 23 Dec 2026</span>
 </div>
 
 </body>

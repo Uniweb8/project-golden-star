@@ -13,7 +13,8 @@
   - Configured easy-access Windows Videos staging folder (`BharatLens_Ready` inside OneDrive/Videos) so future manual YouTube picks take 1 click.
 
 ## Changed Files
-- `RULE_BOOK.md` — Added Chapter 24 & Chapter 25.
+- `QUALITY_BLACKLIST.md` — **NEW (Article 26 Binding):** Permanent Zero-Repeat Checklist encoding all 18 engineering fixes from Governing Body's 5-page Video Audit PDF.
+- `RULE_BOOK.md` — Added Chapters 24, 25 & **26 (Zero-Repeat Error Mandate)**.
 - `data/golden_star_state.json` — Step 14 Portal Confirmation, live URLs, Article 25, Date-wise `reviewQueue` marked Published.
 - `portals/golden-star-hub/index.html` — Added Master Reference PDF download buttons & 25-Article label.
 - `portals/review-portal/index.html` — Added Date-wise filter bar, date headers, and Art. 24 auto-sync visual states.
@@ -24,9 +25,10 @@
 ## Next Step
 - **Next Day (Day 2 — Regular Daily Cycle Begins — Mandatory Articles 14 & 22 Escalation from `5.1 / 10` → `8+ / 10`):**
   1. **Run Step 1–3:** Rule Book remote sync check + Handoff + 24h Combined Platform Report on Test Cycle views/CTR/retention + verify YouTube copyright check cleared + confirm Advanced Features video verification approval.
-  2. **Mandatory Quality Overhaul (Governing Body Feedback from Test Cycle):**
-     - **Audio Overhaul (Top Priority):** Research & study 3–4 top-performing Hindi educational/geopolitics YouTube Shorts/Reels for natural speaking cadence, pause rhythm, pitch dynamics, and conversational emphasis (without copying anyone's voice) — eliminate all robotic/flat delivery.
-     - **PPT / Whiteboard Animation & Digital Pen Upgrade:** Rebuild whiteboard layout, smooth transitions, and precise digital-pen writing/pointing choreography to true broadcast-professional quality.
+  2. **Mandatory Quality Overhaul (Binding per Article 26 & `QUALITY_BLACKLIST.md`):**
+     - **Audio & Sound Design:** Auto-trim pauses `> 0.15s`, `1.10x–1.15x` speed (30–35s crisp Shorts), hyphenated Hindi phonetics (`यू-एन-एस-सी`), full EQ/Compressor/`-14 LUFS` mastering, `-22 dB` Cinematic Tension BGM with sidechain ducking, and micro-SFX (counter ticks, bass hits, whooshes, pops, risers).
+     - **Visuals & Safe Zone:** Dark Cinematic Navy theme (`#0B1120`) for Shorts/Reels, remove floating cartoon pen (`✏️`) completely (use highlight glow/underline sweep/dynamic zoom), inline SVG flags (zero broken `IN`), 2–3s Pattern Interrupts (maps/B-roll), strict `1080×1920` Safe Zone (`Top 220px`, `Bottom 480px`, `Right 180px`), 2–4 word Dynamic Kinetic Captions at `~520px` from bottom.
+     - **Script, Facts & Export:** 0–3s shock hook, exact Non-Permanent vs Permanent & updated Economy rank clarity, Seamless Loop (no *"Follow"* or outro retention killer on YT), debatable pinned comment, `60fps` / `15–20 Mbps` H.264 / `48kHz 320kbps AAC`, title `<= 60 chars`.
      - **X Posts Upgrade:** Elevate from `7/10` baseline to `9/10+` editorial visual cards & micro-threads.
   3. **Receive Step 3.05 First Order** (Normal Review Mode OR Article 25 Full-Auto Mode) for the first Regular Daily Quota (**YouTube 1 Long + 1 Short, X min 2–3 posts, IG 1 Reel + 1 Post, FB 1 Reel + 1 Post**).
   4. Always mirror ready-to-upload YouTube videos into `C:\Users\HP\Videos\BharatLens_Ready` (and optionally configure free **YouTube Data API v3** for silent zero-prompt uploads).
