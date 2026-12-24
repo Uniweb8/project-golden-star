@@ -140,3 +140,13 @@
 - **Default Constitutional Cap (4 Cycles/Day):** A maximum of **4 complete Workflow Cycles per calendar day** is permitted by default (to preserve craft quality, prevent platform spam-throttling, and maintain healthy 3–4 hour spacing between posts).
 - **Remotely Editable Cap:** The Governing Body holds sole authority to increase or decrease this daily cycle cap at any time via the Digital Constitution portal.
 - **Upload-First Parallel Execution:** Whenever multiple tasks run (including X engagement), Antigravity shall prioritize completing scheduled content uploads FIRST (leveraging parallel agents where appropriate), followed by strategic engagement/replies.
+
+
+---
+
+## Article 29 — Official Bharat Lens Website (5th Combined Platform, Admin Panel & Sovereign Control)
+- **Status:** Enacted by Governing Body (24 Dec 2026) — Expands **Article 10 (Combined Platform)** from 4 to **5 Active Platforms** (`YouTube`, `X`, `Instagram`, `Facebook`, **`Official Bharat Lens Website`**).
+- **Sovereign Control:** Final ownership and authority over Domain Name, Registrar, DNS, Hosting, Admin Panel, Editorial Policy, and Future Upgrades remain **100% with the Governing Body (Human / Umang)**.
+- **Architecture (Option A — Smart Zero-Waste Budget):** Custom professional domain (**1st Preference: `.in`**, **2nd Preference: `.com`** — strictly NO `.org` or low-trust TLDs) + **₹0 Free Global CDN Hosting** (Vercel / Cloudflare Pages, Auto-SSL HTTPS, GitHub Auto-Deploy) + dedicated **Admin Panel** for remote regulation.
+- **Mandatory Daily Content Standard:** Minimum **2 deep-dive analytical articles per day** — NOT mere breaking news, but **Wikipedia-grade depth + *The Hindu*-style editorial analysis**, interactive charts, series hubs, downloadable infographics, live audience debate polls, and Google Discover / AdSense SEO optimization.
+- **Permanent Backup Mandate:** Every website detail (domain, registrar, DNS, hosting, repository, Admin Panel structure, and update history) must be permanently saved across `RULE_BOOK.md`, `data/golden_star_state.json`, `HANDOFF.md`, GitHub, and a local Keepsake Backup PDF so zero context is ever lost across chats.
