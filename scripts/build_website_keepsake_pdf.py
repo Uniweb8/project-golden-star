@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 OUT_PDF = r"C:\Users\HP\.gemini\antigravity\scratch\Project-Golden-Star\workspace\private_keepsake\BharatLens_Website_Master_Backup.pdf"
 os.makedirs(os.path.dirname(OUT_PDF), exist_ok=True)
 
-HTML = """<!DOCTYPE html>
+HTML = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><style>
   @page { size: A4; margin: 18mm 16mm; }
   body { font-family: 'Segoe UI', Arial, sans-serif; color: #111; line-height: 1.5; font-size: 10.5pt; }
@@ -34,7 +34,9 @@ HTML = """<!DOCTYPE html>
   <h2>2. Free Global Hosting, Repository & DNS Records (₹0/Year Hosting)</h2>
   <table>
     <tr><th>Component</th><th>Exact Value</th></tr>
-    <tr><td>Hosting Platform</td><td>GitHub Pages Global CDN (Free HTTPS SSL via Let's Encrypt — ₹0/yr)</td></tr>
+    <tr><td>Hosting &amp; CDN</td><td>GitHub Pages + Cloudflare Free Plan (₹0/yr — Unlimited CDN, DDoS Shield &amp; Universal SSL)</td></tr>
+    <tr><td>Cloudflare Nameservers</td><td><strong>carlane.ns.cloudflare.com</strong> &amp; <strong>ruben.ns.cloudflare.com</strong></td></tr>
+    <tr><td>3 Active Dept. Emails (₹0)</td><td><strong>contact@bharatlenshq.com</strong> | <strong>legal@bharatlenshq.com</strong> | <strong>partnerships@bharatlenshq.com</strong> (Cloudflare Email Routing → Private Gmail)</td></tr>
     <tr><td>Source Repository</td><td>https://github.com/Uniweb8/bharatlens-web (Local: C:\Users\HP\.gemini\antigravity\scratch\BharatLens-Web)</td></tr>
     <tr><td>DNS A Records (@)</td><td>185.199.108.153 | 185.199.109.153 | 185.199.110.153 | 185.199.111.153</td></tr>
     <tr><td>DNS CNAME (www)</td><td>uniweb8.github.io</td></tr>

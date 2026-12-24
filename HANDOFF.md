@@ -21,7 +21,10 @@
   - **X (Twitter):** Buffer Free Plan connected (`https://publish.buffer.com/channels/6b2c9a8301be4a856cd673d4/schedule`) + zero-prompt native text threads.
 - **Official Website Launched (`https://bharatlenshq.com` — 5th Combined Platform under Article 29, 30 & 31):**
   - **Domain:** `bharatlenshq.com` purchased on Hostinger India (`₹1,081.40` 1-yr, expires `24 Dec 2027`, **Auto-renewal = OFF**, Free WHOIS Privacy).
-  - **Hosting & Repo (₹0/yr):** `https://github.com/Uniweb8/bharatlens-web` (`C:\Users\HP\.gemini\antigravity\scratch\BharatLens-Web`) deployed on GitHub Pages Global CDN (`4 × A` + `www CNAME -> uniweb8.github.io`).
+  - **Hosting & CDN (₹0/yr):** `https://github.com/Uniweb8/bharatlens-web` behind **Cloudflare Free Plan (`$0`, Active)** — Nameservers `carlane.ns.cloudflare.com` & `ruben.ns.cloudflare.com` (Unlimited CDN, DDoS Protection, Universal Edge SSL Active).
+  - **3 Active Departmental Emails (`₹0` Forever via Cloudflare Email Routing — Enabled & Verified ✅):**
+    - `contact@bharatlenshq.com`, `legal@bharatlenshq.com`, `partnerships@bharatlenshq.com` → forward silently into Governing Body's Gmail (zero master-email exposure under Article 31!).
+  - **6-Month Corporate Milestone (Article 4):** At `₹5,000+/month` combined income within 6 months → trigger MSME/Udyam + Official Trademark & Logo Claim (`Umang Kumar`).
   - **Features Live:** 8 Deep-Dive Bilingual Reports with 16:9 documentary covers, Series Hubs, Live Debate Polls, 1-Click WhatsApp/X Share, Dedicated `/admin/` Governing Body Admin Panel (SHA-256 local lock, zero hardcoded passcodes), `sitemap.xml`, `robots.txt`, **Article 30 Copyright Notice**, and **Article 31 Zero-Email-Leak Scrub (`0 Leaks!`)**.
   - **Keepsake Backup PDF:** `workspace\private_keepsake\BharatLens_Website_Master_Backup.pdf`.
 - **YouTube Advanced Features ENABLED ✅ (24 Dec 2026):** All **6 Series Related Videos cross-linked** (`Gaganyaan Parts 1→2→3→4→1` + `India Power AMCA↔BrahMos-2`) AND all **4 latest Debatable Comments pinned** (`Pinned by @BharatLens_HQ`) directly inside YouTube Studio (Zero Self-Viewing Trap!).
