@@ -26,7 +26,7 @@
     - `contact@bharatlenshq.com`, `legal@bharatlenshq.com`, `partnerships@bharatlenshq.com` → forward silently into Governing Body's Gmail (zero master-email exposure under Article 31!).
   - **6-Month Corporate Milestone (Article 4):** At `₹5,000+/month` combined income within 6 months → trigger MSME/Udyam + Official Trademark & Logo Claim (`Umang Kumar`).
   - **Features Live:** 8 Deep-Dive Bilingual Reports with 16:9 documentary covers, Series Hubs, Live Debate Polls, 1-Click WhatsApp/X Share, Dedicated `/admin/` Governing Body Admin Panel (SHA-256 local lock, zero hardcoded passcodes), `sitemap.xml`, `robots.txt`, **Article 30 Copyright Notice**, and **Article 31 Zero-Email-Leak Scrub (`0 Leaks!`)**.
-  - **Keepsake Backup PDF:** `workspace\private_keepsake\BharatLens_Website_Master_Backup.pdf`.
+  - **Keepsake Backup PDFs (`workspace\private_keepsake\`):** `BharatLens_Website_Master_Backup.pdf` (Website) & `Project_Golden_Star_Complete_Master_Report_v2.pdf` (**15-page Pure B&W A4 Complete Master Report** — 0 raw secrets!).
 - **YouTube Advanced Features ENABLED ✅ (24 Dec 2026):** All **6 Series Related Videos cross-linked** (`Gaganyaan Parts 1→2→3→4→1` + `India Power AMCA↔BrahMos-2`) AND all **4 latest Debatable Comments pinned** (`Pinned by @BharatLens_HQ`) directly inside YouTube Studio (Zero Self-Viewing Trap!).
 - **Governance & Maintenance:** Article 22 expanded to All-Domain Continuous Improvement; Post-Loop SSD/RAM cleanup executed cleanly after both Loop 3 and Loop 4 (`private_keepsake`, `.secrets/`, scripts & portals 100% safe).
 
