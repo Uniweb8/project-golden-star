@@ -150,3 +150,28 @@
 - **Architecture (Option A — Smart Zero-Waste Budget):** Custom professional domain (**1st Preference: `.in`**, **2nd Preference: `.com`** — strictly NO `.org` or low-trust TLDs) + **₹0 Free Global CDN Hosting** (Vercel / Cloudflare Pages, Auto-SSL HTTPS, GitHub Auto-Deploy) + dedicated **Admin Panel** for remote regulation.
 - **Mandatory Daily Content Standard:** Minimum **2 deep-dive analytical articles per day** — NOT mere breaking news, but **Wikipedia-grade depth + *The Hindu*-style editorial analysis**, interactive charts, series hubs, downloadable infographics, live audience debate polls, and Google Discover / AdSense SEO optimization.
 - **Permanent Backup Mandate:** Every website detail (domain, registrar, DNS, hosting, repository, Admin Panel structure, and update history) must be permanently saved across `RULE_BOOK.md`, `data/golden_star_state.json`, `HANDOFF.md`, GitHub, and a local Keepsake Backup PDF so zero context is ever lost across chats.
+
+### Year-1 Financial Risk & Capital Recovery Mandate (Added to Article 4 & Article 29 — 24 Dec 2026)
+- **Total Year-1 Capital Budget Tracked:** **₹15,000** (`₹12,000` AI tools + `~₹1,081` `bharatlenshq.com` domain + `₹2,000` misc).
+- **Mandatory Objective:** Recover **100% of ₹15,000** within Year 1 (`₹1,250/month` average break-even across all 5 platforms: Website Google AdSense, YouTube, Instagram, Facebook, X, and ethical EdTech/Affiliate/PDF monetization) so zero capital is wasted.
+
+
+---
+
+## Article 30 — Copyright, Intellectual Property & Anti-Plagiarism Protection (Mandatory)
+- **Status:** Enacted by Governing Body (24 Dec 2026).
+- **Legal Protection Scope:** All original content created under `Project Golden Star` / `Bharat Lens` (`bharatlenshq.com`, `@BharatLens_HQ` YouTube, X, Instagram, Facebook) — including scripts, videos, audio narrations, infographics, articles, charts, and brand assets — is 100% original intellectual property of the Governing Body (Umang), protected automatically upon creation under the **Indian Copyright Act, 1957** and international **DMCA** law.
+- **Mandatory Attribution Notice:** Every website page, article footer, PDF keepsake, and official publication must display:
+  `© 2026 Bharat Lens HQ (bharatlenshq.com). All Rights Reserved. Protected under the Indian Copyright Act, 1957 & DMCA.`
+- **Anti-Copy & Takedown Enforcement:** Unauthorized copying, re-uploading, or commercial reuse of Bharat Lens content without written permission is strictly prohibited and empowers the Governing Body to file immediate YouTube/Meta/X Copyright Strikes, DMCA takedowns, and legal action.
+- **Payment Sovereignty Re-Affirmation (Linked to Article 17):** Zero automatic billing systems or paid subscriptions may ever be added without explicit prior order from the Governing Body; all free infrastructure must be prioritized first, and any future paid purchase shall be made manually by the Governing Body only when required.
+
+
+---
+
+## Article 31 — Cybersecurity, Anti-Hacking & Zero-Email-Leak Provision (STRICT)
+- **Status:** Enacted by Governing Body (24 Dec 2026).
+- **Zero Master-Email Exposure Rule:** The master login email (`adityarajput07delhi@gmail.com`) must **NEVER** appear on any public website page (`bharatlenshq.com`), public HTML/JS/JSON, YouTube About/Descriptions, X/IG/FB bios, or public PDFs.
+- **Departmental Public Emails Only (₹0 Cloudflare Email Routing):** Public contact points must exclusively use official domain aliases (`contact@bharatlenshq.com`, `legal@bharatlenshq.com`, `partnerships@bharatlenshq.com`) which forward privately to the Governing Body without revealing the underlying login Gmail.
+- **Zero Secret / API Key Leak Rule:** All OAuth client secrets, YouTube/Meta/API tokens, and passwords must reside strictly inside `.secrets/` (gitignored) and NEVER be committed to GitHub or embedded in client-side HTML/JS. Admin Panel authentication uses local SHA-256 hashing with zero hardcoded passcodes.
+- **Financial & Legal Name Alignment:** Whenever setting up monetization/payout profiles (Google AdSense, YouTube Payouts, Meta Payouts, Domain Ownership, Trademark), always confirm and use the Governing Body's legal PAN/Bank name (**`Umang Kumar`**) after explicit confirmation from the Governing Body.
