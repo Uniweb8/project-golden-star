@@ -19,7 +19,7 @@ HTML = r"""<!DOCTYPE html>
   .foot { margin-top: 18px; border-top: 1px solid #000; padding-top: 6px; font-size: 9pt; color: #333; }
 </style></head><body>
   <h1>BHARAT LENS — OFFICIAL WEBSITE MASTER BACKUP</h1>
-  <p><strong>Project Golden Star (5th Combined Platform)</strong> | Generated: 24 Dec 2026 | Sovereign Owner: <strong>Umang Kumar (Governing Body)</strong></p>
+  <p><strong>Project Golden Star (5th Combined Platform)</strong> | Generated: 24 Dec 2026 | Sovereign Owner: <strong>Umang Kumar (Administrative Authority)</strong></p>
 
   <h2>1. Domain & Registrar Configuration</h2>
   <table>
@@ -27,7 +27,7 @@ HTML = r"""<!DOCTYPE html>
     <tr><td>Official Domain</td><td><strong>https://bharatlenshq.com</strong> (www.bharatlenshq.com)</td></tr>
     <tr><td>Registrar</td><td>Hostinger India (hpanel.hostinger.com)</td></tr>
     <tr><td>Registration Period</td><td>1 Year (24 Dec 2026 – 24 Dec 2027) | Paid: ₹1,081.40 incl. GST</td></tr>
-    <tr><td>Auto-Renewal Status</td><td><strong>OFF</strong> (Zero automatic charges; renewal manual only on Governing Body order)</td></tr>
+    <tr><td>Auto-Renewal Status</td><td><strong>OFF</strong> (Zero automatic charges; renewal manual only on Administrative Authority order)</td></tr>
     <tr><td>Domain Privacy (WHOIS)</td><td><strong>Enabled (₹0 Free)</strong> — Owner personal details hidden from public internet</td></tr>
   </table>
 
@@ -46,7 +46,7 @@ HTML = r"""<!DOCTYPE html>
 
   <h2>3. Governance, Security, Copyright & Year-1 Recovery Mandates</h2>
   <ul>
-    <li><strong>Article 29 (5th Combined Platform):</strong> Minimum 2 deep-dive analytical articles/day (Wikipedia depth + The Hindu editorial rigor), Series Hubs, Live Polls, and Admin Panel regulated exclusively by Governing Body.</li>
+    <li><strong>Article 29 (5th Combined Platform):</strong> Minimum 2 deep-dive analytical articles/day (Wikipedia depth + The Hindu editorial rigor), Series Hubs, Live Polls, and Admin Panel regulated exclusively by Administrative Authority.</li>
     <li><strong>Article 30 (Copyright &amp; IP Protection):</strong> All content protected under the Indian Copyright Act, 1957 &amp; DMCA. Mandatory notice: <em>© 2026 Bharat Lens HQ (bharatlenshq.com). All Rights Reserved.</em></li>
     <li><strong>Article 31 (Cybersecurity &amp; Zero-Email-Leak):</strong> Master login email must NEVER appear in public HTML/JS/bios. Public contact strictly via departmental aliases: <strong>contact@bharatlenshq.com</strong>, <strong>legal@bharatlenshq.com</strong>, <strong>partnerships@bharatlenshq.com</strong> (free Cloudflare Email Routing).</li>
     <li><strong>Article 4 &amp; 17 (Year-1 Capital Recovery):</strong> Track 100% recovery of ₹15,000 Year-1 budget across all 5 platforms (Website AdSense + YouTube + FB/IG + X). Zero unauthorized billing ever.</li>

@@ -7,14 +7,14 @@
 ---
 
 ## Phase I: Initialization & Intelligence (Steps 1 – 3.05)
-1. **Step 1 — Rule Book:** Read `RULE_BOOK.md` and check for any latest Governing Body amendments.
+1. **Step 1 — Rule Book:** Read `RULE_BOOK.md` and check for any latest Administrative Authority amendments.
 2. **Step 2 — Handoff:** Read `HANDOFF.md` to restore exact continuity, pending tasks, and previous session summary.
 3. **Step 3 — Backup & Report Analysis:**
    - Sync lightweight docs/code/reports to **GitHub** (no heavy video/audio).
    - Archive heavy media to **5 TB Google Drive**.
    - Run **Combined Platform Report Analysis** (YouTube, X, Instagram, Facebook): SEO, search ratio, views, CTR, retention, viral signals, and new comments.
    - Publish report to the **Progress Report Action Portal**.
-4. **Step 3.05 — 1st Order by Governing Body (Human / Umang):**
+4. **Step 3.05 — 1st Order by Administrative Authority (Human / Umang):**
    - Present the Report Analysis and request the day's **First Order** (specific topic/instructions OR *"choose yourself"*).
    - If *"choose yourself"*, run **Expert Trend Analysis** across all 4 Combined Platforms before selecting topics.
 
@@ -41,9 +41,9 @@
      - **Portal A — Progress Report Action Portal (GitHub):** Step 3 & 3.4 Reports + Live Rule Book + Live Workflow Order + Print PDF.
      - **Portal B — Administrative Portal (GitHub):** Blockers/Issues + Antigravity Proposals + Instructions vs Severe Orders + Print PDF.
      - **Portal C — Review Portal (Local / Hybrid):** YouTube, X, Instagram, Facebook tabs with local media preview + Accept / Reject / Mark / Feedback controls.
-10. **Step 6 — Governing Body (Human / Umang):**
+10. **Step 6 — Administrative Authority (Human / Umang):**
     - Reviews assets on the **Review Portal**, checks proposals/reports, and issues `"Done"` or revision instructions.
-11. **Step 7 — Assistant Governing Body (Antigravity):**
+11. **Step 7 — Assistant Administrative Authority (Antigravity):**
     - Receives `"Done"` or revision instructions and executes any requested tweaks immediately.
 
 ---

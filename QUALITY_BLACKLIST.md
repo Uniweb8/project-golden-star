@@ -25,7 +25,7 @@
 - [ ] **No Static Slides (`> 3s` Ban):** Enforce **2–3 second Pattern Interrupts** (camera zoom `100% → 108%`, animated highlight sweep, world/region map highlights, copyright-free B-roll/real context visuals, or kinetic transitions).
 - [ ] **Cartoon Floating Pen BANNED:** NEVER float a cartoon pen (`✏️`) over text/handles. Use **Smooth Highlight Glow**, **Underline Sweep Animation**, and **Dynamic Camera Zoom-in**.
 - [ ] **Zero Broken Text Emojis (`IN` Flag Bug Banned):** NEVER rely on system text flag emojis in Headless Chrome/HTML renders. Embed inline **SVG / Twemoji vector icons** directly.
-- [ ] **Dark Cinematic Theme for Shorts/Reels:** Use deep Navy / Charcoal (`#0B1120` / `#0F172A`) with subtle animated grid/noise/radial glow + crisp white typography + Gold (`#F59E0B`), Cyan (`#38BDF8`), or Emerald (`#10B981`) accents (Vox / Dhruv Rathee editorial standard). *(Note: Web Portals remain Light Theme per Governing Body rule; this Dark Cinematic rule applies to 9:16 Shorts/Reels videos!)*
+- [ ] **Dark Cinematic Theme for Shorts/Reels:** Use deep Navy / Charcoal (`#0B1120` / `#0F172A`) with subtle animated grid/noise/radial glow + crisp white typography + Gold (`#F59E0B`), Cyan (`#38BDF8`), or Emerald (`#10B981`) accents (Vox / Dhruv Rathee editorial standard). *(Note: Web Portals remain Light Theme per Administrative Authority rule; this Dark Cinematic rule applies to 9:16 Shorts/Reels videos!)*
 - [ ] **Strict 1080×1920 YouTube Shorts Safe Zone:**
   - **Top Margin:** Keep top `220px` clear
   - **Bottom Margin:** Keep bottom `420px–480px` completely clear (never place captions behind YouTube UI!)
@@ -131,9 +131,9 @@
 
 ---
 
-## 9. Loop 4 Forensic Audit & Human Voice Mastery Blueprint (Governing Body Audit PDF #4 — 24 Dec 2026) — MANDATORY FROM DAY 2!
+## 9. Loop 4 Forensic Audit & Human Voice Mastery Blueprint (Administrative Authority Audit PDF #4 — 24 Dec 2026) — MANDATORY FROM DAY 2!
 
-*(Score Progression: Cycle 1 `5.1/10` → Loop 2 `5.4/10` → Loop 3 `5.9/10` → **Loop 4 `5.95/10` (+0.05 ↑)** | Under Article 26 Latest-Rule Precedence, all technical fixes below are **MANDATORY**; any pre-defined 30-day roadmap / algorithm plan in the PDF is **OPTIONAL / Advisory** and may be modified or overridden verbally or in writing by the Governing Body at any time.)*
+*(Score Progression: Cycle 1 `5.1/10` → Loop 2 `5.4/10` → Loop 3 `5.9/10` → **Loop 4 `5.95/10` (+0.05 ↑)** | Under Article 26 Latest-Rule Precedence, all technical fixes below are **MANDATORY**; any pre-defined 30-day roadmap / algorithm plan in the PDF is **OPTIONAL / Advisory** and may be modified or overridden verbally or in writing by the Administrative Authority at any time.)*
 
 ### 9.1 Critical Rendering & Code Glitch Fixes (ZERO TOLERANCE)
 1. **Zero Scene-Gap / Caption Flash Glitch (`00:04` & `00:15` Bug Permanently Eliminated):**
@@ -152,7 +152,7 @@
    - **Zero Bookish Hindi ("व"):** Replace `"ऑक्सीजन व तापमान"` → **`"ऑक्सीजन और टेम्परेचर"`**; use conversational, spoken Hindi only.
 4. **Line-by-Line Natural Pacing + Punctuation Engineering:**
    - Synthesize 1 sentence per call with explicit dramatic micro-pauses (`0.10s–0.30s`) before shock facts, using `...` for suspense pauses and `—` for emphasis.
-   - *(Voice Realism Upgrades available on Governing Body order: User's own raw voice via Speech-to-Speech / Adobe Podcast Enhance at 65–75% strength, OR upgraded neural TTS).*
+   - *(Voice Realism Upgrades available on Administrative Authority order: User's own raw voice via Speech-to-Speech / Adobe Podcast Enhance at 65–75% strength, OR upgraded neural TTS).*
 5. **Studio FFmpeg Mastering & Rhythmic BGM/SFX Pipeline:**
    - **Voice Chain:** `highpass=f=85, equalizer=f=180:t=q:w=1.2:g=2.5, equalizer=f=350:t=q:w=1.5:g=-2.5, equalizer=f=3800:t=q:w=1.2:g=3.0, acompressor=threshold=-18dB:ratio=3:attack=10:release=80:makeup=3dB, loudnorm=I=-14:TP=-1.0:LRA=7` (150–220Hz studio warmth + crisp presence).
    - **Rhythmic BGM (`-21dB`):** Replace flat static drone with `105–120 BPM` Cinematic Sci-Fi Pulse / Dark Documentary Tick Beat + Sidechain Auto-Ducking (`threshold=0.02:ratio=4:attack=20:release=250`).
@@ -166,4 +166,4 @@
 ### 9.4 Pre-Publish 10-Point Master Checklist & Publishing SOP
 9. **Unlisted 15-Minute Indexing Window (when schedule permits):** Upload as `Unlisted` for ~15 minutes so YouTube indexes audio & on-screen text before switching `Public` (or `11.A Immediate Launch` when ordered).
 10. **Two-Sided Debatable Question + Next-Part Cliffhanger Pin Comment** + **Related Video Cross-Linking** + **48-Hour No-Delete Rule** + **Zero Self-Viewing Trap**.
-11. **Optional 30-Day Scaling Roadmap (Advisory Only):** Any 30-day schedule / algorithm roadmap in Audit PDF #4 is strictly **OPTIONAL** and subject to Governing Body's verbal or written modifications at any time.
+11. **Optional 30-Day Scaling Roadmap (Advisory Only):** Any 30-day schedule / algorithm roadmap in Audit PDF #4 is strictly **OPTIONAL** and subject to Administrative Authority's verbal or written modifications at any time.

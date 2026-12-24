@@ -71,7 +71,7 @@ HTML = f"""<!DOCTYPE html>
   <!-- PAGE 1: COVER & EXECUTIVE OVERVIEW -->
   <h1>PROJECT GOLDEN STAR — COMPLETE MASTER REPORT (v2)</h1>
   <p><strong>Unified Media Brand:</strong> Bharat Lens (<strong>bharatlenshq.com</strong> | <strong>@BharatLens_HQ</strong>) &nbsp;|&nbsp; <strong>Edition:</strong> 25 Dec 2026</p>
-  <p><strong>Sovereign Governing Body:</strong> Umang Kumar (Human) &nbsp;|&nbsp; <strong>Assistant Governing Body:</strong> Antigravity AI</p>
+  <p><strong>Sovereign Administrative Authority:</strong> Umang Kumar (Human) &nbsp;|&nbsp; <strong>Assistant Administrative Authority:</strong> Antigravity AI</p>
 
   <div class="box">
     <strong>EXECUTIVE PURPOSE OF THIS MASTER DOCUMENT</strong><br/>
@@ -114,12 +114,12 @@ HTML = f"""<!DOCTYPE html>
     <tr><td>Cloudflare Nameservers</td><td><code>carlane.ns.cloudflare.com</code> &nbsp;|&nbsp; <code>ruben.ns.cloudflare.com</code></td></tr>
     <tr><td>Origin DNS Records (Proxied)</td><td>4 × A (@): <code>185.199.108.153</code>, <code>109.153</code>, <code>110.153</code>, <code>111.153</code> | CNAME (www): <code>uniweb8.github.io</code></td></tr>
     <tr><td>HTTPS / SSL Configuration</td><td>Universal Edge SSL (<code>*.bharatlenshq.com</code>) Active | Mode: Flexible | Always Use HTTPS: ON | Auto Rewrites: ON</td></tr>
-    <tr><td>Governing Body Admin Panel</td><td><strong>https://bharatlenshq.com/admin/</strong> — Client-side SHA-256 lock (zero hardcoded secrets in code)</td></tr>
+    <tr><td>Administrative Authority Admin Panel</td><td><strong>https://bharatlenshq.com/admin/</strong> — Client-side SHA-256 lock (zero hardcoded secrets in code)</td></tr>
     <tr><td>SEO &amp; AdSense Readiness</td><td><code>/sitemap.xml</code>, <code>/robots.txt</code>, JSON-LD <code>NewsMediaOrganization</code>, About, Editorial Policy, Privacy, Copyright &amp; Contact Us</td></tr>
   </table>
 
   <h2>2.2 Official Departmental Email System (₹0 Forever — Works in Gmail)</h2>
-  <p>Powered by <strong>Cloudflare Email Routing (Enabled &amp; Locked)</strong> with Cloudflare MX (<code>route1/2/3.mx.cloudflare.net</code>), SPF, and DKIM authentication. All emails deliver silently to the Governing Body's private Gmail inbox while hiding the master login email from hackers and spammers (Article 31):</p>
+  <p>Powered by <strong>Cloudflare Email Routing (Enabled &amp; Locked)</strong> with Cloudflare MX (<code>route1/2/3.mx.cloudflare.net</code>), SPF, and DKIM authentication. All emails deliver silently to the Administrative Authority's private Gmail inbox while hiding the master login email from hackers and spammers (Article 31):</p>
   <table>
     <tr><th>Departmental Email Address</th><th>Department / Purpose</th><th>Status</th></tr>
     <tr><td><strong>contact@bharatlenshq.com</strong></td><td>General Reader Queries, Editorial Desk, Topic Suggestions &amp; Corrections</td><td><strong>Active &amp; Verified</strong></td></tr>
@@ -132,7 +132,7 @@ HTML = f"""<!DOCTYPE html>
     <li><strong>Hero Documentary Feature:</strong> Full-bleed dark editorial showcase with 4 live KPI cards and direct reader link.</li>
     <li><strong>8 Deep-Dive Bilingual Reports Live:</strong> BrahMos-2 Mach 8, AMCA 5th-Gen Stealth, Gaganyaan Parts 1–4, India Mega Trade Deals, UNSC 9th Bid — each with 16:9 documentary covers (56–123 KB Web-optimized), primary ISRO/DRDO/PIB citations, YouTube Short link, and Live Reader Debate Poll.</li>
     <li><strong>Series Hubs &amp; Discovery:</strong> Instant filtering by Series (<em>Gaganyaan 4-Part</em>, <em>India Power 2-Part</em>, <em>Economy</em>, <em>Geopolitics</em>), real-time search bar, Golden Reading Progress Bar, Breaking Ticker, and 1-Click WhatsApp/X share buttons.</li>
-    <li><strong>Mandatory Daily Quota (Article 29):</strong> Minimum <strong>2 deep-dive analytical articles/day</strong> combining Wikipedia-grade structured depth with <em>The Hindu</em>-style editorial rigor.</li>
+    <li><strong>Mandatory Daily Quota (Article 28 &amp; 29):</strong> <strong>2 deep-dive analytical articles per loop × 5 loops/day = 10 deep-dive articles/day</strong> combining Wikipedia-grade structured depth with <em>The Hindu</em>-style editorial rigor (auto-published via <code>scripts/website_publish_helper.py</code>).</li>
   </ul>
 
   <!-- PAGE 3: ALL 5 COMBINED PLATFORMS DIRECTORY -->
@@ -168,7 +168,7 @@ HTML = f"""<!DOCTYPE html>
       <td><strong>5. Official Website</strong></td>
       <td>Bharat Lens HQ<br/><code>bharatlenshq.com</code></td>
       <td>GitHub Repo:<br/><code>Uniweb8/bharatlens-web</code></td>
-      <td><code>https://bharatlenshq.com</code> &amp; <code>/admin/</code><br/>Min 2 Deep-Dive Articles/Day, Series Hubs, Polls, Google Discover &amp; AdSense</td>
+      <td><code>https://bharatlenshq.com</code> &amp; <code>/admin/</code><br/>2 Deep-Dive Articles/Loop (10/Day across 5 Loops), Series Hubs, Polls, Google Discover &amp; AdSense</td>
     </tr>
   </table>
 
@@ -223,7 +223,7 @@ HTML = f"""<!DOCTYPE html>
   <!-- PAGE 5: PERFORMANCE, SCORE REGISTER & PUBLISHED CYCLES -->
   <div class="pb"></div>
   <h1>SECTION 5: SCORE PROGRESSION &amp; LIVE PUBLISHED REGISTER</h1>
-  <h2>5.1 Permanent Governing Body Score Register (6 Consecutive Upward Gains)</h2>
+  <h2>5.1 Permanent Administrative Authority Score Register (6 Consecutive Upward Gains)</h2>
   <table>
     <tr><th>Date</th><th>Cycle</th><th>Combined Score</th><th>Trend</th><th>Key Audit &amp; Upgrade Remarks</th></tr>
     {score_rows}
@@ -238,7 +238,7 @@ HTML = f"""<!DOCTYPE html>
   <!-- PAGES 6-9: COMPLETE 31-ARTICLE DIGITAL CONSTITUTION -->
   <div class="pb"></div>
   <h1>SECTION 6: DIGITAL CONSTITUTION (ARTICLES 1 TO 31)</h1>
-  <p class="muted">Complete codified Rule Book of Project Golden Star (synced with <code>RULE_BOOK.md</code> &amp; Progress Report Action Portal). All final sovereign powers remain with the Governing Body (Umang Kumar).</p>
+  <p class="muted">Complete codified Rule Book of Project Golden Star (synced with <code>RULE_BOOK.md</code> &amp; Progress Report Action Portal). All final sovereign powers remain with the Administrative Authority (Umang Kumar).</p>
   {articles_rows}
 
   <!-- PAGES 10-11: 14-STEP WORKFLOW ORDER -->
@@ -268,7 +268,7 @@ HTML = f"""<!DOCTYPE html>
 
   <h2>8.2 Strategic Scaling &amp; Monetization Roadmap (Day 3 Onward)</h2>
   <ol>
-    <li><strong>Daily 5-Platform Cadence:</strong> Execute Zero-Click loops across YouTube, X, Instagram, Facebook + publish minimum <strong>2 deep-dive articles/day</strong> on <code>https://bharatlenshq.com</code>.</li>
+    <li><strong>Daily 5-Platform, 5-Loop Cadence:</strong> Execute up to <strong>5 Zero-Click loops/day</strong> across YouTube, X, Instagram, Facebook + auto-publish <strong>2 deep-dive articles/loop (10 articles/day)</strong> on <code>https://bharatlenshq.com</code> via <code>scripts/website_publish_helper.py</code>.</li>
     <li><strong>Google Search Console &amp; AdSense (Week 1–2):</strong> Submit <code>https://bharatlenshq.com/sitemap.xml</code> to Google Search Console; once 20–25 deep original articles are live, apply for <strong>Google AdSense</strong> under Legal Owner <strong>Umang Kumar</strong>.</li>
     <li><strong>Year-1 ₹15,000 Recovery &amp; 6-Month ₹5,000+/mo Trigger:</strong> Track monthly combined income in Progress Portal; upon hitting ₹5,000+/month within 6 months, trigger Govt. of India <strong>MSME/Udyam Registration</strong> + <strong>Official Trademark &amp; Logo Registration</strong>.</li>
   </ol>

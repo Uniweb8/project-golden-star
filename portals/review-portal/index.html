@@ -163,7 +163,7 @@ function copyDoneSummary(){
     const d = decisions[i.id] || {status:i.status, feedback:i.approvalNote||''};
     return `[${i.date||'2026-12-23'}] ${i.id} (${i.platform} - ${i.title}): ${d.status}${d.feedback ? ' | Note: '+d.feedback : ''}`;
   }).join('\n');
-  navigator.clipboard?.writeText("DONE — Governing Body Review:\n" + summary);
+  navigator.clipboard?.writeText("DONE — Administrative Authority Review:\n" + summary);
   alert("Review summary copied! Tell Antigravity 'Done'.\n\n" + summary);
 }
 fetch('../../data/golden_star_state.json?v='+Date.now()).then(r=>r.json()).then(d=>{ queue=d.reviewQueue||[]; buildDateTabs(); render(); })

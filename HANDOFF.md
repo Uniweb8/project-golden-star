@@ -19,13 +19,17 @@
   - **YouTube Data API v3 (`scripts/youtube_auto_upload.py` — LIVE TESTED ✅):** `UCWS6E9LTivyIf6Zz8FM8BaQ` (`@bharatlens_hq`).
   - **Meta Graph API v21.0 (`scripts/meta_auto_upload.py` — LIVE TESTED ✅):** App `BharatLens Auto Publisher` (`1171844959146635`), FB Page `1610254515493620`, IG `17841437524717606` (always run FB Reel then IG Reel sequentially to avoid concurrent `rupload` collision!).
   - **X (Twitter):** Buffer Free Plan connected (`https://publish.buffer.com/channels/6b2c9a8301be4a856cd673d4/schedule`) + zero-prompt native text threads.
+- **Structural Overhaul Complete (25 Dec 2026 — Administrative Authority Order):**
+  - **Global Terminology:** Renamed `Governing Body` → **`Administrative Authority`** & `Assistant Governing Body` → **`Assistant Administrative Authority`** across all portals, constitution, scripts & PDFs.
+  - **Updated Quotas:** **5 Loops/Day** (Art. 28) & **2 Deep-Dive Articles/Loop = 10 Articles/Day** on `https://bharatlenshq.com` (Art. 29) via new Zero-Click `scripts/website_publish_helper.py`.
+  - **Clean `scripts/` Core Engine (7 Active Scripts ONLY):** `audio_pro_engine.py`, `youtube_auto_upload.py`, `meta_auto_upload.py`, `x_auto_upload.py`, `website_publish_helper.py`, `build_complete_master_report_pdf.py`, `build_website_keepsake_pdf.py` (all 18 old Day 1–2 cycle scripts neatly archived in `scripts/archive_cycles/`).
 - **Official Website Launched (`https://bharatlenshq.com` — 5th Combined Platform under Article 29, 30 & 31):**
   - **Domain:** `bharatlenshq.com` purchased on Hostinger India (`₹1,081.40` 1-yr, expires `24 Dec 2027`, **Auto-renewal = OFF**, Free WHOIS Privacy).
   - **Hosting & CDN (₹0/yr):** `https://github.com/Uniweb8/bharatlens-web` behind **Cloudflare Free Plan (`$0`, Active)** — Nameservers `carlane.ns.cloudflare.com` & `ruben.ns.cloudflare.com` (Unlimited CDN, DDoS Protection, Universal Edge SSL Active).
   - **3 Active Departmental Emails (`₹0` Forever via Cloudflare Email Routing — Enabled & Verified ✅):**
-    - `contact@bharatlenshq.com`, `legal@bharatlenshq.com`, `partnerships@bharatlenshq.com` → forward silently into Governing Body's Gmail (zero master-email exposure under Article 31!).
+    - `contact@bharatlenshq.com`, `legal@bharatlenshq.com`, `partnerships@bharatlenshq.com` → forward silently into Administrative Authority's Gmail (zero master-email exposure under Article 31!).
   - **6-Month Corporate Milestone (Article 4):** At `₹5,000+/month` combined income within 6 months → trigger MSME/Udyam + Official Trademark & Logo Claim (`Umang Kumar`).
-  - **Features Live:** 8 Deep-Dive Bilingual Reports with 16:9 documentary covers, Series Hubs, Live Debate Polls, 1-Click WhatsApp/X Share, Dedicated `/admin/` Governing Body Admin Panel (SHA-256 local lock, zero hardcoded passcodes), `sitemap.xml`, `robots.txt`, **Article 30 Copyright Notice**, and **Article 31 Zero-Email-Leak Scrub (`0 Leaks!`)**.
+  - **Features Live:** 8 Deep-Dive Bilingual Reports with 16:9 documentary covers, Series Hubs, Live Debate Polls, 1-Click WhatsApp/X Share, Dedicated `/admin/` Administrative Authority Admin Panel (SHA-256 local lock, zero hardcoded passcodes), `sitemap.xml`, `robots.txt`, **Article 30 Copyright Notice**, and **Article 31 Zero-Email-Leak Scrub (`0 Leaks!`)**.
   - **Keepsake Backup PDFs (`workspace\private_keepsake\`):** `BharatLens_Website_Master_Backup.pdf` (Website) & `Project_Golden_Star_Complete_Master_Report_v2.pdf` (**15-page Pure B&W A4 Complete Master Report** — 0 raw secrets!).
 - **YouTube Advanced Features ENABLED ✅ (24 Dec 2026):** All **6 Series Related Videos cross-linked** (`Gaganyaan Parts 1→2→3→4→1` + `India Power AMCA↔BrahMos-2`) AND all **4 latest Debatable Comments pinned** (`Pinned by @BharatLens_HQ`) directly inside YouTube Studio (Zero Self-Viewing Trap!).
 - **Governance & Maintenance:** Article 22 expanded to All-Domain Continuous Improvement; Post-Loop SSD/RAM cleanup executed cleanly after both Loop 3 and Loop 4 (`private_keepsake`, `.secrets/`, scripts & portals 100% safe).
@@ -36,6 +40,6 @@
 - `data/golden_star_state.json`, `HANDOFF.md` — Day 2 Loop 3 & Loop 4 Step 14 confirmations + Score Register (`5.1 -> 5.4 -> 5.9 -> 5.95 -> 6.0 -> 6.2`).
 
 ## Next Step
-- **Day 3 (25 Dec 2026 — Awaiting Governing Body Scores for Loop 3 & Loop 4 + Day 3 First Order):**
+- **Day 3 (25 Dec 2026 — Awaiting Administrative Authority Scores for Loop 3 & Loop 4 + Day 3 First Order):**
   1. Run Day 3 Step 3 Live Combined Platform Analytics across all 8 Cycles (`sPNyn3hlIEE` through `3YkeQ0_1Un4` + X + IG + FB) and log Loop 3 & Loop 4 scores into `scoreRegister`.
   2. Launch Day 3 high-viral topics (*India vs China 2027 Economy*, *UPI vs Visa/Mastercard*, *ISRO Cheapest Mission vs NASA*, *Bharatiya Antariksh Station 2035*) via our 100% Zero-Click API Auto-Uploaders — immediately adding **Related Video cross-linking** and **Studio Comment Pinning** on every new Short!
