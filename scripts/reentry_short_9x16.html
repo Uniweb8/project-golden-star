@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=Noto+Sans+Devanagari:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px; height: 1920px; overflow: hidden;
+    background: #070D19; color: #FFFFFF;
+    font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+    position: relative;
+  }
+
+  /* 6 Distinct Cinematic B-Roll Layers (3.5–4.5s Rotation + Ken Burns 1.00 -> 1.08) */
+  .broll-layer {
+    position: absolute; inset: 0; opacity: 0; overflow: hidden;
+    will-change: opacity, transform;
+  }
+  .broll-layer img {
+    width: 100%; height: 100%; object-fit: cover;
+    transform-origin: center center;
+  }
+  .broll-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg,
+      rgba(7, 13, 25, 0.72) 0%,
+      rgba(7, 13, 25, 0.48) 38%,
+      rgba(7, 13, 25, 0.56) 70%,
+      rgba(7, 13, 25, 0.88) 100%);
+    z-index: 2;
+  }
+
+  /* Top Brand & Series Badge (Safe Zone Top >= 230px) */
+  .top-bar {
+    position: absolute; top: 235px; left: 68px; right: 68px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 10;
+  }
+  .brand-pill {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 24px; font-weight: 800; color: #F8FAFC;
+    text-shadow: 0 3px 12px rgba(0,0,0,0.85);
+  }
+  .series-badge {
+    background: rgba(250, 204, 21, 0.16);
+    border: 2px solid #FACC15; color: #FACC15;
+    padding: 8px 20px; border-radius: 99px;
+    font-size: 19px; font-weight: 900; letter-spacing: 1.4px;
+    backdrop-filter: blur(6px);
+  }
+
+  /* FB 00:00 Mute-Friendly Yellow Banner (Shown only when mode === 'fb') */
+  .fb-banner {
+    display: none;
+    position: absolute; top: 315px; left: 68px; right: 68px;
+    background: #FACC15; color: #070D19;
+    font-size: 32px; font-weight: 900; text-align: center;
+    padding: 14px 20px; border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.6);
+    z-index: 12;
+  }
+  body.mode-fb .fb-banner { display: block; }
+
+  /* Center Minimal Glass Stage (Safe Zone: Left>=60, Right>=180, Top>=380, Bottom>=640) */
+  .stage {
+    position: absolute; top: 430px; left: 64px; right: 64px; height: 640px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    z-index: 10;
+  }
+
+  .scene {
+    position: absolute; inset: 0;
+    display: none; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; gap: 20px;
+  }
+  .scene.active { display: flex; }
+
+  .kicker {
+    background: rgba(15, 23, 42, 0.82);
+    border: 1.8px solid #FACC15; color: #FACC15;
+    padding: 8px 22px; border-radius: 99px;
+    font-size: 21px; font-weight: 900; letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  .hero-card {
+    width: 92%; max-width: 900px;
+    background: rgba(7, 13, 25, 0.78);
+    border: 2.5px solid rgba(250, 204, 21, 0.72);
+    border-radius: 26px; padding: 34px 36px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 16px 46px rgba(0,0,0,0.65);
+  }
+  .big-num {
+    font-size: 86px; font-weight: 900; color: #FACC15;
+    line-height: 1.04; letter-spacing: -1.5px;
+  }
+  .card-title {
+    font-size: 42px; font-weight: 900; color: #FFFFFF;
+    margin-top: 12px; line-height: 1.2;
+  }
+  .card-sub {
+    font-size: 27px; font-weight: 700; color: #CBD5E1;
+    margin-top: 10px;
+  }
+  .stat-row {
+    width: 92%; max-width: 900px;
+    display: flex; gap: 18px; justify-content: center;
+  }
+  .stat-box {
+    flex: 1; background: rgba(7, 13, 25, 0.84);
+    border: 2px solid rgba(56, 189, 248, 0.55);
+    border-radius: 20px; padding: 24px 18px;
+    backdrop-filter: blur(6px);
+  }
+  .stat-val { font-size: 56px; font-weight: 900; line-height: 1.05; }
+  .stat-lbl { font-size: 23px; font-weight: 800; color: #E2E8F0; margin-top: 8px; }
+
+  .pill-list {
+    width: 92%; max-width: 900px;
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  .pill-item {
+    background: rgba(7, 13, 25, 0.84);
+    border-left: 8px solid #FACC15; border-radius: 16px;
+    padding: 20px 28px; display: flex; justify-content: space-between; align-items: center;
+    backdrop-filter: blur(6px);
+  }
+  .pill-item span:first-child { font-size: 31px; font-weight: 900; color: #FFFFFF; }
+  .pill-item span:last-child { font-size: 24px; font-weight: 900; color: #FACC15; }
+
+  .sub-pill {
+    margin-top: 10px; display: inline-flex; align-items: center; gap: 12px;
+    background: #EF4444; color: #FFFFFF;
+    padding: 14px 32px; border-radius: 99px;
+    font-size: 28px; font-weight: 900; letter-spacing: 0.8px;
+    box-shadow: 0 10px 30px rgba(239, 68, 68, 0.45);
+  }
+  .cta-btn {
+    margin-top: 18px; background: #22C55E; color: #052E16;
+    padding: 16px 34px; border-radius: 16px;
+    font-size: 31px; font-weight: 900; display: inline-block;
+  }
+  .src-tag {
+    font-size: 18px; font-weight: 700; color: #94A3B8;
+    letter-spacing: 0.5px; margin-top: 4px;
+  }
+
+  /* Section 8 & 9 Borderless Extra-Bold Kinetic Captions (gap: 0.32em — ZERO word sticking!) */
+  .caption-zone {
+    position: absolute; top: 1230px; left: 68px; right: 165px;
+    min-height: 150px;
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+    gap: 0.32em;
+    z-index: 15;
+    font-size: 56px; font-weight: 900; line-height: 1.24; text-align: center;
+  }
+  body.mode-fb .caption-zone { font-size: 64px; }
+  .cap-word {
+    color: #FFFFFF;
+    -webkit-text-stroke: 2.5px #000000;
+    paint-order: stroke fill;
+    text-shadow: 0 6px 18px rgba(0, 0, 0, 0.95), 0 2px 4px rgba(0, 0, 0, 1);
+    transition: transform 0.08s ease;
+  }
+  .cap-word.active {
+    color: #FACC15;
+    transform: scale(1.1);
+  }
+</style>
+</head>
+<body>
+
+  <!-- 6 Distinct Cinematic B-Roll Shots (Zero 10s Static Hold!) -->
+  <div class="broll-layer" id="bg-1"><img src="__BG1__" /></div>
+  <div class="broll-layer" id="bg-2"><img src="__BG2__" /></div>
+  <div class="broll-layer" id="bg-3"><img src="__BG3__" /></div>
+  <div class="broll-layer" id="bg-4"><img src="__BG4__" /></div>
+  <div class="broll-layer" id="bg-5"><img src="__BG5__" /></div>
+  <div class="broll-layer" id="bg-6"><img src="__BG6__" /></div>
+  <div class="broll-overlay"></div>
+
+  <div class="top-bar">
+    <div class="brand-pill">
+      <svg width="26" height="18" viewBox="0 0 24 16" style="border-radius:3px;"><rect width="24" height="5.33" fill="#FF9933"/><rect y="5.33" width="24" height="5.33" fill="#FFFFFF"/><rect y="10.66" width="24" height="5.34" fill="#138808"/><circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width="0.9"/></svg>
+      <span>@BharatLens_HQ</span>
+    </div>
+    <div class="series-badge">GAGANYAAN • PART 3</div>
+  </div>
+
+  <div class="fb-banner">🔥 1,600°C आग से कैसे बचेंगे भारतीय एस्ट्रोनॉट्स?</div>
+
+  <div class="stage">
+    <!-- Scene 1: 1,600°C Re-Entry Shock -->
+    <div class="scene" id="scene-1">
+      <div class="kicker">ISRO RE-ENTRY SURVIVAL</div>
+      <div class="hero-card" style="border-color:#FB923C;">
+        <div class="big-num" style="color:#FB923C;">1,600°C</div>
+        <div class="card-title">अंतरिक्ष की आग से वापसी!</div>
+      </div>
+      <div class="src-tag">Source: ISRO / VSSC Re-Entry Profile</div>
+    </div>
+
+    <!-- Scene 2: Heat Shield 1600°C vs 25°C -->
+    <div class="scene" id="scene-2">
+      <div class="kicker">CARBON-PHENOLIC HEAT SHIELD</div>
+      <div class="stat-row">
+        <div class="stat-box" style="border-color:#FB923C;">
+          <div class="stat-val" style="color:#FB923C;">1,600°C</div>
+          <div class="stat-lbl">बाहर आग</div>
+        </div>
+        <div class="stat-box" style="border-color:#22C55E;">
+          <div class="stat-val" style="color:#4ADE80;">25°C</div>
+          <div class="stat-lbl">अंदर केबिन</div>
+        </div>
+      </div>
+      <div class="src-tag">28,000 km/h Re-Entry • VSSC Swadeshi Shield</div>
+    </div>
+
+    <!-- Scene 3: 10-Parachute Braking -->
+    <div class="scene" id="scene-3">
+      <div class="kicker">ADRDE + ISRO RECOVERY</div>
+      <div class="pill-list">
+        <div class="pill-item" style="border-left-color:#FACC15;">
+          <span>कुल रिकवरी पैराशूट्स</span><span>10 PARACHUTES</span>
+        </div>
+        <div class="pill-item" style="border-left-color:#38BDF8;">
+          <span>सुरक्षित लैंडिंग स्पीड</span><span>28 km/h</span>
+        </div>
+      </div>
+      <div class="src-tag">Source: ISRO / ADRDE Agra Parachute Trials</div>
+    </div>
+
+    <!-- Scene 4: Indian Navy Rescue -->
+    <div class="scene" id="scene-4">
+      <div class="kicker">BAY OF BENGAL SPLASHDOWN</div>
+      <div class="hero-card" style="border-color:#38BDF8;">
+        <div class="big-num" style="color:#38BDF8;font-size:66px;">INDIAN NAVY</div>
+        <div class="card-title">जहाज़ + हेलीकॉप्टर तुरंत रेस्क्यू!</div>
+      </div>
+      <div class="src-tag">Joint ISRO–Indian Navy Recovery Operations</div>
+    </div>
+
+    <!-- Scene 5: Swadeshi Cost Edge + Subscribe -->
+    <div class="scene" id="scene-5">
+      <div class="kicker">100% MADE IN INDIA</div>
+      <div class="hero-card" style="border-color:#22C55E;">
+        <div class="big-num" style="color:#4ADE80;font-size:64px;">ISRO vs SpaceX</div>
+        <div class="card-title">कई गुना सस्ता, 100% स्वदेशी!</div>
+      </div>
+      <div class="sub-pill">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF"><polygon points="6,4 20,12 6,20"/></svg>
+        <span>SUBSCRIBE FOR PART 4</span>
+      </div>
+    </div>
+
+    <!-- Scene 6: Two-Sided Debatable Question -->
+    <div class="scene" id="scene-6">
+      <div class="hero-card" style="border-color:#FACC15;">
+        <div style="font-size:26px;font-weight:800;color:#38BDF8;margin-bottom:8px;">आपकी राय क्या है?</div>
+        <div class="card-title" style="font-size:40px;margin-top:0;">ISRO का सस्ता सिस्टम बेहतर है<br/>या SpaceX का महंगा कैप्सूल?</div>
+        <div class="cta-btn">कमेंट में अपनी राय लिखें →</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Borderless Kinetic Captions -->
+  <div class="caption-zone" id="captions"></div>
+
+<script>
+  const TIMELINE = __TIMELINE_JSON__;
+  const MODE = "__MODE__";
+  if (MODE === "fb") document.body.classList.add("mode-fb");
+
+  // Enforce ZERO-GAP continuous timeline boundaries (Section 9 Critical Glitch Fix!)
+  for (let i = 0; i < TIMELINE.lines.length - 1; i++) {
+    TIMELINE.lines[i].end = TIMELINE.lines[i + 1].start;
+  }
+  if (TIMELINE.lines.length > 0) {
+    TIMELINE.lines[TIMELINE.lines.length - 1].end = TIMELINE.duration + 0.1;
+  }
+
+  function renderFrame(t) {
+    // STRICT ZERO-GLITCH LOOKUP: NEVER fallback to last scene!
+    const activeLine = TIMELINE.lines.find(s => t >= s.start && t < s.end) || null;
+    if (!activeLine) return;
+
+    const sc = activeLine.scene;
+    const progress = Math.max(0, Math.min(1, (t - activeLine.start) / Math.max(0.05, activeLine.end - activeLine.start)));
+
+    // 1. Update 6-Shot B-Roll Background + Smooth Ken Burns Zoom (1.00 -> 1.08)
+    for (let i = 1; i <= 6; i++) {
+      const bg = document.getElementById("bg-" + i);
+      if (i === sc) {
+        bg.style.opacity = "1";
+        const scale = 1.0 + 0.08 * progress;
+        bg.querySelector("img").style.transform = `scale(${scale.toFixed(4)})`;
+      } else {
+        bg.style.opacity = "0";
+      }
+    }
+
+    // 2. Update Active Scene Card
+    for (let i = 1; i <= 6; i++) {
+      const el = document.getElementById("scene-" + i);
+      if (i === sc) el.classList.add("active");
+      else el.classList.remove("active");
+    }
+
+    // 3. Borderless 3-Word Rolling Kinetic Captions with Guaranteed Spacing
+    const words = activeLine.text.trim().split(/\s+/);
+    const wIdx = Math.min(words.length - 1, Math.floor(progress * words.length));
+    const chunkStart = Math.floor(wIdx / 3) * 3;
+    const chunk = words.slice(chunkStart, chunkStart + 3);
+    const localActive = wIdx - chunkStart;
+
+    const capEl = document.getElementById("captions");
+    capEl.innerHTML = chunk
+      .map((w, idx) => `<span class="cap-word${idx === localActive ? ' active' : ''}">${w}</span>`)
+      .join("");
+  }
+
+  window.renderFrame = renderFrame;
+  renderFrame(0.0);
+</script>
+</body>
+</html>

@@ -56,7 +56,16 @@ def generate_sfx_bank(sfx_dir: str) -> dict:
     sf.write(p_pop, np.clip(pop, -0.95, 0.95), SR)
     paths["pop"] = p_pop
 
-    # 5. Subtle Warm Riser (1.8s, smooth low harmonic swell — zero harsh noise)
+    # 5. Robotic Servo / Mechanical Click (Section 9 Audit SFX)
+    n = int(0.14 * SR)
+    t = np.arange(n, dtype=np.float32) / SR
+    f_sv = 280.0 + 620.0 * (t / 0.14)
+    servo = (0.38 * np.sin(2 * np.pi * np.cumsum(f_sv) / SR) + 0.18 * np.sin(2 * np.pi * 1950 * t) * np.exp(-t * 55.0)) * _env_ad(n, 0.004, 18.0)
+    p_servo = os.path.join(sfx_dir, "servo.wav")
+    sf.write(p_servo, np.clip(servo, -0.95, 0.95), SR)
+    paths["servo"] = p_servo
+
+    # 6. Subtle Warm Riser (1.8s, smooth low harmonic swell — zero harsh noise)
     n = int(1.8 * SR)
     t = np.arange(n, dtype=np.float32) / SR
     u = t / 1.8
@@ -202,19 +211,23 @@ def build_broadcast_mix(voice_wav: str, sfx_events: list, total_dur: float, work
     sfx_wav = os.path.join(work_dir, "sfx_track.wav")
     sf.write(sfx_wav, np.clip(sfx_track, -0.95, 0.95).astype(np.float32), SR)
 
-    # Sidechain compress BGM against voice + mix everything, then 2-pass loudnorm to -14 LUFS / -1.0 dBTP
-    pre_norm = os.path.join(work_dir, "pre_norm.wav")
+    # Section 9 Studio Voice EQ + Compressor + Sidechain Auto-Ducking (-21dB rhythmic BGM) + -14 LUFS
     subprocess.run([
         "ffmpeg", "-y", "-v", "warning",
         "-i", voice_wav,
         "-i", bgm_raw,
         "-i", sfx_wav,
         "-filter_complex", (
-            f"[0:a]asplit=2[v_sc][v_mix];"
-            f"[1:a]atrim=0:{total_dur:.3f},volume=-19.5dB[bgm_lvl];"
-            f"[bgm_lvl][v_sc]sidechaincompress=threshold=0.035:ratio=3.0:attack=25:release=320[bgm_duck];"
+            f"[0:a]highpass=f=85,"
+            f"equalizer=f=180:t=q:w=1.2:g=2.5,"
+            f"equalizer=f=350:t=q:w=1.5:g=-2.5,"
+            f"equalizer=f=3800:t=q:w=1.2:g=3.0,"
+            f"acompressor=threshold=-18dB:ratio=3:attack=10:release=80:makeup=3dB,"
+            f"asplit=2[v_sc][v_mix];"
+            f"[1:a]atrim=0:{total_dur:.3f},volume=-21dB[bgm_lvl];"
+            f"[bgm_lvl][v_sc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=250[bgm_duck];"
             f"[2:a]volume=-10dB[sfx_soft];"
-            f"[v_mix][bgm_duck][sfx_soft]amix=inputs=3:duration=first:normalize=0,"
+            f"[v_mix][bgm_duck][sfx_soft]amix=inputs=3:duration=first:dropout_transition=2:normalize=0,"
             f"loudnorm=I=-14:TP=-1.0:LRA=7"
         ),
         "-ar", str(SR), "-ac", "1", out_final_wav
