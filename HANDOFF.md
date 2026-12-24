@@ -16,7 +16,7 @@
 - **100% FREE Zero-Click Auto-Uploaders (Verified & Saved Locally in gitignored `.secrets/` — Works Across ALL Future Chats!):**
   - **YouTube Data API v3 (`scripts/youtube_auto_upload.py` — VERIFIED ✅):** OAuth2 Desktop Client in `project-golden-star-2026` (`UCWS6E9LTivyIf6Zz8FM8BaQ` / `@bharatlens_hq`). Upload unattended via `python scripts/youtube_auto_upload.py --file <mp4> --title "..." --desc-file <txt> --tags "..." --privacy unlisted`.
   - **Meta Graph API v21.0 (`scripts/meta_auto_upload.py` — VERIFIED ✅):** App `BharatLens Auto Publisher` (`1171844959146635`), Facebook Page `1610254515493620` (`Bharat Lens`), Instagram Business Account `17841437524717606` (`bharatlens_hq`). Zero browser upload prompts for FB Reels, FB Infographics, IG Reels & IG Photos!
-  - **X (Twitter):** X API switched to Pay-Per-Use (`$0.00 Free Credits`) in Dec 2026 (skipped under Art. 17 ₹0 rule); connecting **Buffer Free Plan** (`buffer.com`) for zero-prompt X scheduling!
+  - **X (Twitter — Buffer Free Plan CONNECTED ✅):** Channel `@BharatLens_HQ` connected at `https://publish.buffer.com/channels/6b2c9a8301be4a856cd673d4/schedule` (`Channel ID: 6b2c9a8301be4a856cd673d4`, ₹0/month; X API Pay-Per-Use skipped under Art. 17). Can also be paired with Zapier MCP for zero-prompt image+thread scheduling!
 
 ## Changed Files
 - `scripts/reentry_short_9x16.html` — Section 9 Zero-Glitch 6-Shot B-Roll Template (`scene[i].end = scene[i+1].start`, fallback `null`, `gap: 0.32em`, Frame-1 hero visual).
@@ -26,8 +26,7 @@
 - `QUALITY_BLACKLIST.md`, `data/golden_star_state.json`, `HANDOFF.md` — Section 9 codified, `RPT-004`, Day 2 Loop 1 (`6.0/10`) & Zero-Click Auto-Uploaders documented.
 
 ## Next Step
-- **Immediate User-Approved Upgrade:** Set up the **100% Free Official YouTube Data API v3 Auto-Uploader (`scripts/youtube_auto_upload.py`)** via 1-time 5-minute Google Cloud OAuth setup so future YouTube Shorts & Long videos upload completely unattended with zero manual file selection.
-- **Next Day 2 Cycles / Checkups:**
-  1. Log Governing Body's Day 2 Loop 1 (Cycle 5) score into `scoreRegister`.
-  2. Check YouTube **Advanced Features** 24h approval -> cross-link Related Videos across Gaganyaan Parts 1, 2 & 3 (`zZ1JhvbhHEw`, `yg7s1doj_r0`, `IryX5udofSU`) and pin debatable comments.
-  3. On Governing Body order, launch Day 2 Loop 2 (e.g., *Gaganyaan Part 4: 4 Indian Astronauts Training* or *India vs China 2027 Economy*).
+- **All 4 Platforms Are Now 100% Ready for Unattended Full-Auto Loops (YouTube API ✅, Facebook Graph API ✅, Instagram Graph API ✅, X Buffer Free Plan ✅)!**
+- **Ready for Day 2 Loop 2 (on Governing Body Order):**
+  1. Check YouTube **Advanced Features** 24h approval -> cross-link Related Videos across Gaganyaan Parts 1, 2 & 3 (`zZ1JhvbhHEw`, `yg7s1doj_r0`, `IryX5udofSU`) and pin debatable comments.
+  2. Launch Day 2 Loop 2 (e.g., *Gaganyaan Part 4: 4 Indian Astronauts Training* or *India vs China 2027 Economy*) using our brand-new **Zero-Click Auto-Uploaders** (`youtube_auto_upload.py` + `meta_auto_upload.py` + Buffer X) and auto-clean heavy `.mp4`/`.wav` after each publish to keep SSD slim!
