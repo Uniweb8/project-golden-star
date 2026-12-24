@@ -19,6 +19,11 @@
   - **YouTube Data API v3 (`scripts/youtube_auto_upload.py` — LIVE TESTED ✅):** `UCWS6E9LTivyIf6Zz8FM8BaQ` (`@bharatlens_hq`).
   - **Meta Graph API v21.0 (`scripts/meta_auto_upload.py` — LIVE TESTED ✅):** App `BharatLens Auto Publisher` (`1171844959146635`), FB Page `1610254515493620`, IG `17841437524717606` (always run FB Reel then IG Reel sequentially to avoid concurrent `rupload` collision!).
   - **X (Twitter):** Buffer Free Plan connected (`https://publish.buffer.com/channels/6b2c9a8301be4a856cd673d4/schedule`) + zero-prompt native text threads.
+- **Official Website Launched (`https://bharatlenshq.com` — 5th Combined Platform under Article 29, 30 & 31):**
+  - **Domain:** `bharatlenshq.com` purchased on Hostinger India (`₹1,081.40` 1-yr, expires `24 Dec 2027`, **Auto-renewal = OFF**, Free WHOIS Privacy).
+  - **Hosting & Repo (₹0/yr):** `https://github.com/Uniweb8/bharatlens-web` (`C:\Users\HP\.gemini\antigravity\scratch\BharatLens-Web`) deployed on GitHub Pages Global CDN (`4 × A` + `www CNAME -> uniweb8.github.io`).
+  - **Features Live:** 8 Deep-Dive Bilingual Reports with 16:9 documentary covers, Series Hubs, Live Debate Polls, 1-Click WhatsApp/X Share, Dedicated `/admin/` Governing Body Admin Panel (SHA-256 local lock, zero hardcoded passcodes), `sitemap.xml`, `robots.txt`, **Article 30 Copyright Notice**, and **Article 31 Zero-Email-Leak Scrub (`0 Leaks!`)**.
+  - **Keepsake Backup PDF:** `workspace\private_keepsake\BharatLens_Website_Master_Backup.pdf`.
 - **YouTube Advanced Features ENABLED ✅ (24 Dec 2026):** All **6 Series Related Videos cross-linked** (`Gaganyaan Parts 1→2→3→4→1` + `India Power AMCA↔BrahMos-2`) AND all **4 latest Debatable Comments pinned** (`Pinned by @BharatLens_HQ`) directly inside YouTube Studio (Zero Self-Viewing Trap!).
 - **Governance & Maintenance:** Article 22 expanded to All-Domain Continuous Improvement; Post-Loop SSD/RAM cleanup executed cleanly after both Loop 3 and Loop 4 (`private_keepsake`, `.secrets/`, scripts & portals 100% safe).
 
