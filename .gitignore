@@ -19,3 +19,8 @@ workspace/02_hanger/
 workspace/03_collectoral/
 workspace/04_analysis_check/
 workspace/05_finished_good/
+
+.secrets/
+client_secret*.json
+youtube_token.json
+
