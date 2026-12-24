@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=Noto+Sans+Devanagari:wght@700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #070D19; color: #FFFFFF; font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; position: relative; }
+  .broll-layer { position: absolute; inset: 0; opacity: 0; overflow: hidden; will-change: opacity, transform; }
+  .broll-layer img { width: 100%; height: 100%; object-fit: cover; transform-origin: center center; }
+  .broll-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,13,25,0.72) 0%, rgba(7,13,25,0.46) 38%, rgba(7,13,25,0.56) 70%, rgba(7,13,25,0.88) 100%); z-index: 2; }
+  .top-bar { position: absolute; top: 235px; left: 68px; right: 68px; display: flex; justify-content: space-between; align-items: center; z-index: 10; }
+  .brand-pill { display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 800; color: #F8FAFC; text-shadow: 0 3px 12px rgba(0,0,0,0.85); }
+  .series-badge { background: rgba(250,204,21,0.16); border: 2px solid #FACC15; color: #FACC15; padding: 8px 20px; border-radius: 99px; font-size: 19px; font-weight: 900; letter-spacing: 1.4px; backdrop-filter: blur(6px); }
+  .fb-banner { display: none; position: absolute; top: 315px; left: 68px; right: 68px; background: #FACC15; color: #070D19; font-size: 32px; font-weight: 900; text-align: center; padding: 14px 20px; border-radius: 14px; box-shadow: 0 10px 28px rgba(0,0,0,0.6); z-index: 12; }
+  body.mode-fb .fb-banner { display: block; }
+  .stage { position: absolute; top: 430px; left: 64px; right: 64px; height: 640px; display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 10; }
+  .scene { position: absolute; inset: 0; display: none; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 20px; }
+  .scene.active { display: flex; }
+  .kicker { background: rgba(15,23,42,0.82); border: 1.8px solid #FACC15; color: #FACC15; padding: 8px 22px; border-radius: 99px; font-size: 21px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; }
+  .hero-card { width: 92%; max-width: 900px; background: rgba(7,13,25,0.78); border: 2.5px solid rgba(250,204,21,0.72); border-radius: 26px; padding: 34px 36px; backdrop-filter: blur(8px); box-shadow: 0 16px 46px rgba(0,0,0,0.65); }
+  .big-num { font-size: 82px; font-weight: 900; color: #FACC15; line-height: 1.04; letter-spacing: -1.5px; }
+  .card-title { font-size: 42px; font-weight: 900; color: #FFFFFF; margin-top: 12px; line-height: 1.2; }
+  .stat-row { width: 92%; max-width: 900px; display: flex; gap: 18px; justify-content: center; }
+  .stat-box { flex: 1; background: rgba(7,13,25,0.84); border: 2px solid rgba(56,189,248,0.55); border-radius: 20px; padding: 24px 18px; backdrop-filter: blur(6px); }
+  .stat-val { font-size: 54px; font-weight: 900; line-height: 1.05; }
+  .stat-lbl { font-size: 23px; font-weight: 800; color: #E2E8F0; margin-top: 8px; }
+  .pill-list { width: 92%; max-width: 900px; display: flex; flex-direction: column; gap: 14px; }
+  .pill-item { background: rgba(7,13,25,0.84); border-left: 8px solid #FACC15; border-radius: 16px; padding: 18px 26px; display: flex; justify-content: space-between; align-items: center; backdrop-filter: blur(6px); }
+  .pill-item span:first-child { font-size: 29px; font-weight: 900; color: #FFFFFF; }
+  .pill-item span:last-child { font-size: 23px; font-weight: 900; color: #FACC15; }
+  .sub-pill { margin-top: 10px; display: inline-flex; align-items: center; gap: 12px; background: #EF4444; color: #FFFFFF; padding: 14px 32px; border-radius: 99px; font-size: 28px; font-weight: 900; box-shadow: 0 10px 30px rgba(239,68,68,0.45); }
+  .cta-btn { margin-top: 18px; background: #22C55E; color: #052E16; padding: 16px 34px; border-radius: 16px; font-size: 31px; font-weight: 900; display: inline-block; }
+  .src-tag { font-size: 18px; font-weight: 700; color: #94A3B8; margin-top: 4px; }
+  .caption-zone { position: absolute; top: 1230px; left: 68px; right: 165px; min-height: 150px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.32em; z-index: 15; font-size: 56px; font-weight: 900; line-height: 1.24; text-align: center; }
+  body.mode-fb .caption-zone { font-size: 64px; }
+  .cap-word { color: #FFFFFF; -webkit-text-stroke: 2.5px #000000; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,0.95), 0 2px 4px rgba(0,0,0,1); transition: transform 0.08s ease; }
+  .cap-word.active { color: #FACC15; transform: scale(1.1); }
+</style>
+</head>
+<body>
+  <div class="broll-layer" id="bg-1"><img src="__BG1__" /></div>
+  <div class="broll-layer" id="bg-2"><img src="__BG2__" /></div>
+  <div class="broll-layer" id="bg-3"><img src="__BG3__" /></div>
+  <div class="broll-layer" id="bg-4"><img src="__BG4__" /></div>
+  <div class="broll-layer" id="bg-5"><img src="__BG5__" /></div>
+  <div class="broll-layer" id="bg-6"><img src="__BG6__" /></div>
+  <div class="broll-overlay"></div>
+
+  <div class="top-bar">
+    <div class="brand-pill">
+      <svg width="26" height="18" viewBox="0 0 24 16" style="border-radius:3px;"><rect width="24" height="5.33" fill="#FF9933"/><rect y="5.33" width="24" height="5.33" fill="#FFFFFF"/><rect y="10.66" width="24" height="5.34" fill="#138808"/><circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width="0.9"/></svg>
+      <span>@BharatLens_HQ</span>
+    </div>
+    <div class="series-badge">INDIA POWER • PART 2</div>
+  </div>
+
+  <div class="fb-banner">🚀 Mach 8 (9,800 km/h) — भारत की अजेय BrahMos-2 Hypersonic!</div>
+
+  <div class="stage">
+    <div class="scene" id="scene-1">
+      <div class="kicker">HYPERSONIC CRUISE MISSILE</div>
+      <div class="hero-card" style="border-color:#FB923C;">
+        <div class="big-num" style="color:#FB923C;">9,800 km/h</div>
+        <div class="card-title">दुनिया का कोई डिफ़ेंस नहीं रोक सकता!</div>
+      </div>
+      <div class="src-tag">Source: DRDO / BrahMos Aerospace</div>
+    </div>
+
+    <div class="scene" id="scene-2">
+      <div class="kicker">BRAHMOS-2 SPEED</div>
+      <div class="stat-row">
+        <div class="stat-box" style="border-color:#FB923C;">
+          <div class="stat-val" style="color:#FB923C;">MACH 8</div>
+          <div class="stat-lbl">हाइपरसोनिक गति</div>
+        </div>
+        <div class="stat-box" style="border-color:#FACC15;">
+          <div class="stat-val" style="color:#FACC15;">~3 KM/S</div>
+          <div class="stat-lbl">हर एक सेकंड में</div>
+        </div>
+      </div>
+      <div class="src-tag">Scramjet Powered Hypersonic Cruise</div>
+    </div>
+
+    <div class="scene" id="scene-3">
+      <div class="kicker">1,500 KM STRIKE RANGE</div>
+      <div class="pill-list">
+        <div class="pill-item" style="border-left-color:#38BDF8;">
+          <span>ज़मीन + युद्धपोत + पनडुब्बी</span><span>ALL-DOMAIN</span>
+        </div>
+        <div class="pill-item" style="border-left-color:#FACC15;">
+          <span>फाइटर जेट से एयर-लॉन्च</span><span>1,500 KM</span>
+        </div>
+      </div>
+      <div class="src-tag">Quad-Platform Deployment Capability</div>
+    </div>
+
+    <div class="scene" id="scene-4">
+      <div class="kicker">UNSTOPPABLE MANEUVERING</div>
+      <div class="hero-card" style="border-color:#38BDF8;">
+        <div class="big-num" style="color:#38BDF8;font-size:66px;">SCRAMJET</div>
+        <div class="card-title">हवा में रास्ता बदलकर राडार को चकमा!</div>
+      </div>
+      <div class="src-tag">Zero Intercept Window for Missile Shields</div>
+    </div>
+
+    <div class="scene" id="scene-5">
+      <div class="kicker">DRDO SWADESHI HSTDV</div>
+      <div class="hero-card" style="border-color:#22C55E;">
+        <div class="big-num" style="color:#4ADE80;font-size:62px;">ELITE CLUB</div>
+        <div class="card-title">भारत बना हाइपरसोनिक सुपरपावर!</div>
+      </div>
+      <div class="sub-pill">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#FFFFFF"><polygon points="6,4 20,12 6,20"/></svg>
+        <span>SUBSCRIBE • BHARAT LENS</span>
+      </div>
+    </div>
+
+    <div class="scene" id="scene-6">
+      <div class="hero-card" style="border-color:#FACC15;">
+        <div style="font-size:26px;font-weight:800;color:#38BDF8;margin-bottom:8px;">आपकी राय क्या है?</div>
+        <div class="card-title" style="font-size:39px;margin-top:0;">भविष्य के युद्ध में हाइपरसोनिक मिसाइल<br/>ज़्यादा ख़तरनाक होगी या स्टील्थ जेट?</div>
+        <div class="cta-btn">कमेंट में अपनी राय लिखें →</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="caption-zone" id="captions"></div>
+
+<script>
+  const TIMELINE = __TIMELINE_JSON__;
+  const MODE = "__MODE__";
+  if (MODE === "fb") document.body.classList.add("mode-fb");
+  for (let i = 0; i < TIMELINE.lines.length - 1; i++) TIMELINE.lines[i].end = TIMELINE.lines[i + 1].start;
+  if (TIMELINE.lines.length > 0) TIMELINE.lines[TIMELINE.lines.length - 1].end = TIMELINE.duration + 0.1;
+
+  function renderFrame(t) {
+    const activeLine = TIMELINE.lines.find(s => t >= s.start && t < s.end) || null;
+    if (!activeLine) return;
+    const sc = activeLine.scene;
+    const progress = Math.max(0, Math.min(1, (t - activeLine.start) / Math.max(0.05, activeLine.end - activeLine.start)));
+    for (let i = 1; i <= 6; i++) {
+      const bg = document.getElementById("bg-" + i);
+      if (i === sc) { bg.style.opacity = "1"; bg.querySelector("img").style.transform = `scale(${(1.0 + 0.08 * progress).toFixed(4)})`; }
+      else bg.style.opacity = "0";
+      const el = document.getElementById("scene-" + i);
+      if (i === sc) el.classList.add("active"); else el.classList.remove("active");
+    }
+    const words = activeLine.text.trim().split(/\s+/);
+    const wIdx = Math.min(words.length - 1, Math.floor(progress * words.length));
+    const chunkStart = Math.floor(wIdx / 3) * 3;
+    const chunk = words.slice(chunkStart, chunkStart + 3);
+    const localActive = wIdx - chunkStart;
+    document.getElementById("captions").innerHTML = chunk.map((w, idx) => `<span class="cap-word${idx === localActive ? ' active' : ''}">${w}</span>`).join("");
+  }
+  window.renderFrame = renderFrame;
+  renderFrame(0.0);
+</script>
+</body>
+</html>
