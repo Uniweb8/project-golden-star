@@ -175,3 +175,7 @@
 - **Departmental Public Emails Only (₹0 Cloudflare Email Routing):** Public contact points must exclusively use official domain aliases (`contact@bharatlenshq.com`, `legal@bharatlenshq.com`, `partnerships@bharatlenshq.com`) which forward privately to the Governing Body without revealing the underlying login Gmail.
 - **Zero Secret / API Key Leak Rule:** All OAuth client secrets, YouTube/Meta/API tokens, and passwords must reside strictly inside `.secrets/` (gitignored) and NEVER be committed to GitHub or embedded in client-side HTML/JS. Admin Panel authentication uses local SHA-256 hashing with zero hardcoded passcodes.
 - **Financial & Legal Name Alignment:** Whenever setting up monetization/payout profiles (Google AdSense, YouTube Payouts, Meta Payouts, Domain Ownership, Trademark), always confirm and use the Governing Body's legal PAN/Bank name (**`Umang Kumar`**) after explicit confirmation from the Governing Body.
+
+### 6-Month Corporate & Brand-Protection Trigger (Added to Article 4 — 24 Dec 2026)
+- **Trigger Condition:** Combined monthly income across all 5 platforms crosses **₹5,000+ / month** within 6 months.
+- **Triggered Action:** Immediately register **MSME / Udyam** (Govt. of India, ₹0) and file **Official Trademark & Logo Claim** (`Bharat Lens` — Class 41/35) under Legal Owner **Umang Kumar**. Deferred until trigger is reached so zero early capital is tied up.
