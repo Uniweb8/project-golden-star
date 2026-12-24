@@ -127,3 +127,43 @@
 - [ ] **Subscriber Conversion & 10-Day High-Viral Topic Bank (Brand Lock: `India's Global Power — Geopolitics • Economy • Space & Defense`):**
   - Use **2-Part Cliffhanger Series** every 2–3 days to convert viewers into subscribers.
   - Queued High-Viral Topics: (1) Gaganyaan 4 Astronauts Training, (2) ISRO Vyommitra Robot, (3) India vs China 2027 Economy, (4) AMCA 5th-Gen Stealth Fighter, (5) India–EU FTA 5 Cheaper Items, (6) 5 Veto Nations vs India, (7) BrahMos-2 Hypersonic, (8) UPI vs Visa/Mastercard, (9) ISRO Cheapest Mission vs NASA, (10) Top-3 Economies by 2030.
+
+
+---
+
+## 9. Loop 4 Forensic Audit & Human Voice Mastery Blueprint (Governing Body Audit PDF #4 — 24 Dec 2026) — MANDATORY FROM DAY 2!
+
+*(Score Progression: Cycle 1 `5.1/10` → Loop 2 `5.4/10` → Loop 3 `5.9/10` → **Loop 4 `5.95/10` (+0.05 ↑)** | Under Article 26 Latest-Rule Precedence, all technical fixes below are **MANDATORY**; any pre-defined 30-day roadmap / algorithm plan in the PDF is **OPTIONAL / Advisory** and may be modified or overridden verbally or in writing by the Governing Body at any time.)*
+
+### 9.1 Critical Rendering & Code Glitch Fixes (ZERO TOLERANCE)
+1. **Zero Scene-Gap / Caption Flash Glitch (`00:04` & `00:15` Bug Permanently Eliminated):**
+   - NEVER use `scenes.find(s => t >= s.start && t < s.end) || scenes[scenes.length - 1]` — any 1–2 frame gap flashes the final scene & caption!
+   - **Fix:** Always enforce continuous timeline boundaries (`scene[i].end = scene[i+1].start` with zero gap) AND fallback to `null` or previous scene (NEVER `scenes[scenes.length - 1]`).
+2. **English-Hindi Caption Word Spacing (`Half-Humanoidरोबोट` Bug Eliminated):**
+   - Always enforce `display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3em;` on caption containers and verify explicit spaces between every English and Hindi token.
+
+### 9.2 Mandatory Phonetic Pre-Processor & Human-Voice Engineering
+3. **Separate Display Text vs. Spoken TTS Text (Mandatory Phonetic Dictionary in Code):**
+   - `G1 मिशन` → **`जी-वन मिशन`** (NEVER "जीवन मिशन")
+   - `AI रोबोट` → **`ए-आई रोबोट`** (NEVER "आई रोबोट")
+   - `Half-Humanoid` → **`हाफ़... ह्यूमनॉइड`** (NEVER "हाफ़्यूमनॉइड")
+   - `व्योममित्र` → **`व्योम-मित्र`**
+   - `ISRO / DRDO / UNSC` → **`इसरो / डी-आर-डी-ओ / यू-एन-एस-सी`**
+   - **Zero Bookish Hindi ("व"):** Replace `"ऑक्सीजन व तापमान"` → **`"ऑक्सीजन और टेम्परेचर"`**; use conversational, spoken Hindi only.
+4. **Line-by-Line Natural Pacing + Punctuation Engineering:**
+   - Synthesize 1 sentence per call with explicit dramatic micro-pauses (`0.10s–0.30s`) before shock facts, using `...` for suspense pauses and `—` for emphasis.
+   - *(Voice Realism Upgrades available on Governing Body order: User's own raw voice via Speech-to-Speech / Adobe Podcast Enhance at 65–75% strength, OR upgraded neural TTS).*
+5. **Studio FFmpeg Mastering & Rhythmic BGM/SFX Pipeline:**
+   - **Voice Chain:** `highpass=f=85, equalizer=f=180:t=q:w=1.2:g=2.5, equalizer=f=350:t=q:w=1.5:g=-2.5, equalizer=f=3800:t=q:w=1.2:g=3.0, acompressor=threshold=-18dB:ratio=3:attack=10:release=80:makeup=3dB, loudnorm=I=-14:TP=-1.0:LRA=7` (150–220Hz studio warmth + crisp presence).
+   - **Rhythmic BGM (`-21dB`):** Replace flat static drone with `105–120 BPM` Cinematic Sci-Fi Pulse / Dark Documentary Tick Beat + Sidechain Auto-Ducking (`threshold=0.02:ratio=4:attack=20:release=250`).
+   - **Targeted SFX:** Space Whoosh + Low Rumble at `00:00`, Servo/Mechanical Click on key reveal, Crisp UI Ticks on bullet items, Deep Sub-Bass Boom (`-10dB`) on major milestone/date.
+
+### 9.3 Visual Authenticity & 3–4 Second Shot Rotation
+6. **Frame-1 (`00:00`) Hero Subject Hook:** Frame 1 MUST show the exact hero subject being spoken about (e.g., Robot close-up when talking about a robot — NEVER a generic rocket!).
+7. **Zero Fact-Visual Contradiction:** NEVER show a legged robot while text says `0 LEGS`, and NEVER show a SpaceX capsule for ISRO Gaganyaan! Use authentic/accurate visuals matching the exact Indian subject.
+8. **3–4 Second Background Rotation (6–7 Distinct Shots per 26s Video):** Never hold one background static for 10 seconds! Rotate visuals every `3.5–4.0s` with Ken Burns zoom (`scale 1.00 -> 1.08`).
+
+### 9.4 Pre-Publish 10-Point Master Checklist & Publishing SOP
+9. **Unlisted 15-Minute Indexing Window (when schedule permits):** Upload as `Unlisted` for ~15 minutes so YouTube indexes audio & on-screen text before switching `Public` (or `11.A Immediate Launch` when ordered).
+10. **Two-Sided Debatable Question + Next-Part Cliffhanger Pin Comment** + **Related Video Cross-Linking** + **48-Hour No-Delete Rule** + **Zero Self-Viewing Trap**.
+11. **Optional 30-Day Scaling Roadmap (Advisory Only):** Any 30-day schedule / algorithm roadmap in Audit PDF #4 is strictly **OPTIONAL** and subject to Governing Body's verbal or written modifications at any time.
