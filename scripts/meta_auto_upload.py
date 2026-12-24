@@ -134,11 +134,64 @@ def upload_ig_media(cfg, media_type: str, media_url: str, caption: str, cover_ur
     print(json.dumps({"status": f"IG_{media_type}_PUBLISHED", "container": c, "publish": pub}, ensure_ascii=False, indent=2))
 
 
+def upload_ig_reel_file(cfg, video_path: str, caption: str):
+    """Upload Instagram Native Reel directly from local MP4 via Meta official resumable rupload (zero 3rd-party host!)."""
+    token = cfg["page_access_token"]
+    ig_id = cfg["ig_user_id"]
+    fsize = os.path.getsize(video_path)
+
+    # 1. Create resumable container
+    c = requests.post(
+        f"{GRAPH}/{ig_id}/media",
+        data={
+            "media_type": "REELS",
+            "upload_type": "resumable",
+            "caption": caption,
+            "access_token": token,
+        },
+        timeout=60,
+    ).json()
+    if "id" not in c:
+        raise RuntimeError(f"IG resumable init failed: {c}")
+    cid = c["id"]
+    up_url = c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v21.0/{cid}"
+
+    # 2. Binary upload
+    with open(video_path, "rb") as f:
+        up = requests.post(
+            up_url,
+            headers={
+                "Authorization": f"OAuth {token}",
+                "offset": "0",
+                "file_size": str(fsize),
+            },
+            data=f.read(),
+            timeout=300,
+        ).json()
+
+    # 3. Poll until FINISHED (max 120s)
+    for _ in range(24):
+        st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code", "access_token": token}, timeout=30).json()
+        if st.get("status_code") in ("FINISHED", "PUBLISHED"):
+            break
+        if st.get("status_code") == "ERROR":
+            raise RuntimeError(f"IG container failed: {st}")
+        time.sleep(5)
+
+    pub = requests.post(
+        f"{GRAPH}/{ig_id}/media_publish",
+        data={"creation_id": cid, "access_token": token},
+        timeout=60,
+    ).json()
+    print(json.dumps({"status": "IG_REEL_PUBLISHED", "container": c, "upload": up, "publish": pub}, ensure_ascii=False, indent=2))
+
+
 def main():
     p = argparse.ArgumentParser(description="Bharat Lens Official Meta Graph API Auto-Uploader")
     p.add_argument("--verify", action="store_true")
     p.add_argument("--fb-reel")
     p.add_argument("--fb-photo")
+    p.add_argument("--ig-reel-file")
     p.add_argument("--ig-reel-url")
     p.add_argument("--ig-cover-url")
     p.add_argument("--ig-photo-url")
@@ -160,6 +213,8 @@ def main():
         upload_fb_reel(cfg, args.fb_reel, cap)
     if args.fb_photo:
         upload_fb_photo(cfg, args.fb_photo, cap)
+    if args.ig_reel_file:
+        upload_ig_reel_file(cfg, args.ig_reel_file, cap)
     if args.ig_reel_url:
         upload_ig_media(cfg, "REELS", args.ig_reel_url, cap, args.ig_cover_url)
     if args.ig_photo_url:
