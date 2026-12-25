@@ -1,42 +1,40 @@
 # Project Golden Star — Handoff
 
 ## Done
-- **DAY 3 LOOPS 1–4 COMPLETE — 100% 5/5 PLATFORMS LIVE WITH ZERO HUMAN CLICKS (25 Dec 2026 • Overall 12/12 Cycles Live • 0 Copyright Claims!):**
-  - **Day 3 Loop 4 (Cycle 12 — `INDIA RAIL • PART 1`: 320 km/h Bullet Train & 7 km Thane Creek Undersea Tunnel):**
-    - **YouTube Short (`60fps`, `40.02s`):** `https://youtube.com/shorts/-v19mI3kPFY` — **Scheduled Public `26 Dec 2026, 12:30 IST`** (Lunch Peak, +4h after Loop 3 under Sec. 10.1 #4!), Related Video → `BrahMos-2` (`3YkeQ0_1Un4`), 0 copyright claims (`12 Shorts` total!).
-    - **Website (`https://bharatlenshq.com` — commit `7b0cb9e`):** 2 New Deep-Dive Articles (`india-mumbai-ahmedabad-bullet-train-undersea-tunnel-320kmh`, `india-vande-bharat-sleeper-kavach-rail-modernization-2027` → **`16` total articles**) + 1 New 3-page A4 Store Analysis Report PDF (`BLHQ-NOTE-BULLET-RAIL` ₹29 → **`20` total store products**).
-    - **Facebook (`Bharat Lens`):** Native Reel `122098149015600310` (`video_id: 1212677954629137`) + 4:5 Infographic `1610254515493620_122098149057600310`.
-    - **Instagram (`@bharatlens_hq`):** Native Reel `18079021556492439` (1st-try `yuv420p` TV-range!) + 4:5 Infographic `18111835895202744`.
-    - **X (`@BharatLens_HQ` — `57 posts`):** Zero-Hashtag 5-Tweet Thread `https://x.com/BharatLens_HQ/status/2136445168643657916`.
-  - **Day 3 Loop 3 (Cycle 11 — `INDIA TECH • PART 1`: ₹1.52 Lakh Cr Semiconductor Revolution — Tata Dholera Fab & Assam OSAT):**
-    - **YouTube Short (`60fps`, `37.72s`):** `https://youtube.com/shorts/owt34jIJgKQ` — **Scheduled Public `26 Dec 2026, 08:30 IST`** (Morning Commute Peak!), Related Video → `UPI vs Visa` (`m-0UbW1s1Ro`), 0 copyright claims.
-    - **Website (`commit cea6e31`):** 2 New Deep-Dive Articles (`india-semiconductor-mission-dholera-fab-assam-osat-chip-war`, `india-electronics-manufacturing-iphone-export-boom-2027`) + 1 New 3-page A4 Store Analysis Report PDF (`BLHQ-NOTE-SEMICON-INDIA` ₹29).
-    - **Facebook (`Bharat Lens`):** Native Reel `122098146453600310` (`video_id: 2841528406263717`) + 4:5 Infographic `1610254515493620_122098146603600310`.
-    - **Instagram (`@bharatlens_hq`):** Native Reel `18121627298597393` (1st-try `yuv420p` TV-range!) + 4:5 Infographic `18088341122732712`.
-    - **X (`@BharatLens_HQ`):** Zero-Hashtag 5-Tweet Thread `https://x.com/BharatLens_HQ/status/2136444065709478069`.
-  - **Day 3 Loop 2 (Cycle 10 — `INDIA SPACE • NEXT ERA`: BAS-2035 & NGLV 'Soorya'):** YT `11uC84L9Zco` (Scheduled `25 Dec 20:30 IST`, Related → `NYsPK221UW8`), Website (`2` articles + `BLHQ-NOTE-BAS-SPACE`), FB Reel `122098127931600310` & Photo `122098128177600310`, IG Reel `18001771194023459` & Photo `18363284926269003`, X `2136436446265536716`.
-  - **Day 3 Loop 1 (Cycle 9 — `INDIA POWER • PART 3`: UPI vs Visa & Mastercard):** YT `m-0UbW1s1Ro` (Public, Related → `oUHSr-BKxl4`), Website (`2` articles + `BLHQ-NOTE-UPI-DPI`), FB Reel `122098115001600310` & Photo `122098115043600310`, IG Reel `18105266444419471` & Photo `18113734586260309`, X `2136429716911644779`.
+- **DAY 3 COMPLETE — HISTORIC 5/5 FULL DAILY QUOTA GRAND SLAM (25 Dec 2026 • Overall 13/13 Cycles Live • 10 New Articles + 5 New Store Report PDFs in ONE Day • 0 Copyright Claims • 100% Zero-Click!):**
+  - **Day 3 Loop 5 (Cycle 13 — `INDIA NAVY • BLUE WATER`: INS Vikrant, INS Arighaat SSBN & 60+ Indigenous Warships):**
+    - **YouTube Short (`60fps`, `40.39s`):** `https://youtube.com/shorts/NBwpEId0F1s` — **Scheduled Public `26 Dec 2026, 17:30 IST`** (Evening Peak, +5h spacing!), Related Video → `AMCA` (`oUHSr-BKxl4`), 0 copyright issues (`13 Shorts` total!).
+    - **Website (`https://bharatlenshq.com` — commit `33ac31c`):** 2 New Deep-Dive Articles (`india-navy-ins-vikrant-ins-arighaat-indian-ocean-dominance`, `india-indigenous-warship-building-project-17a-kalvari-submarines` → **`18` total articles**) + 1 New 3-page A4 Store Analysis Report PDF (`BLHQ-NOTE-INDIAN-NAVY` ₹29 → **`21` total store products**).
+    - **Facebook (`Bharat Lens`):** Native Reel `122098162497600310` (`video_id: 2436063043466714`) + 4:5 Infographic `1610254515493620_122098162569600310`.
+    - **Instagram (`@bharatlens_hq`):** Native Reel `17919560610583509` (1st-Try direct TV-range `yuv420p` render!) + 4:5 Infographic `18087576923423347`.
+    - **X (`@BharatLens_HQ` — `62 posts`):** Zero-Hashtag 5-Tweet Thread `https://x.com/BharatLens_HQ/status/2136451511257596030`.
+  - **Day 3 Loop 4 (Cycle 12 — `INDIA RAIL • 320 KM/H`: Bullet Train & 7 km Thane Creek Undersea Tunnel):** YT `-v19mI3kPFY` (Scheduled `26 Dec 12:30 IST`, Related → `3YkeQ0_1Un4`), Website (`2` articles + `BLHQ-NOTE-BULLET-RAIL`), FB `122098149015600310`, IG `18079021556492439`, X `2136445168643657916`.
+  - **Day 3 Loop 3 (Cycle 11 — `INDIA TECH • PART 1`: ₹1.52 Lakh Cr Semiconductor Revolution):** YT `owt34jIJgKQ` (Scheduled `26 Dec 08:30 IST`, Related → `m-0UbW1s1Ro`), Website (`2` articles + `BLHQ-NOTE-SEMICON-INDIA`), FB `122098146453600310`, IG `18121627298597393`, X `2136444065709478069`.
+  - **Day 3 Loop 2 (Cycle 10 — `INDIA SPACE • NEXT ERA`: BAS-2035 & NGLV 'Soorya'):** YT `11uC84L9Zco` (Scheduled `25 Dec 20:30 IST`, Related → `NYsPK221UW8`), Website (`2` articles + `BLHQ-NOTE-BAS-SPACE`), FB `122098127931600310`, IG `18001771194023459`, X `2136436446265536716`.
+  - **Day 3 Loop 1 (Cycle 9 — `INDIA POWER • PART 3`: UPI vs Visa & Mastercard):** YT `m-0UbW1s1Ro` (Public, Related → `oUHSr-BKxl4`), Website (`2` articles + `BLHQ-NOTE-UPI-DPI`), FB `122098115001600310`, IG `18105266444419471`, X `2136429716911644779`.
   - **Previous Days Archive (All Live, 0 Copyright Claims):**
-    - **Day 2 (24 Dec 2026 — 4/4 Loops):** Loop 3+4 Combined Score **`6.35 / 10`** (`5.1 → 5.4 → 5.9 → 5.95 → 6.0 → 6.2 → 6.35`): Loop 4 BrahMos-2 (`3YkeQ0_1Un4`), Loop 3 AMCA (`oUHSr-BKxl4`), Loop 2 Gaganyaan Pt 4 (`6.2/10`, `NYsPK221UW8`), Loop 1 Gaganyaan Pt 3 (`6.0/10`, `IryX5udofSU`).
-    - **Day 1 (23 Dec 2026 — 4/4 Loops):** Loop 4 Vyommitra (`5.95/10`, `yg7s1doj_r0`), Loop 3 Gaganyaan (`5.9/10`, `zZ1JhvbhHEw`), Loop 2 EU Trade (`5.4/10`, `MGvafyiwGKo`), Cycle 1 UNSC (`5.1/10`, `sPNyn3hlIEE`).
-- **Official Website v2.3 Redesign, OPSEC Scrub & Commercial Platform LIVE (`https://bharatlenshq.com` — `Uniweb8/bharatlens-web` HEAD `7b0cb9e`):**
-  - **Live Scale:** **`16` Deep-Dive Articles** + **`20` BharatLens HQ Store Products** (all Analysis Report PDFs ₹29 with 3-page A4 Light Editorial Table-Box + UPSC Prelims MCQs & Mains Prompts) + **5-Device Adaptive Responsive & Tablet/Mobile Portrait/Landscape Auto-Orientation** (`manifest.json` `"orientation": "any"`).
-  - **Article 31 OPSEC Privacy Scrub (`4cb2bf7`):** Zero personal name or secret leaks anywhere on public site or public GitHub repos; public emails strictly `contact@`, `partnerships@`, `legal@bharatlenshq.com`.
-  - **Firebase Auth & Mumbai Firestore (`project-golden-star-2026`, Spark `$0`):** Email/Password (+ auto Email Verification link) & Google 1-Click Sign-In live, `asia-south1` Firestore deployed with production `firestore.rules`. (Phone SMS OTP deliberately OFF under Art. 17.)
-  - **Razorpay India Gateway (`rzp_test_UGFCjG8xJFXZZT` live, Secret gitignored in `.secrets/razorpay_config.json`):** `https://bharatlenshq.com/` **Approved**; Donation/Funding/Patron text 100% removed per KYC officer call; KYC clarification submitted (`25 Dec 2026`, Razorpay reviewing in 2–3 working days for Live Mode `rzp_live_...`).
+    - **Day 2 (24 Dec 2026 — 4/4 Loops):** Combined Loop 3+4 Score **`6.35 / 10`** (`5.1 → 5.4 → 5.9 → 5.95 → 6.0 → 6.2 → 6.35`): BrahMos-2 (`3YkeQ0_1Un4`), AMCA (`oUHSr-BKxl4`), Gaganyaan Pt 4 (`6.2/10`, `NYsPK221UW8`), Gaganyaan Pt 3 (`6.0/10`, `IryX5udofSU`).
+    - **Day 1 (23 Dec 2026 — 4/4 Loops):** Vyommitra (`5.95/10`, `yg7s1doj_r0`), Gaganyaan (`5.9/10`, `zZ1JhvbhHEw`), EU Trade (`5.4/10`, `MGvafyiwGKo`), UNSC (`5.1/10`, `sPNyn3hlIEE`).
+- **Article 32 Enacted — Mandatory Periodic Email & Departmental Inbox Monitoring (25 Dec 2026):**
+  - Check master Gmail (`adityarajput07delhi@gmail.com`) + ALL connected platform alerts (**Firebase, Google/YouTube, Razorpay, GitHub, Cloudflare, Hostinger, Meta, Buffer**) + ALL **3 website departmental emails** (`contact@`, `partnerships@`, `legal@bharatlenshq.com`) **at least once daily** (and multiple times on busy/event days).
+  - First Full Inbox Audit completed 25 Dec 2026 (`0` pending website queries; Razorpay 6:27 PM SMS verified as delayed reminder for already-resolved 4:45 PM clarification; Dashboard confirms `Your application is under review`; GitHub `2:31 PM` alert verified as public Firebase Web Client `apiKey` only — `0` private secret leaks!).
+- **Official Website v2.3 Commercial Platform LIVE (`https://bharatlenshq.com` — `Uniweb8/bharatlens-web` HEAD `33ac31c`):**
+  - **Live Scale:** **`18` Deep-Dive Articles** + **`21` BharatLens HQ Store Products** + **5-Device Adaptive Responsive + Tablet/Mobile Auto-Orientation** (`manifest.json` `"orientation": "any"`) + **Article 31 OPSEC Scrub (0 personal name/secret leaks)**.
+  - **Firebase Auth & Mumbai Firestore (`project-golden-star-2026`, Spark `$0`):** Email Verification + Google 1-Click live, `asia-south1` Firestore deployed with `firestore.rules`. (Phone SMS OTP OFF under Art. 17.)
+  - **Razorpay India Gateway (`rzp_test_UGFCjG8xJFXZZT` live, Secret gitignored in `.secrets/razorpay_config.json`):** Website Approved, Donation/Funding 100% removed, KYC clarification submitted (`Your application is under review` — 24–48h expected Live Mode approval).
   - **Analytics, Indexing & Master Report PDF:** Cloudflare Web Analytics (`LCP 1.08s`, `CLS 0`), Google Search Console (`sitemap.xml` `Success`), YouTube Studio Channel Links live, 23-page `docs/Project_Golden_Star_Complete_Master_Report_v2.pdf` live on GitHub & Master Command Hub.
 - **100% FREE Zero-Click Auto-Uploaders (Saved Locally in gitignored `.secrets/` — Works Across ALL Future Chats!):**
-  - **YouTube Data API v3 (`scripts/youtube_auto_upload.py`):** Native `--publish-at` peak scheduling (3h+ anti-cannibalization spacing!).
-  - **Meta Graph API v21.0 (`scripts/meta_auto_upload.py` — Permanent Never-Expiring Token `expires_at: 0`):** Section 10.3 `scale=in_range=full:out_range=tv,format=yuv420p` + Main 4.0 + `<=4.4 Mbps` Stereo encoding achieved **100% 1st-try IG Reels publish** on both Loops 3 & 4!
+  - **YouTube Data API v3 (`scripts/youtube_auto_upload.py`):** Native `--publish-at` peak spacing.
+  - **Meta Graph API v21.0 (`scripts/meta_auto_upload.py` — Permanent Never-Expiring Token `expires_at: 0`):** Direct TV-range `yuv420p` render (`-vf "scale=in_range=full:out_range=tv,format=yuv420p" -pix_fmt yuv420p -color_range tv`) verified **100% 1st-try IG Reels publish with ZERO re-encode!**
   - **Website Publisher (`scripts/website_publish_helper.py`):** Zero-click `--articles-json` + `--product-json` + auto `sitemap.xml`.
 
 ## Changed Files
-- `QUALITY_BLACKLIST.md` — Locked exact Section 10.3 `scale=in_range=full:out_range=tv,format=yuv420p` flag set (verified 100% 1st-try IG Reels publish).
-- `data/golden_star_state.json` — Logged all 10 Day 3 Loop 3 & Loop 4 5-platform live entries + history log.
-- `HANDOFF.md` — Updated complete Day 3 Loops 1–4 (`12/12` cycles, `16` Articles, `20` Store Products) state.
-- `BharatLens-Web` (`commits cea6e31..7b0cb9e`) — Published 4 new deep-dive articles (`16` total) + 2 new Analysis Report PDFs (`BLHQ-NOTE-SEMICON-INDIA`, `BLHQ-NOTE-BULLET-RAIL` → `20` store SKUs) + 4 new 16:9 covers + 2 new 4:5 infographics + updated `sitemap.xml`.
+- `RULE_BOOK.md` — Enacted **Article 32 (Mandatory Daily & Event-Driven Email Monitoring)** covering all connected services & 3 `bharatlenshq.com` departmental aliases.
+- `data/golden_star_state.json` — Added `ART-32` to `ruleBook`, logged all 5 Day 3 Loop 5 entries (`13/13` cycles) & Day 3 5/5 Grand Slam history record.
+- `HANDOFF.md` — Updated full Day 3 5/5 Grand Slam & Article 32 state.
+- `BharatLens-Web` (`commit 33ac31c`) — Published 2 Indian Navy deep-dive articles (`18` total) + `BLHQ-NOTE-INDIAN-NAVY` Analysis Report PDF (`21` store products) + covers + infographic + updated `sitemap.xml`.
 
 ## Next Step
-1. **Day 3 Loop 5 (Optional 5th & Final Loop of Day 3 under Art. 28) OR Day 4 Morning Report:** Await Umang's scores for Day 3 Loops 1–4 and next order! (If Loop 5 runs today, schedule YouTube for **`26 Dec, 17:30 IST`** Evening Peak so every Short has 4–5h anti-cannibalization spacing!)
-2. **Razorpay Live Mode Flip (in ~2–3 working days):** Once Razorpay approves KYC clarification, swap 1 line in `BharatLens-Web/data/payment_config.json` to `rzp_live_...` (`mode: "live"`).
-3. **1-Month Traffic Goal (`50,000+` visits on `bharatlenshq.com` by 31 Jan 2027):** Track Cloudflare Web Analytics & Google Search Console daily toward triggering the Official Google Play Store App build!
+1. **Day 4 Start (Step 3 Morning Report + Article 32 Inbox Check):** Check ALL 5 platforms' live analytics (especially Day 3's staggered YouTube peak waves `m-0UbW1s1Ro`, `11uC84L9Zco`, `owt34jIJgKQ`, `-v19mI3kPFY`, `NBwpEId0F1s` + Cloudflare Web Analytics toward our **50,000+ visits by 31 Jan 2027** goal) AND run Article 32 Inbox Check (Razorpay Live Mode approval + `contact@`/`partnerships@`/`legal@bharatlenshq.com`)!
+2. **Razorpay Live Mode Flip:** As soon as Razorpay approves KYC Live Mode (24–48h), generate Live Key ID (`rzp_live_...`), swap 1 line in `BharatLens-Web/data/payment_config.json` (`mode: "live"`), and optionally restrict the public Firebase Web `apiKey` in Google Cloud Console by HTTP referrer (`bharatlenshq.com/*`) to dismiss GitHub's informational alert cleanly!
+3. **Await Umang's Day 3 Loops 1–5 Score** & Day 4 First Order!

@@ -180,3 +180,19 @@
 ### 6-Month Corporate & Brand-Protection Trigger + 1-Month 50,000 Visits Play Store App Goal (Article 4 — Updated 25 Dec 2026)
 - **1-Month Traffic Target (Deadline: 31 January 2027):** Reach **50,000+ website visits/users** on `https://bharatlenshq.com` by **31 January 2027** → Immediately triggers Official Google Play Store App budget & build approval from Administrative Authority (Umang Kumar), independent of interim revenue!
 - **6-Month Corporate Trigger:** Combined monthly income across all 5 platforms crosses **₹5,000+ / month** within 6 months → Immediately register **MSME / Udyam** (Govt. of India, ₹0) and file **Official Trademark & Logo Claim** (`BharatLens HQ` — Class 41/35) under Legal Owner **Umang Kumar**. Deferred until trigger is reached so zero early capital is tied up.
+
+
+---
+
+## Article 32 — Mandatory Periodic Email & Departmental Inbox Monitoring (All Connected Services + 3 Website Emails)
+- **Status:** Enacted by Administrative Authority (25 Dec 2026).
+- **Monitored Scope:** Master connected inbox (`adityarajput07delhi@gmail.com`) covering ALL linked ecosystem accounts (**Firebase, Google/YouTube, Razorpay, GitHub, Cloudflare, Hostinger, Meta, Buffer**) AND ALL **3 official website departmental aliases** routed via Cloudflare Email Routing:
+  1. `contact@bharatlenshq.com` (Reader Queries, Support & Order Help)
+  2. `partnerships@bharatlenshq.com` (Brand Sponsorships, Collaborations & Business Inquiries)
+  3. `legal@bharatlenshq.com` (Copyright, DMCA, Compliance & Policy Notices)
+- **Checking Cadence:**
+  - **Normal Days:** Mandatory minimum **once daily** (integrated directly into Step 3 Morning Platform Report & Init).
+  - **High-Activity / Busy Days:** Multiple checks throughout the day (e.g., during Razorpay KYC review, product launches, active reader/brand threads, or security/billing alerts).
+- **Resolution & Escalation Standard:**
+  - Proactively diagnose and resolve routine technical/configuration alerts (within Article 17 zero-unauthorized-billing limits) and log them in the report.
+  - Draft or respond promptly and politely to genuine reader/support queries; escalate legal notices, commercial sponsorships, pricing negotiations, or payment/account-verification actions to the Administrative Authority before external commitment.
