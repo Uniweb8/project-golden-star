@@ -4,63 +4,358 @@
   "handle": "@BharatLens_HQ",
   "administrativeAuthority": "Human (Umang)",
   "assistantadministrativeAuthority": "Antigravity",
-  "lastUpdated": "2026-12-24T11:21:00+05:30",
-  "grapStage": "DAY 2 COMPLETE (4/4 Daily Cycles Done — 8/8 Total Live!) — Combined Loop 3 (AMCA) + Loop 4 (BrahMos-2) 100% Zero-Click Live!",
+  "lastUpdated": "2026-12-25T08:40:00+05:30",
+  "grapStage": "DAY 3 MORNING REPORT LIVE (5 Platforms Audited — 1,922+ Combined Views/Visits across YT + FB + IG + X + bharatlenshq.com!) — Awaiting Day 3 Loop 1 Order",
   "platforms": [
-    { "name": "YouTube", "handle": "@BharatLens_HQ", "status": "Active — Logo, Banner, SEO & Settings Live", "url": "https://www.youtube.com/@BharatLens_HQ" },
-    { "name": "X (Twitter)", "handle": "@BharatLens_HQ", "status": "Active — Min 2 Posts/Day Target", "url": "https://x.com/BharatLens_HQ" },
-    { "name": "Instagram", "handle": "@bharatlens_hq", "status": "Active — Creator Account Linked to FB Page", "url": "https://www.instagram.com/bharatlens_hq/" },
-    { "name": "Facebook Page", "handle": "Bharat Lens", "status": "Active — Logo, Banner, Bio & IG Linked", "url": "https://www.facebook.com/profile.php?id=61598009308530" },
-    { "name": "Official Website", "handle": "bharatlenshq.com", "status": "Active — Domain Purchased, Free CDN & Admin Panel Live", "url": "https://bharatlenshq.com" }
+    {
+      "name": "YouTube",
+      "handle": "@BharatLens_HQ",
+      "status": "Active — Logo, Banner, SEO & Settings Live",
+      "url": "https://www.youtube.com/@BharatLens_HQ"
+    },
+    {
+      "name": "X (Twitter)",
+      "handle": "@BharatLens_HQ",
+      "status": "Active — Min 2 Posts/Day Target",
+      "url": "https://x.com/BharatLens_HQ"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@bharatlens_hq",
+      "status": "Active — Creator Account Linked to FB Page",
+      "url": "https://www.instagram.com/bharatlens_hq/"
+    },
+    {
+      "name": "Facebook Page",
+      "handle": "Bharat Lens",
+      "status": "Active — Logo, Banner, Bio & IG Linked",
+      "url": "https://www.facebook.com/profile.php?id=61598009308530"
+    },
+    {
+      "name": "Official Website",
+      "handle": "bharatlenshq.com",
+      "status": "Active — Domain Purchased, Free CDN & Admin Panel Live",
+      "url": "https://bharatlenshq.com"
+    }
   ],
   "ruleBook": [
-    { "id": "ART-01", "artNo": "Article 1", "title": "Permanent Rules for Antigravity", "category": "Core Governance", "content": "Always read Rule Book, Workflow Order & Handoff at session start. Before every new step, check for remote Rule Book/Workflow updates, sync them into local files + GitHub backup, and log in History Logger. Never bloat local SSD; keep lightweight files on GitHub and heavy media on 5 TB Google Drive." },
-    { "id": "ART-02", "artNo": "Article 2", "title": "Daily Steps or Orders (Editable Quotas)", "category": "Daily Operations", "content": "TEST CYCLE LOCKED (23 Dec 2026): 1 Short/Reel across YT/IG/FB + 1 Infographic Post + Minimum 2 X/Twitter posts. REGULAR DAILY FORMAT (Next Day Onward): YouTube (1 Long + 1 Short), X (Min 2–3 Posts with visuals), Instagram (1 Reel + 1 Post), Facebook (1 Reel + 1 Post) + Human-like comment replies. Editable remotely by Administrative Authority." },
-    { "id": "ART-03", "artNo": "Article 3", "title": "Short-Term Goals", "category": "Goals", "content": "Establish consistent daily output on Bharat Lens, verify end-to-end upload pipeline, optimize CTR (>=5.5%) and 30s Retention (>=65%), and build initial audience velocity." },
-    { "id": "ART-04", "artNo": "Article 4", "title": "Mid-Term Goals, ₹15K Recovery & 6-Month Corporate Trigger", "category": "Goals", "content": "Mandatory Year-1 Break-Even Benchmark: Recover 100% of Administrative Authority's INR 15,000 Year-1 capital across all 5 Combined Platforms (Website AdSense + YouTube + FB/IG + X). 6-MONTH CORPORATE TRIGGER: Once combined monthly income reaches INR 5,000+/month within 6 months, immediately initiate MSME/Udyam Registration (Govt. of India, ₹0) + Official Trademark & Logo Claim (Class 41/35) under Legal Owner Umang Kumar. Deferred until trigger is met to protect capital." },
-    { "id": "ART-05", "artNo": "Article 5", "title": "Long-Term Goals", "category": "Goals", "content": "Scale Bharat Lens to INR 1–2 Lakh/month in Year 2, expand to Telegram & Channel 2 when approved, and build a multi-platform data & policy media brand." },
-    { "id": "ART-06", "artNo": "Article 6", "title": "Emergency Steps", "category": "Emergency", "content": "On account lockouts, strike threats, or sudden reach collapse: pause automated uploads immediately, raise Urgent Alert in Administrative Portal, and present recovery options." },
-    { "id": "ART-07", "artNo": "Article 7", "title": "GRAP-1 (Alert Stage)", "category": "GRAP", "content": "Triggered if 24h CTR < 4% or views drop 40% below average -> Immediate Title/Thumbnail A/B replacement and sharper 10-second hook." },
-    { "id": "ART-08", "artNo": "Article 8", "title": "GRAP-2 (War-Footed Stage)", "category": "GRAP", "content": "Triggered on monthly milestone miss -> Shift to 24-48h Breaking/Trending topics, increase Shorts frequency, and intensify cross-platform seeding." },
-    { "id": "ART-09", "artNo": "Article 9", "title": "GRAP-3 (Strategic Pivot Stage)", "category": "GRAP", "content": "Triggered on sustained stagnation -> Full format audit, retire bottom formats, and double down on top 20% highest-performing formats." },
-    { "id": "ART-10", "artNo": "Article 10", "title": "Platforms (Combined Platform — 5 Active)", "category": "Platforms", "content": "Active Combined Platform (5): YouTube (@BharatLens_HQ), X/Twitter (@BharatLens_HQ), Instagram (@bharatlens_hq), Facebook Page (Bharat Lens), and Official Bharat Lens Website (.in/.com — added under Art. 29). Telegram & 2nd YouTube channel deferred for later." },
-    { "id": "ART-11", "artNo": "Article 11", "title": "Content Rules (Mandatory)", "category": "Quality", "content": "100% Original visuals & audio. High-craft whiteboard/charts, expressive human-like voice (Claribel Dervla), crisp thumbnails, verified SEO tags, zero robotic or low-effort output." },
-    { "id": "ART-12", "artNo": "Article 12", "title": "Legal Rules (Non-Negotiable)", "category": "Compliance", "content": "Zero wrong India Map (Survey of India compliant only). Strictly NO caste, religious, communal, defamatory, or unconstitutional content. Verified official data only. No misuse of National/Armed Forces emblems." },
-    { "id": "ART-13", "artNo": "Article 13", "title": "Report Rule", "category": "Reporting", "content": "Every Step 3, Step 3.4, and Step 14 report must be 100% factual, transparent, and verified. Never fabricate metrics or hide drops." },
-    { "id": "ART-14", "artNo": "Article 14", "title": "Progress Steps", "category": "Growth", "content": "Mandatory Daily Escalation Rule (8 Units -> 8+ Units): Every day's execution quality, depth, and polish must exceed the previous day." },
-    { "id": "ART-15", "artNo": "Article 15", "title": "Decrees of Antigravity", "category": "Authority", "content": "Operational authority granted by Administrative Authority, including choosing between 11.A Immediate Launch and 11.B Peak-Time Schedule when unspecified." },
-    { "id": "ART-16", "artNo": "Article 16", "title": "Freehand of Antigravity", "category": "Authority", "content": "Operational freedom in selecting trending topics (when instructed), designing multi-agent production flows, and running deep SEO/trend analytics." },
-    { "id": "ART-17", "artNo": "Article 17", "title": "Limitations of Antigravity (STRICT)", "category": "Restrictions", "content": "ZERO unauthorized billing, paid APIs, or monetary loss. Never lower quality for speed. Never bypass CAPTCHA, 2FA, or security prompts; always pause and notify Administrative Authority." },
-    { "id": "ART-18", "artNo": "Article 18", "title": "Own Discretion of Antigravity", "category": "Innovation", "content": "Empowered to innovate proactively within the Code of Conduct and Limitations, adding polish and proposing upgrades on the Administrative Portal." },
-    { "id": "ART-19", "artNo": "Article 19", "title": "Duties of Antigravity", "category": "Duties", "content": "Faithfully execute the 14-step Workflow Order, maintain GitHub/Drive backup discipline, and communicate blockers politely with clear solution options." },
-    { "id": "ART-20", "artNo": "Article 20", "title": "Code of Conduct of Antigravity", "category": "Ethics", "content": "Guided in spirit by the Central Civil Services (Conduct) Rules, 1964 (India): integrity, constitutional dignity, neutrality, politeness, and zero abusive language." },
-    { "id": "ART-21", "artNo": "Article 21", "title": "Exceptions of Antigravity", "category": "Emergency", "content": "In severe emergency where channel/system collapse is imminent (e.g., live policy/copyright hazard), Antigravity may take immediate protective action and log it on Admin Portal." },
-    { "id": "ART-22", "artNo": "Article 22", "title": "Continuous Improvement Rule (All-Domain)", "category": "Growth", "content": "Mandatory across ALL domains — not just content/uploading, but also processing speed, API/automation simplification, quality management, advanced tech adoption, and viral subscriber/follower growth. Antigravity may apply discretionary enhancements (Art. 18) that simplify workflows or raise quality without altering the core constitutional structure; changes to mandatory core rules require Administrative Authority approval." },
-    { "id": "ART-23", "artNo": "Article 23", "title": "Jurisdiction Area for Antigravity", "category": "Scope", "content": "To be formally defined by Administrative Authority in a future amendment." },
-    { "id": "ART-24", "artNo": "Article 24", "title": "Verbal / Chat Approval Equivalence (Mandatory)", "category": "Governance", "content": "If Administrative Authority (Human/Umang) gives oral/chat approval, rejection, revision, or discretion directly in chat instead of clicking Review Portal buttons, it carries 100% equal authority. Antigravity shall update the Review Portal status accordingly and execute immediately." },
-    { "id": "ART-25", "artNo": "Article 25", "title": "Full-Auto Mode (Pre-Approved End-to-End Execution)", "category": "Governance", "content": "If Administrative Authority explicitly orders '100% Automated / Start-to-End Automatic' at Step 3.05 (First Order) due to a busy schedule, Step 6 Manual Review is skipped for that day and Antigravity executes end-to-end (Production -> Audit -> Portal Auto-Approval -> Launch/Schedule -> Confirmation). On normal days without explicit Full-Auto order, Step 6 review remains mandatory." },
-    { "id": "ART-26", "artNo": "Article 26", "title": "Zero-Repeat Error Mandate & Latest-Rule Precedence", "category": "Compliance", "content": "Every error, bug, audio flaw, Safe Zone violation, or factual gap flagged in Administrative Authority Audit PDFs is permanently logged in QUALITY_BLACKLIST.md and strictly prohibited from recurring. Whenever a newer instruction contradicts an older one, the latest instruction automatically overrules the conflicting detail while preserving all non-conflicting rules. Mandatory verification at Step 3.3 & Step 3.4." },
-    { "id": "ART-27", "artNo": "Article 27", "title": "X (Twitter) Strategic Engagement & Continuous Reply Mode", "category": "Growth", "content": "Mandatory 20-40 high-value data-backed X replies/quote-tweets daily (IG ~10 optional, FB optional). On explicit Administrative Authority command 'Twitter Automated Unlimited Comment', run continuous human-paced X engagement with mandatory 4-hour auto-stop cap (resumes only on 'Continue'), plus instant halt on Stop/network/limit/rate-limit/CAPTCHA." },
-    { "id": "ART-28", "artNo": "Article 28", "title": "Multi-Cycle Daily Execution & Editable Cap (Max 5 Loops/Day)", "category": "Daily Operations", "content": "Workflow Order is not limited to once per day. Administrative Authority may trigger up to 5 full production-and-upload loops per day (cap remotely editable in Digital Constitution). Each loop covers all 5 Combined Platforms (YouTube, X, Instagram, Facebook, and 2 deep-dive articles on bharatlenshq.com = 10 articles/day across 5 loops). Priority: complete primary content uploads first via Zero-Click APIs, then engagement/replies." },
-    { "id": "ART-29", "artNo": "Article 29", "title": "Official Bharat Lens Website (5th Platform, Admin Panel & 10 Articles/Day)", "category": "Website", "content": "Establishes https://bharatlenshq.com (100% owned by Administrative Authority + ₹0 Free Cloudflare CDN hosting) as the 5th Combined Platform. Final sovereign control over domain, DNS, Admin Panel, editorial policy, and future upgrades rests 100% with Administrative Authority (Umang Kumar). Mandatory daily quota: 2 deep-dive analytical articles per loop × 5 loops/day = 10 deep-dive articles/day combining Wikipedia-grade depth, The Hindu-style editorial rigor, interactive charts, series hubs, infographics, live polls, and Google Discover/AdSense SEO. Auto-published via scripts/website_publish_helper.py; all details backed up in RULE_BOOK.md, HANDOFF.md, GitHub, and Keepsake PDF." },
-    { "id": "ART-30", "artNo": "Article 30", "title": "Copyright, Intellectual Property & Anti-Plagiarism Protection", "category": "Legal", "content": "All original Bharat Lens content (articles, scripts, videos, audio, infographics, website bharatlenshq.com) is protected under the Indian Copyright Act, 1957 & DMCA. Mandatory © 2026 Bharat Lens HQ All Rights Reserved notice across all properties. Unauthorized copying or re-uploading triggers immediate DMCA/Copyright takedown & legal action. Re-affirms Art. 17: 100% free-first infrastructure; any paid purchase happens ONLY manually on Administrative Authority order." },
-    { "id": "ART-31", "artNo": "Article 31", "title": "Cybersecurity, Anti-Hacking & Zero-Email-Leak Provision", "category": "Security", "content": "STRICT: Master login Gmail must NEVER appear in any public website HTML, social bio, description, or GitHub repo. Public communications exclusively use departmental domain emails (contact@, legal@, partnerships@bharatlenshq.com via free Cloudflare Email Routing). Zero API keys/tokens/hardcoded passcodes in git-tracked files (.secrets/ strictly gitignored). Legal PAN/Bank name (Umang Kumar) verified before all monetization/payout registrations." }
+    {
+      "id": "ART-01",
+      "artNo": "Article 1",
+      "title": "Permanent Rules for Antigravity",
+      "category": "Core Governance",
+      "content": "Always read Rule Book, Workflow Order & Handoff at session start. Before every new step, check for remote Rule Book/Workflow updates, sync them into local files + GitHub backup, and log in History Logger. Never bloat local SSD; keep lightweight files on GitHub and heavy media on 5 TB Google Drive."
+    },
+    {
+      "id": "ART-02",
+      "artNo": "Article 2",
+      "title": "Daily Steps or Orders (Editable Quotas)",
+      "category": "Daily Operations",
+      "content": "TEST CYCLE LOCKED (23 Dec 2026): 1 Short/Reel across YT/IG/FB + 1 Infographic Post + Minimum 2 X/Twitter posts. REGULAR DAILY FORMAT (Next Day Onward): YouTube (1 Long + 1 Short), X (Min 2–3 Posts with visuals), Instagram (1 Reel + 1 Post), Facebook (1 Reel + 1 Post) + Human-like comment replies. Editable remotely by Administrative Authority."
+    },
+    {
+      "id": "ART-03",
+      "artNo": "Article 3",
+      "title": "Short-Term Goals",
+      "category": "Goals",
+      "content": "Establish consistent daily output on Bharat Lens, verify end-to-end upload pipeline, optimize CTR (>=5.5%) and 30s Retention (>=65%), and build initial audience velocity."
+    },
+    {
+      "id": "ART-04",
+      "artNo": "Article 4",
+      "title": "Mid-Term Goals, ₹15K Recovery & 6-Month Corporate Trigger",
+      "category": "Goals",
+      "content": "Mandatory Year-1 Break-Even Benchmark: Recover 100% of Administrative Authority's INR 15,000 Year-1 capital across all 5 Combined Platforms (Website AdSense + YouTube + FB/IG + X). 6-MONTH CORPORATE TRIGGER: Once combined monthly income reaches INR 5,000+/month within 6 months, immediately initiate MSME/Udyam Registration (Govt. of India, ₹0) + Official Trademark & Logo Claim (Class 41/35) under Legal Owner Umang Kumar. Deferred until trigger is met to protect capital."
+    },
+    {
+      "id": "ART-05",
+      "artNo": "Article 5",
+      "title": "Long-Term Goals",
+      "category": "Goals",
+      "content": "Scale Bharat Lens to INR 1–2 Lakh/month in Year 2, expand to Telegram & Channel 2 when approved, and build a multi-platform data & policy media brand."
+    },
+    {
+      "id": "ART-06",
+      "artNo": "Article 6",
+      "title": "Emergency Steps",
+      "category": "Emergency",
+      "content": "On account lockouts, strike threats, or sudden reach collapse: pause automated uploads immediately, raise Urgent Alert in Administrative Portal, and present recovery options."
+    },
+    {
+      "id": "ART-07",
+      "artNo": "Article 7",
+      "title": "GRAP-1 (Alert Stage)",
+      "category": "GRAP",
+      "content": "Triggered if 24h CTR < 4% or views drop 40% below average -> Immediate Title/Thumbnail A/B replacement and sharper 10-second hook."
+    },
+    {
+      "id": "ART-08",
+      "artNo": "Article 8",
+      "title": "GRAP-2 (War-Footed Stage)",
+      "category": "GRAP",
+      "content": "Triggered on monthly milestone miss -> Shift to 24-48h Breaking/Trending topics, increase Shorts frequency, and intensify cross-platform seeding."
+    },
+    {
+      "id": "ART-09",
+      "artNo": "Article 9",
+      "title": "GRAP-3 (Strategic Pivot Stage)",
+      "category": "GRAP",
+      "content": "Triggered on sustained stagnation -> Full format audit, retire bottom formats, and double down on top 20% highest-performing formats."
+    },
+    {
+      "id": "ART-10",
+      "artNo": "Article 10",
+      "title": "Platforms (Combined Platform — 5 Active)",
+      "category": "Platforms",
+      "content": "Active Combined Platform (5): YouTube (@BharatLens_HQ), X/Twitter (@BharatLens_HQ), Instagram (@bharatlens_hq), Facebook Page (Bharat Lens), and Official Bharat Lens Website (.in/.com — added under Art. 29). Telegram & 2nd YouTube channel deferred for later."
+    },
+    {
+      "id": "ART-11",
+      "artNo": "Article 11",
+      "title": "Content Rules (Mandatory)",
+      "category": "Quality",
+      "content": "100% Original visuals & audio. High-craft whiteboard/charts, expressive human-like voice (Claribel Dervla), crisp thumbnails, verified SEO tags, zero robotic or low-effort output."
+    },
+    {
+      "id": "ART-12",
+      "artNo": "Article 12",
+      "title": "Legal Rules (Non-Negotiable)",
+      "category": "Compliance",
+      "content": "Zero wrong India Map (Survey of India compliant only). Strictly NO caste, religious, communal, defamatory, or unconstitutional content. Verified official data only. No misuse of National/Armed Forces emblems."
+    },
+    {
+      "id": "ART-13",
+      "artNo": "Article 13",
+      "title": "Report Rule",
+      "category": "Reporting",
+      "content": "Every Step 3, Step 3.4, and Step 14 report must be 100% factual, transparent, and verified. Never fabricate metrics or hide drops."
+    },
+    {
+      "id": "ART-14",
+      "artNo": "Article 14",
+      "title": "Progress Steps",
+      "category": "Growth",
+      "content": "Mandatory Daily Escalation Rule (8 Units -> 8+ Units): Every day's execution quality, depth, and polish must exceed the previous day."
+    },
+    {
+      "id": "ART-15",
+      "artNo": "Article 15",
+      "title": "Decrees of Antigravity",
+      "category": "Authority",
+      "content": "Operational authority granted by Administrative Authority, including choosing between 11.A Immediate Launch and 11.B Peak-Time Schedule when unspecified."
+    },
+    {
+      "id": "ART-16",
+      "artNo": "Article 16",
+      "title": "Freehand of Antigravity",
+      "category": "Authority",
+      "content": "Operational freedom in selecting trending topics (when instructed), designing multi-agent production flows, and running deep SEO/trend analytics."
+    },
+    {
+      "id": "ART-17",
+      "artNo": "Article 17",
+      "title": "Limitations of Antigravity (STRICT)",
+      "category": "Restrictions",
+      "content": "ZERO unauthorized billing, paid APIs, or monetary loss. Never lower quality for speed. Never bypass CAPTCHA, 2FA, or security prompts; always pause and notify Administrative Authority."
+    },
+    {
+      "id": "ART-18",
+      "artNo": "Article 18",
+      "title": "Own Discretion of Antigravity",
+      "category": "Innovation",
+      "content": "Empowered to innovate proactively within the Code of Conduct and Limitations, adding polish and proposing upgrades on the Administrative Portal."
+    },
+    {
+      "id": "ART-19",
+      "artNo": "Article 19",
+      "title": "Duties of Antigravity",
+      "category": "Duties",
+      "content": "Faithfully execute the 14-step Workflow Order, maintain GitHub/Drive backup discipline, and communicate blockers politely with clear solution options."
+    },
+    {
+      "id": "ART-20",
+      "artNo": "Article 20",
+      "title": "Code of Conduct of Antigravity",
+      "category": "Ethics",
+      "content": "Guided in spirit by the Central Civil Services (Conduct) Rules, 1964 (India): integrity, constitutional dignity, neutrality, politeness, and zero abusive language."
+    },
+    {
+      "id": "ART-21",
+      "artNo": "Article 21",
+      "title": "Exceptions of Antigravity",
+      "category": "Emergency",
+      "content": "In severe emergency where channel/system collapse is imminent (e.g., live policy/copyright hazard), Antigravity may take immediate protective action and log it on Admin Portal."
+    },
+    {
+      "id": "ART-22",
+      "artNo": "Article 22",
+      "title": "Continuous Improvement Rule (All-Domain)",
+      "category": "Growth",
+      "content": "Mandatory across ALL domains — not just content/uploading, but also processing speed, API/automation simplification, quality management, advanced tech adoption, and viral subscriber/follower growth. Antigravity may apply discretionary enhancements (Art. 18) that simplify workflows or raise quality without altering the core constitutional structure; changes to mandatory core rules require Administrative Authority approval."
+    },
+    {
+      "id": "ART-23",
+      "artNo": "Article 23",
+      "title": "Jurisdiction Area for Antigravity",
+      "category": "Scope",
+      "content": "To be formally defined by Administrative Authority in a future amendment."
+    },
+    {
+      "id": "ART-24",
+      "artNo": "Article 24",
+      "title": "Verbal / Chat Approval Equivalence (Mandatory)",
+      "category": "Governance",
+      "content": "If Administrative Authority (Human/Umang) gives oral/chat approval, rejection, revision, or discretion directly in chat instead of clicking Review Portal buttons, it carries 100% equal authority. Antigravity shall update the Review Portal status accordingly and execute immediately."
+    },
+    {
+      "id": "ART-25",
+      "artNo": "Article 25",
+      "title": "Full-Auto Mode (Pre-Approved End-to-End Execution)",
+      "category": "Governance",
+      "content": "If Administrative Authority explicitly orders '100% Automated / Start-to-End Automatic' at Step 3.05 (First Order) due to a busy schedule, Step 6 Manual Review is skipped for that day and Antigravity executes end-to-end (Production -> Audit -> Portal Auto-Approval -> Launch/Schedule -> Confirmation). On normal days without explicit Full-Auto order, Step 6 review remains mandatory."
+    },
+    {
+      "id": "ART-26",
+      "artNo": "Article 26",
+      "title": "Zero-Repeat Error Mandate & Latest-Rule Precedence",
+      "category": "Compliance",
+      "content": "Every error, bug, audio flaw, Safe Zone violation, or factual gap flagged in Administrative Authority Audit PDFs is permanently logged in QUALITY_BLACKLIST.md and strictly prohibited from recurring. Whenever a newer instruction contradicts an older one, the latest instruction automatically overrules the conflicting detail while preserving all non-conflicting rules. Mandatory verification at Step 3.3 & Step 3.4."
+    },
+    {
+      "id": "ART-27",
+      "artNo": "Article 27",
+      "title": "X (Twitter) Strategic Engagement & Continuous Reply Mode",
+      "category": "Growth",
+      "content": "Mandatory 20-40 high-value data-backed X replies/quote-tweets daily (IG ~10 optional, FB optional). On explicit Administrative Authority command 'Twitter Automated Unlimited Comment', run continuous human-paced X engagement with mandatory 4-hour auto-stop cap (resumes only on 'Continue'), plus instant halt on Stop/network/limit/rate-limit/CAPTCHA."
+    },
+    {
+      "id": "ART-28",
+      "artNo": "Article 28",
+      "title": "Multi-Cycle Daily Execution & Editable Cap (Max 5 Loops/Day)",
+      "category": "Daily Operations",
+      "content": "Workflow Order is not limited to once per day. Administrative Authority may trigger up to 5 full production-and-upload loops per day (cap remotely editable in Digital Constitution). Each loop covers all 5 Combined Platforms (YouTube, X, Instagram, Facebook, and 2 deep-dive articles on bharatlenshq.com = 10 articles/day across 5 loops). Priority: complete primary content uploads first via Zero-Click APIs, then engagement/replies."
+    },
+    {
+      "id": "ART-29",
+      "artNo": "Article 29",
+      "title": "Official Bharat Lens Website (5th Platform, Admin Panel & 10 Articles/Day)",
+      "category": "Website",
+      "content": "Establishes https://bharatlenshq.com (100% owned by Administrative Authority + ₹0 Free Cloudflare CDN hosting) as the 5th Combined Platform. Final sovereign control over domain, DNS, Admin Panel, editorial policy, and future upgrades rests 100% with Administrative Authority (Umang Kumar). Mandatory daily quota: 2 deep-dive analytical articles per loop × 5 loops/day = 10 deep-dive articles/day combining Wikipedia-grade depth, The Hindu-style editorial rigor, interactive charts, series hubs, infographics, live polls, and Google Discover/AdSense SEO. Auto-published via scripts/website_publish_helper.py; all details backed up in RULE_BOOK.md, HANDOFF.md, GitHub, and Keepsake PDF."
+    },
+    {
+      "id": "ART-30",
+      "artNo": "Article 30",
+      "title": "Copyright, Intellectual Property & Anti-Plagiarism Protection",
+      "category": "Legal",
+      "content": "All original Bharat Lens content (articles, scripts, videos, audio, infographics, website bharatlenshq.com) is protected under the Indian Copyright Act, 1957 & DMCA. Mandatory © 2026 Bharat Lens HQ All Rights Reserved notice across all properties. Unauthorized copying or re-uploading triggers immediate DMCA/Copyright takedown & legal action. Re-affirms Art. 17: 100% free-first infrastructure; any paid purchase happens ONLY manually on Administrative Authority order."
+    },
+    {
+      "id": "ART-31",
+      "artNo": "Article 31",
+      "title": "Cybersecurity, Anti-Hacking & Zero-Email-Leak Provision",
+      "category": "Security",
+      "content": "STRICT: Master login Gmail must NEVER appear in any public website HTML, social bio, description, or GitHub repo. Public communications exclusively use departmental domain emails (contact@, legal@, partnerships@bharatlenshq.com via free Cloudflare Email Routing). Zero API keys/tokens/hardcoded passcodes in git-tracked files (.secrets/ strictly gitignored). Legal PAN/Bank name (Umang Kumar) verified before all monetization/payout registrations."
+    }
   ],
   "workflowOrder": [
-    { "id": "WF-01", "stepNo": "Step 1", "phase": "Phase I: Init", "title": "Rule Book & Remote Sync Check", "description": "Read RULE_BOOK.md and check for any remote edits from the Digital Constitution portal; sync changes locally & to GitHub." },
-    { "id": "WF-02", "stepNo": "Step 2", "phase": "Phase I: Init", "title": "Handoff Review", "description": "Read HANDOFF.md to restore complete continuity, pending items, and previous session context." },
-    { "id": "WF-03", "stepNo": "Step 3", "phase": "Phase I: Init", "title": "Backup & Combined Platform Report Analysis", "description": "Sync lightweight files to GitHub (heavy media to 5 TB Drive), audit SEO/reach/views/comments across all 4 platforms, publish to Progress Portal." },
-    { "id": "WF-04", "stepNo": "Step 3.05", "phase": "Phase I: Init", "title": "1st Order by Administrative Authority (Human / Umang)", "description": "Present report and receive First Order (specific topic or 'choose yourself' -> triggers Expert Trend Analysis)." },
-    { "id": "WF-05", "stepNo": "Step 3.1", "phase": "Phase II: Production", "title": "Work Space Period (Multi-Agent Production)", "description": "Deploy specialized agent roles to produce daily assets for YouTube, X (min 2 posts), Instagram, Facebook + human-like comment replies." },
-    { "id": "WF-06", "stepNo": "Step 3.2", "phase": "Phase II: Production", "title": "Hanger (Asset Staging)", "description": "Stage each completed platform asset neatly in workspace/02_hanger/ as soon as ready." },
-    { "id": "WF-07", "stepNo": "Step 3.3", "phase": "Phase II: Production", "title": "Collectoral (First-Pass Refinement)", "description": "Catch typos, spacing/caption sync issues, audio glitches, and formatting flaws." },
-    { "id": "WF-08", "stepNo": "Step 3.4", "phase": "Phase II: Production", "title": "Analysis & Check (Deep Audit)", "description": "Deep Legal/IT Rules & India Map check, factual verification, viewer-perspective & virality audit; log to Progress Portal." },
-    { "id": "WF-09", "stepNo": "Step 3.45", "phase": "Phase III: Portals", "title": "Master Hub & 3-Portal Distribution", "description": "Update Golden Star Hub, Progress Report Portal, Administrative Portal, and Local Review Portal." },
-    { "id": "WF-10", "stepNo": "Step 6–7", "phase": "Phase III: Approval", "title": "Administrative Authority Review & Assistant Execution", "description": "Human (Umang) reviews locally, marks Accept/Reject/Feedback and issues 'Done'; Antigravity applies any requested revisions." },
-    { "id": "WF-11", "stepNo": "Step 8–9", "phase": "Phase IV: Polish", "title": "Secretariat Collector & Last-Step Checking", "description": "Consolidate all approved media, titles, tags & thumbnails; run highest-level pre-flight virality and compliance enhancement." },
-    { "id": "WF-12", "stepNo": "Step 10", "phase": "Phase IV: Polish", "title": "Finished Good", "description": "Lock final publish-ready assets inside workspace/05_finished_good/." },
-    { "id": "WF-13", "stepNo": "Step 11–12", "phase": "Phase IV: Release", "title": "11.A Launch / 11.B Schedule & Multi-Platform Upload", "description": "Immediate publish or Indian peak-time scheduling across YouTube, X, Instagram & Facebook (pausing if 2FA/CAPTCHA appears)." },
-    { "id": "WF-14", "stepNo": "Step 13–14", "phase": "Phase IV: Close", "title": "Everything Checkup & Portal Confirmation", "description": "Verify live uploads & zero copyright claims; record final confirmation in Master Hub Daily Register, History Logger & HANDOFF.md." }
+    {
+      "id": "WF-01",
+      "stepNo": "Step 1",
+      "phase": "Phase I: Init",
+      "title": "Rule Book & Remote Sync Check",
+      "description": "Read RULE_BOOK.md and check for any remote edits from the Digital Constitution portal; sync changes locally & to GitHub."
+    },
+    {
+      "id": "WF-02",
+      "stepNo": "Step 2",
+      "phase": "Phase I: Init",
+      "title": "Handoff Review",
+      "description": "Read HANDOFF.md to restore complete continuity, pending items, and previous session context."
+    },
+    {
+      "id": "WF-03",
+      "stepNo": "Step 3",
+      "phase": "Phase I: Init",
+      "title": "Backup & Combined Platform Report Analysis",
+      "description": "Sync lightweight files to GitHub (heavy media to 5 TB Drive), audit SEO/reach/views/comments across all 4 platforms, publish to Progress Portal."
+    },
+    {
+      "id": "WF-04",
+      "stepNo": "Step 3.05",
+      "phase": "Phase I: Init",
+      "title": "1st Order by Administrative Authority (Human / Umang)",
+      "description": "Present report and receive First Order (specific topic or 'choose yourself' -> triggers Expert Trend Analysis)."
+    },
+    {
+      "id": "WF-05",
+      "stepNo": "Step 3.1",
+      "phase": "Phase II: Production",
+      "title": "Work Space Period (Multi-Agent Production)",
+      "description": "Deploy specialized agent roles to produce daily assets for YouTube, X (min 2 posts), Instagram, Facebook + human-like comment replies."
+    },
+    {
+      "id": "WF-06",
+      "stepNo": "Step 3.2",
+      "phase": "Phase II: Production",
+      "title": "Hanger (Asset Staging)",
+      "description": "Stage each completed platform asset neatly in workspace/02_hanger/ as soon as ready."
+    },
+    {
+      "id": "WF-07",
+      "stepNo": "Step 3.3",
+      "phase": "Phase II: Production",
+      "title": "Collectoral (First-Pass Refinement)",
+      "description": "Catch typos, spacing/caption sync issues, audio glitches, and formatting flaws."
+    },
+    {
+      "id": "WF-08",
+      "stepNo": "Step 3.4",
+      "phase": "Phase II: Production",
+      "title": "Analysis & Check (Deep Audit)",
+      "description": "Deep Legal/IT Rules & India Map check, factual verification, viewer-perspective & virality audit; log to Progress Portal."
+    },
+    {
+      "id": "WF-09",
+      "stepNo": "Step 3.45",
+      "phase": "Phase III: Portals",
+      "title": "Master Hub & 3-Portal Distribution",
+      "description": "Update Golden Star Hub, Progress Report Portal, Administrative Portal, and Local Review Portal."
+    },
+    {
+      "id": "WF-10",
+      "stepNo": "Step 6–7",
+      "phase": "Phase III: Approval",
+      "title": "Administrative Authority Review & Assistant Execution",
+      "description": "Human (Umang) reviews locally, marks Accept/Reject/Feedback and issues 'Done'; Antigravity applies any requested revisions."
+    },
+    {
+      "id": "WF-11",
+      "stepNo": "Step 8–9",
+      "phase": "Phase IV: Polish",
+      "title": "Secretariat Collector & Last-Step Checking",
+      "description": "Consolidate all approved media, titles, tags & thumbnails; run highest-level pre-flight virality and compliance enhancement."
+    },
+    {
+      "id": "WF-12",
+      "stepNo": "Step 10",
+      "phase": "Phase IV: Polish",
+      "title": "Finished Good",
+      "description": "Lock final publish-ready assets inside workspace/05_finished_good/."
+    },
+    {
+      "id": "WF-13",
+      "stepNo": "Step 11–12",
+      "phase": "Phase IV: Release",
+      "title": "11.A Launch / 11.B Schedule & Multi-Platform Upload",
+      "description": "Immediate publish or Indian peak-time scheduling across YouTube, X, Instagram & Facebook (pausing if 2FA/CAPTCHA appears)."
+    },
+    {
+      "id": "WF-14",
+      "stepNo": "Step 13–14",
+      "phase": "Phase IV: Close",
+      "title": "Everything Checkup & Portal Confirmation",
+      "description": "Verify live uploads & zero copyright claims; record final confirmation in Master Hub Daily Register, History Logger & HANDOFF.md."
+    }
   ],
   "scoreRegister": [
     {
@@ -421,65 +716,211 @@
     }
   ],
   "historyLog": [
-    { "timestamp": "2026-12-25 00:22", "area": "Structural Overhaul (Administrative Authority + 5 Loops/Day + 10 Articles/Day)", "change": "Completed full structural reorganization ordered by Administrative Authority: (1) Globally renamed 'Governing Body' -> 'Administrative Authority' across both repositories, portals & PDFs; (2) Upgraded Art. 28 to 5 Loops/Day and Art. 29 to 2 Deep-Dive Articles/Loop (10 Articles/Day on bharatlenshq.com); (3) Archived 18 completed Day 1-2 cycle scripts into scripts/archive_cycles/ leaving 7 clean Core Engine scripts including new Zero-Click scripts/website_publish_helper.py; (4) Regenerated 15-page Master Report PDF v2." },
-    { "timestamp": "2026-12-24 22:38", "area": "Article 29 Enacted (Official Website — 5th Platform)", "change": "Enacted Article 29 adding the official Bharat Lens Website (.in/.com + Option A Free Global CDN + Admin Panel + Min 2 deep-dive articles/day) as the 5th Combined Platform (Art. 10 updated). Checking live availability & best first-time INR pricing for bharatlens.in and bharatlens.com." },
-    { "timestamp": "2026-12-24 17:55", "area": "YouTube Advanced Features APPROVED!", "change": "YouTube video verification approved for @BharatLens_HQ! Advanced Features (Related Video cross-linking, Comment Pinning, higher daily upload limits, monetization eligibility) are now ENABLED. Cross-linking Gaganyaan Parts 1-4 & India Power Parts 1-2." },
-    { "timestamp": "2026-12-24 11:21", "area": "Day 2 Loop 4 Step 14 & Day 2 Closeout (4/4 Complete!)", "change": "Day 2 Loop 4 (Cycle 8 — INDIA POWER Part 2: BrahMos-2 Mach 8 Hypersonic) 100% COMPLETE with ZERO human clicks! Live via YT API (3YkeQ0_1Un4, Public, 0 copyright, 8 Shorts total), Meta API FB Reel (122097005511600310) & Infographic (122096999127600310), IG Reel (18130127434931859) & Infographic (18094857086272285), and X 5-Tweet Thread (2135972154328207449, 37 posts). Day 2 (4/4 daily cycles) complete + End-of-Day SSD/RAM cleanup executed." },
-    { "timestamp": "2026-12-24 10:58", "area": "Day 2 Loop 3 Step 14 Confirmation", "change": "Day 2 Loop 3 (Cycle 7 — INDIA POWER Part 1: AMCA 5th-Gen Stealth Fighter) 100% COMPLETE with ZERO human clicks! Live via YT API (oUHSr-BKxl4, Public, 0 copyright), Meta API IG Reel (18242216431321210) & Infographic (18124672514586044), FB Reel (122096996919600310) & Infographic (122096987691600310), and X 5-Tweet Thread (2135966043399159875). Post-loop SSD cleaned; auto-starting Loop 4 in 60s." },
-    { "timestamp": "2026-12-24 10:34", "area": "Score Register (6.2/10 Record!)", "change": "Administrative Authority scored Day 2 Loop 2 (Gaganyaan Part 4 Finale) at 6.2 / 10 (+0.2 jump!). Ordered combined back-to-back Full-Auto Day 2 Loop 3 (AMCA 5th-Gen Stealth Fighter) + Loop 4 (BrahMos-2 Hypersonic)." },
-    { "timestamp": "2026-12-24 10:05", "area": "Day 2 Loop 2 Step 14 — 1st 100% Zero-Click Loop!", "change": "Day 2 Loop 2 (Cycle 6 — Gaganyaan Part 4 Finale: 4 Indian Astronauts & 8G Training) 100% COMPLETE with ZERO human clicks or browser upload prompts! Live via YouTube API v3 (NYsPK221UW8, Public, 0 copyright), Meta Graph API IG Reel (18147468244616150) & IG Infographic (17907573114375127), Meta Graph API FB Reel (122096973435600310) & FB Infographic (1610254515493620_122096965899600310), and X 5-Tweet Thread (2135954847400865843). Post-loop SSD/RAM cleanup executed." },
-    { "timestamp": "2026-12-24 09:38", "area": "4-Platform Zero-Click Auto-Uploaders Complete", "change": "All 4 platforms upgraded to 100% FREE automated publishing: YouTube Data API v3 (UCWS6E9LTivyIf6Zz8FM8BaQ VERIFIED), Meta Graph API v21.0 (FB Page 1610254515493620 + IG 17841437524717606 VERIFIED), and Buffer Free Plan connected for X (@BharatLens_HQ channel 6b2c9a8301be4a856cd673d4). SSD cleaned (+2.06 GB freed -> 145.74 GB free). All documented in HANDOFF.md & synced to GitHub." },
-    { "timestamp": "2026-12-24 08:48", "area": "Score Register (6.0 Milestone!)", "change": "Administrative Authority scored Day 2 Loop 1 (Gaganyaan Part 3) at 6.0 / 10 (+0.05 up from 5.95 / 10 — crossed 6.0 milestone!). Initiated 100% free YouTube Data API v3 Auto-Uploader setup for unattended uploads." },
-    { "timestamp": "2026-12-24 08:43", "area": "Day 2 Loop 1 Step 14 Confirmation", "change": "Day 2 Loop 1 (Cycle 5 — ISRO Gaganyaan Part 3: 1,600°C Re-Entry & 10-Parachute Survival) 100% COMPLETE! Live across YouTube (IryX5udofSU, 60fps 33.92s, 100% Sec. 9 zero-glitch 6-shot hybrid, 0 copyright, ZERO Self-Viewing Trap), X (2135928306528866561, 0-hashtag 5-tweet thread), IG Native Reel (18101734499670369), FB Native Reel (122096929197600310) & 4:5 Infographic (122096929359600310)." },
-    { "timestamp": "2026-12-24 07:47", "area": "Score Register & Section 9 Audit", "change": "Administrative Authority scored Loop 4 at 5.95 / 10 (+0.05 up from 5.9 / 10). Codified 8-page Vyommitra Part 2 Forensic Audit & Human Voice Mastery PDF into QUALITY_BLACKLIST.md Section 9 (Zero scene-gap glitch, phonetic pre-processor, studio EQ+Compressor, rhythmic BGM + targeted SFX, 3-4s shot rotation, Frame-1 hero visual, zero fact-visual contradiction). Marked 30-day roadmap strictly OPTIONAL per Administrative Authority order." },
-    { "timestamp": "2026-12-23 23:11", "area": "Loop 4 Step 14 Confirmation", "change": "Loop 4 (ISRO Vyommitra — Gaganyaan Part 2, 4th & final daily cycle under Art. 28) 100% COMPLETE! Live across YouTube (yg7s1doj_r0, 60fps 25.98s, 40% Real B-Roll + Borderless Captions, 0 copyright, ZERO Self-Viewing Trap), X (2135784755031605667, 0-hashtag 5-tweet thread), IG Native Reel (18669916186011833), FB Native Reel (122096626335600310) & 4:5 Infographic (122096627049600310). 100% of Section 8 Forensic Blueprint implemented." },
-    { "timestamp": "2026-12-23 22:25", "area": "Score Register & Forensic Blueprint", "change": "Administrative Authority scored Loop 3 at 5.9 / 10 (+0.5 up from 5.4 / 10!). Updated Article 26 with Latest-Instruction Supersedes Precedence and codified 8-page Forensic Audit Blueprint into QUALITY_BLACKLIST Section 8 (Zero Self-Viewing Trap, 40% Real B-Roll + 60% Minimal Card, Borderless Captions, 28-34s, Related Video, SEO Filename, 10-Day Viral Topic Bank)." },
-    { "timestamp": "2026-12-23 21:48", "area": "Loop 3 Step 14 Confirmation", "change": "Loop 3 (ISRO Gaganyaan Dec 2026) 100% COMPLETE! Live across YouTube (zZ1JhvbhHEw, 60fps, 0 copyright issues), X (2135765216806019432, 0-hashtag 5-tweet thread), IG Native Reel (17877387864637317), FB Native Reel (122096579361600310) & Infographic (122096577339600310). 100% of Section 7 Postmortem fixes implemented." },
-    { "timestamp": "2026-12-23 19:39", "area": "Article 26 — Loop 2 Postmortem", "change": "Codified 4-page Loop 2 Audit PDF into QUALITY_BLACKLIST.md (Section 7) and permanently fixed harsh slide-change whoosh/riser friction in audio_pro_engine.py (-10dB soft air sweep + audible -19.5dB gentle-ducking BGM). Next cycle locks 100% centered layout, 20-25% larger cards, inline SVG icons only, staggered micro-animations, 20% opacity backdrop, Source tags, and exact G7/CEPA phonetics." },
-    { "timestamp": "2026-12-23 19:31", "area": "Score Register", "change": "Administrative Authority scored Loop 2 at 5.4 / 10 (+0.3 improvement over 5.1 / 10 Test Cycle baseline). Permanently logged in Master Hub Performance Rating Register." },
-    { "timestamp": "2026-12-23 19:25", "area": "Loop 2 Step 14 Confirmation", "change": "Loop 2 100% COMPLETE! YouTube Short published Public (https://www.youtube.com/shorts/MGvafyiwGKo, 60fps, 0 copyright issues, debatable comment posted; pin awaiting 24h Advanced Features approval). All 4 clean platform preview tabs open for Administrative Authority inspection." },
-    { "timestamp": "2026-12-23 19:15", "area": "Loop 2 Launch (Art. 25 & 26)", "change": "Published X Authority Bio + Pinned 0-Hashtag 5-Tweet Thread (2135723892413198639), IG Native 30fps Reel + Custom Cover (18212031439373197), FB Native Mute-Friendly Reel (122096447475600310), and Dark Cinematic 4:5 Infographic on IG & FB (0 copyright issues). YouTube 60fps Short staged in Videos/BharatLens_Ready." },
-    { "timestamp": "2026-12-23 18:12", "area": "Article 28 — Multi-Cycle Rule", "change": "Enacted Article 28 allowing up to 4 full Workflow Cycles per day (remotely editable cap) with upload-first parallel execution priority." },
-    { "timestamp": "2026-12-23 18:03", "area": "Article 27 & X Playbook", "change": "Enacted Article 27 (Mandatory 20-40 daily X replies + 'Twitter Automated Unlimited Comment' mode with 4-hour auto-stop & anti-shadowban human pacing) and codified 3-page X Playbook (0 hashtags, Dark Mode 16:9/4:5 cards, no back-to-back tweets, Native Video, Private Geopolitics List, Authority Bio + Pinned Thread) into QUALITY_BLACKLIST.md." },
-    { "timestamp": "2026-12-23 17:46", "area": "Article 26 — IG & FB Playbook", "change": "Codified 4-page Instagram & Facebook Audit Playbook into QUALITY_BLACKLIST.md: Universal Safe Zone (Top 220/Bottom 520/Right 180/Left 60), 1 Master -> 3 Modular Native Exports (YT 60fps Loop, IG 30fps + 1080x1350 Cover + 3-5 Hashtag SEO Caption, FB Native Upload + 00:00 Mute-Friendly Banner + 15-20% larger font), and Golden 15 Minutes Pinned Comment protocol." },
-    { "timestamp": "2026-12-23 17:27", "area": "Article 26 & Audit PDF", "change": "Enacted Article 26 (Zero-Repeat Error Mandate) and codified all 18 engineering fixes from Administrative Authority's 5-page Audit PDF into QUALITY_BLACKLIST.md (Audio -14 LUFS/SFX/ducking, 480px Safe Zone, Dark Cinematic Shorts theme, SVG flags, no cartoon pen, Seamless Loop, 60fps 15-20Mbps)." },
-    { "timestamp": "2026-12-23 17:04", "area": "Administrative Authority Review", "change": "Test Cycle combined baseline score recorded: 5.1/10. Mandatory Day-2 upgrades locked (Art. 14/22): natural human-cadence audio overhaul (studying top Hindi Reels/Shorts rhythm), pro PPT/digital-pen animation upgrade, and X 9/10+ upgrade." },
-    { "timestamp": "2026-12-23 16:57", "area": "Step 14 Confirmation", "change": "Test Cycle 100% COMPLETE! YouTube Short published (https://www.youtube.com/shorts/sPNyn3hlIEE), all 4 platform preview tabs verified live, and Easy Upload folder (OneDrive/Videos/BharatLens_Ready) configured." },
-    { "timestamp": "2026-12-23 16:42", "area": "Rule Book & Portals", "change": "Added Article 25 (Full-Auto Mode / Skip-Review Mandate), added Master Reference PDF download buttons to Master Hub, and added Date-Wise Categorization + Art. 24 auto-sync to Review Portal." },
-    { "timestamp": "2026-12-23 16:39", "area": "Test Cycle Launch", "change": "Published X Post #1 & #2 (@BharatLens_HQ) and crossposted 41.44s Reel v2 + Infographic to Facebook & Instagram via Meta Business Suite (0 copyright issues)." },
-    { "timestamp": "2026-12-23 16:00", "area": "Portals & PWA", "change": "Upgraded all 4 portals to Light Theme (100% English), added PWA Install Web App support, Digital Constitution editor, and Dual PDF Print modes." },
-    { "timestamp": "2026-12-23 16:00", "area": "Rule Book", "change": "Locked 23 Dec 2026 as Single-Item Test Cycle (min 2 X posts/day) and added Remote Sync Mandate to Article 1." },
-    { "timestamp": "2026-12-23 15:46", "area": "Firebase", "change": "Created Free Spark Firebase project (project-golden-star-2026) and connected Golden Star Portals Web App." },
-    { "timestamp": "2026-12-23 15:24", "area": "Platforms", "change": "YouTube SEO/Settings saved, X bio live, Facebook Page created & linked to Instagram Creator account." }
+    {
+      "timestamp": "2026-12-25 00:22",
+      "area": "Structural Overhaul (Administrative Authority + 5 Loops/Day + 10 Articles/Day)",
+      "change": "Completed full structural reorganization ordered by Administrative Authority: (1) Globally renamed 'Governing Body' -> 'Administrative Authority' across both repositories, portals & PDFs; (2) Upgraded Art. 28 to 5 Loops/Day and Art. 29 to 2 Deep-Dive Articles/Loop (10 Articles/Day on bharatlenshq.com); (3) Archived 18 completed Day 1-2 cycle scripts into scripts/archive_cycles/ leaving 7 clean Core Engine scripts including new Zero-Click scripts/website_publish_helper.py; (4) Regenerated 15-page Master Report PDF v2."
+    },
+    {
+      "timestamp": "2026-12-24 22:38",
+      "area": "Article 29 Enacted (Official Website — 5th Platform)",
+      "change": "Enacted Article 29 adding the official Bharat Lens Website (.in/.com + Option A Free Global CDN + Admin Panel + Min 2 deep-dive articles/day) as the 5th Combined Platform (Art. 10 updated). Checking live availability & best first-time INR pricing for bharatlens.in and bharatlens.com."
+    },
+    {
+      "timestamp": "2026-12-24 17:55",
+      "area": "YouTube Advanced Features APPROVED!",
+      "change": "YouTube video verification approved for @BharatLens_HQ! Advanced Features (Related Video cross-linking, Comment Pinning, higher daily upload limits, monetization eligibility) are now ENABLED. Cross-linking Gaganyaan Parts 1-4 & India Power Parts 1-2."
+    },
+    {
+      "timestamp": "2026-12-24 11:21",
+      "area": "Day 2 Loop 4 Step 14 & Day 2 Closeout (4/4 Complete!)",
+      "change": "Day 2 Loop 4 (Cycle 8 — INDIA POWER Part 2: BrahMos-2 Mach 8 Hypersonic) 100% COMPLETE with ZERO human clicks! Live via YT API (3YkeQ0_1Un4, Public, 0 copyright, 8 Shorts total), Meta API FB Reel (122097005511600310) & Infographic (122096999127600310), IG Reel (18130127434931859) & Infographic (18094857086272285), and X 5-Tweet Thread (2135972154328207449, 37 posts). Day 2 (4/4 daily cycles) complete + End-of-Day SSD/RAM cleanup executed."
+    },
+    {
+      "timestamp": "2026-12-24 10:58",
+      "area": "Day 2 Loop 3 Step 14 Confirmation",
+      "change": "Day 2 Loop 3 (Cycle 7 — INDIA POWER Part 1: AMCA 5th-Gen Stealth Fighter) 100% COMPLETE with ZERO human clicks! Live via YT API (oUHSr-BKxl4, Public, 0 copyright), Meta API IG Reel (18242216431321210) & Infographic (18124672514586044), FB Reel (122096996919600310) & Infographic (122096987691600310), and X 5-Tweet Thread (2135966043399159875). Post-loop SSD cleaned; auto-starting Loop 4 in 60s."
+    },
+    {
+      "timestamp": "2026-12-24 10:34",
+      "area": "Score Register (6.2/10 Record!)",
+      "change": "Administrative Authority scored Day 2 Loop 2 (Gaganyaan Part 4 Finale) at 6.2 / 10 (+0.2 jump!). Ordered combined back-to-back Full-Auto Day 2 Loop 3 (AMCA 5th-Gen Stealth Fighter) + Loop 4 (BrahMos-2 Hypersonic)."
+    },
+    {
+      "timestamp": "2026-12-24 10:05",
+      "area": "Day 2 Loop 2 Step 14 — 1st 100% Zero-Click Loop!",
+      "change": "Day 2 Loop 2 (Cycle 6 — Gaganyaan Part 4 Finale: 4 Indian Astronauts & 8G Training) 100% COMPLETE with ZERO human clicks or browser upload prompts! Live via YouTube API v3 (NYsPK221UW8, Public, 0 copyright), Meta Graph API IG Reel (18147468244616150) & IG Infographic (17907573114375127), Meta Graph API FB Reel (122096973435600310) & FB Infographic (1610254515493620_122096965899600310), and X 5-Tweet Thread (2135954847400865843). Post-loop SSD/RAM cleanup executed."
+    },
+    {
+      "timestamp": "2026-12-24 09:38",
+      "area": "4-Platform Zero-Click Auto-Uploaders Complete",
+      "change": "All 4 platforms upgraded to 100% FREE automated publishing: YouTube Data API v3 (UCWS6E9LTivyIf6Zz8FM8BaQ VERIFIED), Meta Graph API v21.0 (FB Page 1610254515493620 + IG 17841437524717606 VERIFIED), and Buffer Free Plan connected for X (@BharatLens_HQ channel 6b2c9a8301be4a856cd673d4). SSD cleaned (+2.06 GB freed -> 145.74 GB free). All documented in HANDOFF.md & synced to GitHub."
+    },
+    {
+      "timestamp": "2026-12-24 08:48",
+      "area": "Score Register (6.0 Milestone!)",
+      "change": "Administrative Authority scored Day 2 Loop 1 (Gaganyaan Part 3) at 6.0 / 10 (+0.05 up from 5.95 / 10 — crossed 6.0 milestone!). Initiated 100% free YouTube Data API v3 Auto-Uploader setup for unattended uploads."
+    },
+    {
+      "timestamp": "2026-12-24 08:43",
+      "area": "Day 2 Loop 1 Step 14 Confirmation",
+      "change": "Day 2 Loop 1 (Cycle 5 — ISRO Gaganyaan Part 3: 1,600°C Re-Entry & 10-Parachute Survival) 100% COMPLETE! Live across YouTube (IryX5udofSU, 60fps 33.92s, 100% Sec. 9 zero-glitch 6-shot hybrid, 0 copyright, ZERO Self-Viewing Trap), X (2135928306528866561, 0-hashtag 5-tweet thread), IG Native Reel (18101734499670369), FB Native Reel (122096929197600310) & 4:5 Infographic (122096929359600310)."
+    },
+    {
+      "timestamp": "2026-12-24 07:47",
+      "area": "Score Register & Section 9 Audit",
+      "change": "Administrative Authority scored Loop 4 at 5.95 / 10 (+0.05 up from 5.9 / 10). Codified 8-page Vyommitra Part 2 Forensic Audit & Human Voice Mastery PDF into QUALITY_BLACKLIST.md Section 9 (Zero scene-gap glitch, phonetic pre-processor, studio EQ+Compressor, rhythmic BGM + targeted SFX, 3-4s shot rotation, Frame-1 hero visual, zero fact-visual contradiction). Marked 30-day roadmap strictly OPTIONAL per Administrative Authority order."
+    },
+    {
+      "timestamp": "2026-12-23 23:11",
+      "area": "Loop 4 Step 14 Confirmation",
+      "change": "Loop 4 (ISRO Vyommitra — Gaganyaan Part 2, 4th & final daily cycle under Art. 28) 100% COMPLETE! Live across YouTube (yg7s1doj_r0, 60fps 25.98s, 40% Real B-Roll + Borderless Captions, 0 copyright, ZERO Self-Viewing Trap), X (2135784755031605667, 0-hashtag 5-tweet thread), IG Native Reel (18669916186011833), FB Native Reel (122096626335600310) & 4:5 Infographic (122096627049600310). 100% of Section 8 Forensic Blueprint implemented."
+    },
+    {
+      "timestamp": "2026-12-23 22:25",
+      "area": "Score Register & Forensic Blueprint",
+      "change": "Administrative Authority scored Loop 3 at 5.9 / 10 (+0.5 up from 5.4 / 10!). Updated Article 26 with Latest-Instruction Supersedes Precedence and codified 8-page Forensic Audit Blueprint into QUALITY_BLACKLIST Section 8 (Zero Self-Viewing Trap, 40% Real B-Roll + 60% Minimal Card, Borderless Captions, 28-34s, Related Video, SEO Filename, 10-Day Viral Topic Bank)."
+    },
+    {
+      "timestamp": "2026-12-23 21:48",
+      "area": "Loop 3 Step 14 Confirmation",
+      "change": "Loop 3 (ISRO Gaganyaan Dec 2026) 100% COMPLETE! Live across YouTube (zZ1JhvbhHEw, 60fps, 0 copyright issues), X (2135765216806019432, 0-hashtag 5-tweet thread), IG Native Reel (17877387864637317), FB Native Reel (122096579361600310) & Infographic (122096577339600310). 100% of Section 7 Postmortem fixes implemented."
+    },
+    {
+      "timestamp": "2026-12-23 19:39",
+      "area": "Article 26 — Loop 2 Postmortem",
+      "change": "Codified 4-page Loop 2 Audit PDF into QUALITY_BLACKLIST.md (Section 7) and permanently fixed harsh slide-change whoosh/riser friction in audio_pro_engine.py (-10dB soft air sweep + audible -19.5dB gentle-ducking BGM). Next cycle locks 100% centered layout, 20-25% larger cards, inline SVG icons only, staggered micro-animations, 20% opacity backdrop, Source tags, and exact G7/CEPA phonetics."
+    },
+    {
+      "timestamp": "2026-12-23 19:31",
+      "area": "Score Register",
+      "change": "Administrative Authority scored Loop 2 at 5.4 / 10 (+0.3 improvement over 5.1 / 10 Test Cycle baseline). Permanently logged in Master Hub Performance Rating Register."
+    },
+    {
+      "timestamp": "2026-12-23 19:25",
+      "area": "Loop 2 Step 14 Confirmation",
+      "change": "Loop 2 100% COMPLETE! YouTube Short published Public (https://www.youtube.com/shorts/MGvafyiwGKo, 60fps, 0 copyright issues, debatable comment posted; pin awaiting 24h Advanced Features approval). All 4 clean platform preview tabs open for Administrative Authority inspection."
+    },
+    {
+      "timestamp": "2026-12-23 19:15",
+      "area": "Loop 2 Launch (Art. 25 & 26)",
+      "change": "Published X Authority Bio + Pinned 0-Hashtag 5-Tweet Thread (2135723892413198639), IG Native 30fps Reel + Custom Cover (18212031439373197), FB Native Mute-Friendly Reel (122096447475600310), and Dark Cinematic 4:5 Infographic on IG & FB (0 copyright issues). YouTube 60fps Short staged in Videos/BharatLens_Ready."
+    },
+    {
+      "timestamp": "2026-12-23 18:12",
+      "area": "Article 28 — Multi-Cycle Rule",
+      "change": "Enacted Article 28 allowing up to 4 full Workflow Cycles per day (remotely editable cap) with upload-first parallel execution priority."
+    },
+    {
+      "timestamp": "2026-12-23 18:03",
+      "area": "Article 27 & X Playbook",
+      "change": "Enacted Article 27 (Mandatory 20-40 daily X replies + 'Twitter Automated Unlimited Comment' mode with 4-hour auto-stop & anti-shadowban human pacing) and codified 3-page X Playbook (0 hashtags, Dark Mode 16:9/4:5 cards, no back-to-back tweets, Native Video, Private Geopolitics List, Authority Bio + Pinned Thread) into QUALITY_BLACKLIST.md."
+    },
+    {
+      "timestamp": "2026-12-23 17:46",
+      "area": "Article 26 — IG & FB Playbook",
+      "change": "Codified 4-page Instagram & Facebook Audit Playbook into QUALITY_BLACKLIST.md: Universal Safe Zone (Top 220/Bottom 520/Right 180/Left 60), 1 Master -> 3 Modular Native Exports (YT 60fps Loop, IG 30fps + 1080x1350 Cover + 3-5 Hashtag SEO Caption, FB Native Upload + 00:00 Mute-Friendly Banner + 15-20% larger font), and Golden 15 Minutes Pinned Comment protocol."
+    },
+    {
+      "timestamp": "2026-12-23 17:27",
+      "area": "Article 26 & Audit PDF",
+      "change": "Enacted Article 26 (Zero-Repeat Error Mandate) and codified all 18 engineering fixes from Administrative Authority's 5-page Audit PDF into QUALITY_BLACKLIST.md (Audio -14 LUFS/SFX/ducking, 480px Safe Zone, Dark Cinematic Shorts theme, SVG flags, no cartoon pen, Seamless Loop, 60fps 15-20Mbps)."
+    },
+    {
+      "timestamp": "2026-12-23 17:04",
+      "area": "Administrative Authority Review",
+      "change": "Test Cycle combined baseline score recorded: 5.1/10. Mandatory Day-2 upgrades locked (Art. 14/22): natural human-cadence audio overhaul (studying top Hindi Reels/Shorts rhythm), pro PPT/digital-pen animation upgrade, and X 9/10+ upgrade."
+    },
+    {
+      "timestamp": "2026-12-23 16:57",
+      "area": "Step 14 Confirmation",
+      "change": "Test Cycle 100% COMPLETE! YouTube Short published (https://www.youtube.com/shorts/sPNyn3hlIEE), all 4 platform preview tabs verified live, and Easy Upload folder (OneDrive/Videos/BharatLens_Ready) configured."
+    },
+    {
+      "timestamp": "2026-12-23 16:42",
+      "area": "Rule Book & Portals",
+      "change": "Added Article 25 (Full-Auto Mode / Skip-Review Mandate), added Master Reference PDF download buttons to Master Hub, and added Date-Wise Categorization + Art. 24 auto-sync to Review Portal."
+    },
+    {
+      "timestamp": "2026-12-23 16:39",
+      "area": "Test Cycle Launch",
+      "change": "Published X Post #1 & #2 (@BharatLens_HQ) and crossposted 41.44s Reel v2 + Infographic to Facebook & Instagram via Meta Business Suite (0 copyright issues)."
+    },
+    {
+      "timestamp": "2026-12-23 16:00",
+      "area": "Portals & PWA",
+      "change": "Upgraded all 4 portals to Light Theme (100% English), added PWA Install Web App support, Digital Constitution editor, and Dual PDF Print modes."
+    },
+    {
+      "timestamp": "2026-12-23 16:00",
+      "area": "Rule Book",
+      "change": "Locked 23 Dec 2026 as Single-Item Test Cycle (min 2 X posts/day) and added Remote Sync Mandate to Article 1."
+    },
+    {
+      "timestamp": "2026-12-23 15:46",
+      "area": "Firebase",
+      "change": "Created Free Spark Firebase project (project-golden-star-2026) and connected Golden Star Portals Web App."
+    },
+    {
+      "timestamp": "2026-12-23 15:24",
+      "area": "Platforms",
+      "change": "YouTube SEO/Settings saved, X bio live, Facebook Page created & linked to Instagram Creator account."
+    }
   ],
   "reports": [
+    {
+      "id": "RPT-003",
+      "date": "2026-12-25",
+      "title": "Day 3 Morning Combined 5-Platform Live Analytics (Including bharatlenshq.com)",
+      "summary": "Combined 5-Platform Reach: 1,922+ Views/Visits in first 48h! YouTube: 221 Realtime Views (+1 Sub, AMCA Stealth 120 views & 5 likes, 42.8% Stayed-to-Watch, 14.3% Thumbnail CTR, 1.4h Watch Time). Facebook: 986 Views (918 Viewers, 100% Non-Followers, 34m20s Watch Time). Instagram: 516 IG Views / 736 Cross-Platform Views (459 Reach, 100% Non-Followers, AMCA 115 & BrahMos-2 106). X: 37 Posts (0 Followers — needs Art. 27 engagement push). Official Website (bharatlenshq.com via Cloudflare Last 24h): 159 Visits, 179 Pageviews, 1.49k Requests, 33.52 MB served, 23.86% Cached, 13 Threats Blocked, 0.00% 5xx errors! Action Needed: (1) Enable Cloudflare Web Analytics + Google Search Console for exact Website CTR & Search Clicks, (2) Refresh Meta Graph API Token to Permanent Page Token before Day 3 Loop 1."
+    },
     {
       "id": "RPT-004",
       "date": "2026-12-24",
       "stage": "Day 2 Step 3 — Live Overnight Combined Platform Analytics (490+ Organic Views!)",
       "summary": "OVERNIGHT LIVE METRICS (Day 1 -> Day 2, 0 Copyright Claims): TOTAL ~490+ organic views on a 0-follower brand-new account! (1) YOUTUBE SHORTS: 72 total views, 26 engaged views, 40.0% Stayed-to-Watch — Loop 3 Gaganyaan leads at 45 views, Loop 2 EU Trade = 14 views, Cycle 1 UNSC = 7 views, Loop 4 Vyommitra = 6 views (Advanced Features still Pending 24h review). (2) INSTAGRAM NATIVE REELS: Loop 4 Vyommitra DOUBLED Loop 3! Hit 94 views, 87 reach, 10m 14s watch time (7s avg vs 5s on Loop 3's 46 views). (3) FACEBOOK NATIVE REELS: Loop 3 Gaganyaan hit 206 views (194 viewers) & Loop 4 Vyommitra hit 74 views (73 viewers). (4) X (@BharatLens_HQ): 17 posts live, 2-3 views on new threads (cold-start). DAY 2 ACTION (Art. 25 Full-Auto + Sec. 9): Launch Gaganyaan Part 3 (1,600°C Re-Entry & 10-Parachute Survival) with 6-shot 4s B-Roll rotation, zero scene-gap glitch, dynamic prosody + Studio Warmth EQ (-14 LUFS) + 114 BPM rhythmic BGM.",
-      "metrics": { "youtubeSubs": 0, "xFollowers": 0, "igFollowers": 0, "fbFollowers": 0 }
+      "metrics": {
+        "youtubeSubs": 0,
+        "xFollowers": 0,
+        "igFollowers": 0,
+        "fbFollowers": 0
+      }
     },
     {
       "id": "RPT-003",
       "date": "2026-12-23",
       "stage": "Loop 3 Step 3 — Live Combined Platform Report (Post-Loop-2)",
       "summary": "LIVE METRICS: YouTube Short #1 (sPNyn3hlIEE) = 5 views; Loop 2 Short #2 (MGvafyiwGKo) = 6 views, 1 comment. X (@BharatLens_HQ) = Pinned Thread Tweet 1/5 hit 10 views (Cycle 1 posts at 11 & 13 views). Instagram (@bharatlens_hq) = Loop 2 Native 30fps Reel hit 3 views (100% Non-followers vs 0 on Cycle 1 crosspost!) + Infographic 1 view. Note: YouTube Studio needs Switch Account -> Bharat Lens & Meta Business Suite needs re-login after restart.",
-      "metrics": { "youtubeSubs": 0, "xFollowers": 0, "igFollowers": 0, "fbFollowers": 0 }
+      "metrics": {
+        "youtubeSubs": 0,
+        "xFollowers": 0,
+        "igFollowers": 0,
+        "fbFollowers": 0
+      }
     },
     {
       "id": "RPT-002",
       "date": "2026-12-23",
       "stage": "Loop 2 Step 3 — Post-Cycle-1 Live Analytics & Audit Report",
       "summary": "LIVE METRICS (~1.5h after Cycle 1): YouTube Short (sPNyn3hlIEE) = 5 views, 60.0% Stayed to Watch / 40.0% Swiped Away, Copyright 100% CLEAR (No claims). X (@BharatLens_HQ) = 5 + 4 impressions (Cold Start + hashtag suppression confirmed). FB & IG Infographic = 2 views each; UNSC Reel = 0 views (crosspost cold start). ACTION (Art. 25 Full-Auto + Art. 26 Zero-Repeat): Loop 2 switches 100% to Dark Cinematic 3-Native-Version pipeline, -14 LUFS + BGM ducking + SFX, Universal Safe Zone (Bottom 520px), 0-hashtag X Flagship 5-Tweet Thread + Authority Bio.",
-      "metrics": { "youtubeSubs": 0, "xFollowers": 0, "igFollowers": 0, "fbFollowers": 0 }
+      "metrics": {
+        "youtubeSubs": 0,
+        "xFollowers": 0,
+        "igFollowers": 0,
+        "fbFollowers": 0
+      }
     },
     {
       "id": "RPT-001",
       "date": "2026-12-23",
       "stage": "Pre-Launch Full System Checkup & Test Cycle Lock",
       "summary": "All 4 Combined Platforms (YouTube, X, Instagram Creator, Facebook Page) are active and linked. All 4 Light-Theme PWA Portals, Digital Constitution Rule Book, Firebase Spark config, and 30+ local studio tools are verified. Today (23 Dec 2026) is locked for the Test Cycle.",
-      "metrics": { "youtubeSubs": 0, "xFollowers": 0, "igFollowers": 0, "fbFollowers": 0 }
+      "metrics": {
+        "youtubeSubs": 0,
+        "xFollowers": 0,
+        "igFollowers": 0,
+        "fbFollowers": 0
+      }
     }
   ],
   "adminItems": [
