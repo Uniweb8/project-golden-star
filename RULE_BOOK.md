@@ -137,7 +137,7 @@
 
 ## Chapter 28: Multi-Cycle Daily Execution & Editable Daily Cap
 - **Not Limited to Once Daily:** The 14-Step Workflow Order is not restricted to a single run per day. The Administrative Authority (Human / Umang) may issue multiple daily orders to run multiple full production-and-upload cycles on the same day.
-- **Default Constitutional Cap (4 Cycles/Day):** A maximum of **4 complete Workflow Cycles per calendar day** is permitted by default (to preserve craft quality, prevent platform spam-throttling, and maintain healthy 3–4 hour spacing between posts).
+- **Default Constitutional Cap (5 Cycles/Day):** A maximum of **5 complete Workflow Cycles per calendar day** is permitted by default (to preserve craft quality, prevent platform spam-throttling, and maintain healthy 3-hour spacing between posts).
 - **Remotely Editable Cap:** The Administrative Authority holds sole authority to increase or decrease this daily cycle cap at any time via the Digital Constitution portal.
 - **Upload-First Parallel Execution:** Whenever multiple tasks run (including X engagement), Antigravity shall prioritize completing scheduled content uploads FIRST (leveraging parallel agents where appropriate), followed by strategic engagement/replies.
 
@@ -148,7 +148,8 @@
 - **Status:** Enacted by Administrative Authority (24 Dec 2026) — Expands **Article 10 (Combined Platform)** from 4 to **5 Active Platforms** (`YouTube`, `X`, `Instagram`, `Facebook`, **`Official Bharat Lens Website`**).
 - **Sovereign Control:** Final ownership and authority over Domain Name, Registrar, DNS, Hosting, Admin Panel, Editorial Policy, and Future Upgrades remain **100% with the Administrative Authority (Human / Umang)**.
 - **Architecture (Option A — Smart Zero-Waste Budget):** Custom professional domain (**1st Preference: `.in`**, **2nd Preference: `.com`** — strictly NO `.org` or low-trust TLDs) + **₹0 Free Global CDN Hosting** (Vercel / Cloudflare Pages, Auto-SSL HTTPS, GitHub Auto-Deploy) + dedicated **Admin Panel** for remote regulation.
-- **Mandatory Daily Content Standard:** **2 deep-dive analytical articles per loop × 5 loops/day = 10 deep-dive articles per day** on `https://bharatlenshq.com` — NOT mere breaking news, but **Wikipedia-grade depth + *The Hindu*-style editorial analysis**, interactive charts, series hubs, downloadable infographics, live audience debate polls, and Google Discover / AdSense SEO optimization (auto-published via `scripts/website_publish_helper.py`).
+- **Mandatory Daily Content & Store Standard (Updated 25 Dec 2026):** **2 deep-dive analytical articles + 1 BharatLens HQ Store Product per loop × 5 loops/day = 10 deep-dive articles + 5 Store Products per day** on `https://bharatlenshq.com` — combining Wikipedia-grade depth, *The Hindu*-style editorial analysis, downloadable Study Notes PDFs, Software templates, Hard Copy printed books/notes (couriered by Umang), Miscellaneous Services, Tiered Memberships, Donate for Improvement, Strategic Funding, and Razorpay Payment Gateway integration (auto-published via `scripts/website_publish_helper.py`).
+- **Official Store Branding Rule:** Always use **`BharatLens HQ Store`** (never generic "BharatLens Store") to maintain unmistakable brand distinctiveness.
 - **Permanent Backup Mandate:** Every website detail (domain, registrar, DNS, hosting, repository, Admin Panel structure, and update history) must be permanently saved across `RULE_BOOK.md`, `data/golden_star_state.json`, `HANDOFF.md`, GitHub, and a local Keepsake Backup PDF so zero context is ever lost across chats.
 
 ### Year-1 Financial Risk & Capital Recovery Mandate (Added to Article 4 & Article 29 — 24 Dec 2026)
@@ -176,6 +177,6 @@
 - **Zero Secret / API Key Leak Rule:** All OAuth client secrets, YouTube/Meta/API tokens, and passwords must reside strictly inside `.secrets/` (gitignored) and NEVER be committed to GitHub or embedded in client-side HTML/JS. Admin Panel authentication uses local SHA-256 hashing with zero hardcoded passcodes.
 - **Financial & Legal Name Alignment:** Whenever setting up monetization/payout profiles (Google AdSense, YouTube Payouts, Meta Payouts, Domain Ownership, Trademark), always confirm and use the Administrative Authority's legal PAN/Bank name (**`Umang Kumar`**) after explicit confirmation from the Administrative Authority.
 
-### 6-Month Corporate & Brand-Protection Trigger (Added to Article 4 — 24 Dec 2026)
-- **Trigger Condition:** Combined monthly income across all 5 platforms crosses **₹5,000+ / month** within 6 months.
-- **Triggered Action:** Immediately register **MSME / Udyam** (Govt. of India, ₹0) and file **Official Trademark & Logo Claim** (`Bharat Lens` — Class 41/35) under Legal Owner **Umang Kumar**. Deferred until trigger is reached so zero early capital is tied up.
+### 6-Month Corporate & Brand-Protection Trigger + 1-Month 50,000 Visits Play Store App Goal (Article 4 — Updated 25 Dec 2026)
+- **1-Month Traffic Target (Deadline: 31 January 2027):** Reach **50,000+ website visits/users** on `https://bharatlenshq.com` by **31 January 2027** → Immediately triggers Official Google Play Store App budget & build approval from Administrative Authority (Umang Kumar), independent of interim revenue!
+- **6-Month Corporate Trigger:** Combined monthly income across all 5 platforms crosses **₹5,000+ / month** within 6 months → Immediately register **MSME / Udyam** (Govt. of India, ₹0) and file **Official Trademark & Logo Claim** (`BharatLens HQ` — Class 41/35) under Legal Owner **Umang Kumar**. Deferred until trigger is reached so zero early capital is tied up.

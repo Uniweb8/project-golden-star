@@ -4,8 +4,8 @@
   "handle": "@BharatLens_HQ",
   "administrativeAuthority": "Human (Umang)",
   "assistantadministrativeAuthority": "Antigravity",
-  "lastUpdated": "2026-12-25T08:52:00+05:30",
-  "grapStage": "DAY 3 MORNING REPORT LIVE (5 Platforms Audited — 1,922+ Combined Views/Visits across YT + FB + IG + X + bharatlenshq.com!) — Awaiting Day 3 Loop 1 Order",
+  "lastUpdated": "2026-12-25T14:15:00+05:30",
+  "grapStage": "BHARATLENS HQ v2.0 LAUNCH — Porcelain Light Theme, BharatLens HQ Store (4 Categories, 16 Products, 6 Study Notes PDFs), Firebase Auth, Razorpay KYC Policies & Funnel Analytics!",
   "platforms": [
     {
       "name": "YouTube",
@@ -63,9 +63,9 @@
     {
       "id": "ART-04",
       "artNo": "Article 4",
-      "title": "Mid-Term Goals, ₹15K Recovery & 6-Month Corporate Trigger",
+      "title": "Mid-Term Goals, ₹15K Recovery, 50K Visits App Goal & 6-Month Corporate Trigger",
       "category": "Goals",
-      "content": "Mandatory Year-1 Break-Even Benchmark: Recover 100% of Administrative Authority's INR 15,000 Year-1 capital across all 5 Combined Platforms (Website AdSense + YouTube + FB/IG + X). 6-MONTH CORPORATE TRIGGER: Once combined monthly income reaches INR 5,000+/month within 6 months, immediately initiate MSME/Udyam Registration (Govt. of India, ₹0) + Official Trademark & Logo Claim (Class 41/35) under Legal Owner Umang Kumar. Deferred until trigger is met to protect capital."
+      "content": "Mandatory Year-1 Break-Even: Recover 100% of INR 15,000 capital across all 5 Combined Platforms. 1-MONTH TRAFFIC GOAL (Deadline: 31 Jan 2027): Reach 50,000+ website visits/users on bharatlenshq.com -> immediately triggers Official Google Play Store App budget & build! 6-MONTH CORPORATE TRIGGER: At INR 5,000+/month combined income within 6 months -> register Govt. of India MSME/Udyam (INR 0) + Official Trademark & Logo Claim (Class 41/35) under Legal Owner Umang Kumar."
     },
     {
       "id": "ART-05",
@@ -233,14 +233,14 @@
       "artNo": "Article 28",
       "title": "Multi-Cycle Daily Execution & Editable Cap (Max 5 Loops/Day)",
       "category": "Daily Operations",
-      "content": "Workflow Order is not limited to once per day. Administrative Authority may trigger up to 5 full production-and-upload loops per day (cap remotely editable in Digital Constitution). Each loop covers all 5 Combined Platforms (YouTube, X, Instagram, Facebook, and 2 deep-dive articles on bharatlenshq.com = 10 articles/day across 5 loops). Priority: complete primary content uploads first via Zero-Click APIs, then engagement/replies."
+      "content": "Administrative Authority may trigger up to 5 full production-and-upload loops per day across all 5 Combined Platforms. Each loop adds 2 deep-dive articles + 1 BharatLens HQ Store product (10 Articles + 5 Store Products/day across 5 loops)."
     },
     {
       "id": "ART-29",
       "artNo": "Article 29",
-      "title": "Official Bharat Lens Website (5th Platform, Admin Panel & 10 Articles/Day)",
+      "title": "Official BharatLens HQ Website & Store (5th Platform, 10 Articles + 5 Products/Day)",
       "category": "Website",
-      "content": "Establishes https://bharatlenshq.com (100% owned by Administrative Authority + ₹0 Free Cloudflare CDN hosting) as the 5th Combined Platform. Final sovereign control over domain, DNS, Admin Panel, editorial policy, and future upgrades rests 100% with Administrative Authority (Umang Kumar). Mandatory daily quota: 2 deep-dive analytical articles per loop × 5 loops/day = 10 deep-dive articles/day combining Wikipedia-grade depth, The Hindu-style editorial rigor, interactive charts, series hubs, infographics, live polls, and Google Discover/AdSense SEO. Auto-published via scripts/website_publish_helper.py; all details backed up in RULE_BOOK.md, HANDOFF.md, GitHub, and Keepsake PDF."
+      "content": "Establishes https://bharatlenshq.com + BharatLens HQ Store (4 Categories: Software, Soft Digital Products, Hard Copy & Physical Products, Miscellaneous Services), Firebase Auth (Email Verification + Google 1-Click), Tiered Memberships, Donate & Strategic Funding, Razorpay Payment Gateway, Email Lead Capture & Customer Funnel Analytics as the 5th Combined Platform. Daily quota: 2 Deep-Dive Articles + 1 Store Product per loop (10 Articles + 5 Products/day across 5 loops). Always brand store as BharatLens HQ Store."
     },
     {
       "id": "ART-30",
@@ -727,6 +727,11 @@
     }
   ],
   "historyLog": [
+    {
+      "timestamp": "2026-12-25 14:15 IST",
+      "area": "BharatLens HQ v2.0 Commercial Upgrade",
+      "change": "Built Porcelain Light-Theme BharatLens HQ v2.0: BharatLens HQ Store (4 categories, 16 SKUs, 6 A4 Study Notes PDFs, 2-page PDF preview & Interactive Software demo), Firebase Auth + User Dashboard, 5 Razorpay KYC Policy Pages, Tiered Memberships, Donate & Strategic Funding, Email Lead Capture & Funnel Analytics Admin tab. Updated Art. 4 (50K visits by 31 Jan 2027 -> Play Store App) and Art. 28/29 (2 Articles + 1 Store Product/loop)."
+    },
     {
       "timestamp": "2026-12-25 08:52 IST",
       "area": "Score Register & Growth Freehand",
