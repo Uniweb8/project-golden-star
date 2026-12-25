@@ -183,3 +183,7 @@
 5. **Visual-First + Native Poll Format:** Plain-text threads from a new account get throttled. Every loop MUST publish high-contrast **4:5 / 16:9 native infographics or debate polls** on `@BharatLens_HQ` (native visuals & polls get 5×–10× stronger algorithmic discovery than plain text!).
 6. **Zero-Link Main Tweet Rule (Anti-Throttle):** X's algorithm suppresses main tweets containing external URLs. Always put the `https://bharatlenshq.com` deep-dive link in **Reply #2** (never in Tweet #1!).
 7. **Pinned Flagship Authority Post & Cross-Platform Funnel:** Keep our strongest visual/data thread pinned at the top of `@BharatLens_HQ` (AMCA 5th-Gen Stealth Pinned!) and funnel real followers from `bharatlenshq.com` 1-click X Share buttons, YouTube descriptions, and manual authentic engagement by Umang when desired.
+
+### 10.3 Instagram Reels Meta Graph API Zero-Fail Encoding Spec (25 Dec 2026)
+8. **NEVER Export `yuvj420p` or `>4.5 Mbps` for Instagram Reels:** Piping PNG frames into FFmpeg without `-pix_fmt yuv420p` creates `yuvj420p` (JPEG full-range YUV), and CRF-only renders can spike above `5 Mbps` — causing Meta Graph API container `status_code: ERROR` (code `2207027` / `9007`).
+9. **Mandatory First-Try IG Reels FFmpeg Flag Set:** Always encode IG Reels with `-c:v libx264 -profile:v main -level 4.0 -pix_fmt yuv420p -r 30 -g 60 -b:v 4200k -maxrate 4500k -bufsize 9000k -c:a aac -ac 2 -ar 48000 -b:a 128k -movflags +faststart` and upload via direct no-redirect HTTPS CDN (`catbox.moe` → `meta_auto_upload.py --ig-reel-url`).
