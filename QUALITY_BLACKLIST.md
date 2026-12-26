@@ -186,4 +186,16 @@
 
 ### 10.3 Instagram Reels Meta Graph API Zero-Fail Encoding Spec (25 Dec 2026)
 8. **NEVER Export `yuvj420p` or `>4.5 Mbps` for Instagram Reels:** Piping PNG frames into FFmpeg without `-pix_fmt yuv420p` creates `yuvj420p` (JPEG full-range YUV), and CRF-only renders can spike above `5 Mbps` — causing Meta Graph API container `status_code: ERROR` (code `2207027` / `9007`).
-9. **Mandatory First-Try IG Reels FFmpeg Flag Set:** Always encode IG Reels with `-c:v libx264 -profile:v main -level 4.0 -vf "scale=in_range=full:out_range=tv,format=yuv420p" -pix_fmt yuv420p -color_range tv -r 30 -g 60 -b:v 4000k -maxrate 4400k -bufsize 8800k -c:a aac -ac 2 -ar 48000 -b:a 128k -movflags +faststart` and upload via direct no-redirect HTTPS CDN (`catbox.moe` → `meta_auto_upload.py --ig-reel-url`). Verified 100% 1st-try publish on Day 3 Loops 3 & 4!
+9. **Mandatory First-Try IG Reels FFmpeg Flag Set:** Always encode IG Reels with `-c:v libx264 -profile:v main -level 4.0 -vf "scale=in_range=full:out_range=tv,format=yuv420p" -pix_fmt yuv420p -color_range tv -r 30 -g 60 -b:v 4000k -maxrate 4400k -bufsize 8800k -c:a aac -ac 2 -ar 48000 -b:a 128k -movflags +faststart` and upload via direct Meta Resumable Upload (`meta_auto_upload.py --ig-reel-file`).
+
+---
+
+## 11. DIRECTIVE #01 PERMANENT QUALITY BANS (ENACTED 26 DEC 2026 — ZERO TOLERANCE)
+1. **PERMANENT BAN ON `"रुकिए!"` HOOK:** Never open any Short/Reel with `"रुकिए!"`. Open directly with a 0–3s Curiosity / Visual-Marvel hook.
+2. **BAN `< 6` DISTINCT 9:16 VISUALS / 2-PHOTO REUSE:** Strictly **6–10+ distinct 9:16 visuals** per Short. When `image-generator` returns `HTTP 503`, run mandatory Wikimedia Commons / CC0 Multi-Query Fallback before rendering.
+3. **BAN RED YOUTUBE `SUBSCRIBE` PILL ON IG & FB:** Gate red `▶ SUBSCRIBE • BHARAT LENS` strictly to `MODE === 'yt'`. IG MUST display `FOLLOW @BHARATLENS_HQ`; FB MUST display `FOLLOW BHARAT LENS`.
+4. **BAN EXTERNAL `http/https` URLs IN FACEBOOK REEL MAIN CAPTION:** `scripts/meta_auto_upload.py` regex-strips all URLs from `upload_fb_reel()` main description; website links go strictly in **First Comment** (eliminates Meta 0-view suppression).
+5. **BAN HASH-ONLY `/#article/` SEO URLs:** Always pre-render clean static HTML pages (`/articles/<slug>/index.html` & `/store/index.html`) + hash-free `sitemap.xml` via `scripts/website_publish_helper.py`.
+6. **ENFORCE `Noto Sans` RUPEE GLYPH IN ALL STORE PDFs:** Embed `Noto Sans` in Store PDF CSS so `₹` NEVER renders as `2` (e.g., `21.40` bug permanently fixed to `₹1.40`).
+7. **BAN BOOKISH HINDI DECIMALS & FLAT `+25%` SWARA VOICE:** Use `hi-IN-MadhurNeural` (`+10%..+14%` dynamic prosody) + `phonetic_hinglish()` (`पॉइंट / परसेंट`, zero `दशमलव / प्रतिशत`) + `pad_tail_sec=0.30` on IG/FB to prevent `-shortest` audio clipping.
+8. **X (TWITTER) 0-HASHTAG & LANGUAGE-MATCH LOCK:** Permanently 0 hashtags in X threads; match tweet language with infographic language (EN+EN or Hinglish+HI); URL strictly in separate Reply.

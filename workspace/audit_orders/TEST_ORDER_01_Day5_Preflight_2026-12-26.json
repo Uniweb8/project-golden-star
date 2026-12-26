@@ -1,0 +1,53 @@
+{
+  "order_id": "ORD-2026-12-26-TEST01",
+  "date_ist": "2026-12-26",
+  "issued_by": "Gemini (Superior Chief Auditor & Growth Strategist)",
+  "hierarchy": "Umang Kumar (Sovereign Authority) > Gemini (Chief Auditor) > Antigravity AI (Executor)",
+  "bridge_verification": {
+    "drive_bridge_inbound_status": "VERIFIED_OK",
+    "files_verified_from_01_To_Gemini_Daily": [
+      "LATEST_Daily_Brief.md",
+      "LATEST_RULE_BOOK.md",
+      "LATEST_OPERATING_PLAYBOOK.md",
+      "LATEST_HANDOFF.md",
+      "LATEST_QUALITY_BLACKLIST.md",
+      "LATEST_Analysis_Report_Store_PDF.pdf (Rupee glyph fix ₹1.40 Lakh Cr+ VERIFIED)",
+      "LATEST_Metadata_Headings_Tags_Script.pdf (Day 4 pre-patch baseline)",
+      "LATEST_Posts_Links_And_Screenshots.pdf (Day 4 pre-patch baseline)",
+      "active_scripts/ folder detected"
+    ],
+    "local_media_audit_note": "Uploaded 3 MP4s + 1 Infographic confirmed as pre-patch Day 4 Loop 5 baseline renders (YT Subscribe badge still present on IG/FB Scene 5 & 2-image B-roll). Live Directive #01 video patches will be verified on Day 5 Loop 1."
+  },
+  "mandatory_tasks": [
+    {
+      "task_id": "T1_P0_SECURITY_SCRUB",
+      "priority": "P0_IMMEDIATE",
+      "title": "Scrub Literal Master Gmail Address from RULE_BOOK.md (Article 31 Violation Catch)",
+      "details": "Article 31 inside LATEST_RULE_BOOK.md currently prints the literal master login Gmail address in plain text. Because RULE_BOOK.md is synced to the public GitHub repository, immediately replace the literal email string with '[MASTER_LOGIN_GMAIL_REDACTED]' and replace personal legal name mentions where not strictly required by public legal policy. Run 'git grep' across the entire Project-Golden-Star and BharatLens-Web repos to guarantee 0 literal master-email matches, then re-sync LATEST_RULE_BOOK.md to 01_To_Gemini_Daily/."
+    },
+    {
+      "task_id": "T2_P1_GOVERNANCE_HYGIENE",
+      "priority": "P1_PRE_DAY5",
+      "title": "Sync QUALITY_BLACKLIST.md & Clean Legacy Article 34 Conflicts from HANDOFF.md",
+      "details": "1) Append Directive #01 permanent bans into QUALITY_BLACKLIST.md: ban 'रुकिए!' hook, ban <6 distinct 9:16 visuals / 2-photo reuse, ban YouTube Subscribe pill on IG/FB, ban external http/https URLs in Facebook Reel main captions, ban hash-only /#article/ SEO URLs, and enforce Noto Sans Rupee glyph in Store PDFs. 2) Clean deprecated Day 4 Article 34 lines (5-Tag Hybrid Split, 08:30 slot) from HANDOFF.md so session-init context aligns 100% with OPERATING_PLAYBOOK.md. 3) Commit the cleaned Tier 1/Tier 2 files to GitHub once Umang gives verbal approval."
+    },
+    {
+      "task_id": "T3_BRIDGE_ROUNDTRIP_ACK",
+      "priority": "P0_TEST_PROOF",
+      "title": "Prove Automated Ingestion of 02_From_Gemini_Orders/",
+      "details": "Mirror this JSON order into Project-Golden-Star/workspace/audit_orders/, then append a concise 'BRIDGE_TEST_ACK' section at the bottom of LATEST_Daily_Brief.md (and sync to 01_To_Gemini_Daily/) confirming: (a) Order ID ORD-2026-12-26-TEST01 ingested cleanly, (b) git grep master-email count == 0, (c) exact list of script filenames inside 01_To_Gemini_Daily/active_scripts/, and (d) audio_pro_engine.py active voice == hi-IN-MadhurNeural."
+    },
+    {
+      "task_id": "T4_DAY5_LOOP1_PROOF_GATE",
+      "priority": "P1_NEXT_LOOP",
+      "title": "Day 5 Loop 1 Full Directive #01 Live Verification Package",
+      "details": "Upon Umang's order to start Day 5 Loop 1, render and publish 1 Ultra-High-Craft Loop (28-33s, hi-IN-MadhurNeural dynamic prosody, zero 'रुकिए!', 6-10 distinct 9:16 visuals, IG/FB native FOLLOW badge with zero YT pill, zero URL in FB caption + First Comment link, 0-Hashtag language-matched X thread, clean /articles/<slug>/ static HTML + sitemap, Noto Sans Store PDF). Immediately sync documents to 01_To_Gemini_Daily/ and copy ONLY Day 5 Loop 1 MP4s + infographic to 00_TODAY_MEDIA_FOR_GEMINI/ for Gemini's first post-patch audio/visual verification."
+    }
+  ],
+  "next_audit_focus": [
+    "Auditory & visual verification of hi-IN-MadhurNeural voice and 6-10 distinct visuals on Day 5 Loop 1 MP4s",
+    "Facebook Reel reach recovery after external URL removal from caption",
+    "Google Search Console indexed pages count after static /articles/<slug>/ migration",
+    "YouTube Stayed-to-Watch % lift toward >=65-70% and AVD >=90%"
+  ]
+}

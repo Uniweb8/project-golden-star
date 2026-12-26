@@ -58,7 +58,7 @@
 - All original BharatLens HQ assets (articles, scripts, videos, audio, infographics, website) are protected under the **Indian Copyright Act, 1957 & DMCA** (`© 2026 BharatLens HQ. All Rights Reserved.`). Unauthorized copying/re-uploading triggers immediate DMCA takedown & legal action.
 
 ## Article 31: Cybersecurity, Anti-Hacking & Zero-Master-Email-Leak (STRICT)
-- Master login Gmail (`adityarajput07delhi@gmail.com`), personal legal name (`Umang Kumar`), personal phone/WhatsApp, and API secrets must **NEVER** appear on public website HTML, social bios/descriptions, or git-tracked files.
+- Master login Gmail (`[MASTER_LOGIN_GMAIL_REDACTED]`), personal legal name of the owner, personal phone/WhatsApp, and API secrets must **NEVER** appear on public website HTML, social bios/descriptions, or git-tracked files.
 - Public communications exclusively use departmental domain emails (`contact@`, `partnerships@`, `legal@bharatlenshq.com`). All credentials live strictly inside gitignored `.secrets/`.
 
 ## Article 33 (Amended 26 Dec 2026): Research Department — Immediate Cloud Sync & 48h Local Media Window
