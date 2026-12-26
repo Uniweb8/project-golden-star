@@ -3,16 +3,16 @@
 
 ---
 
-## 1. Active Brand Voice & Audio Mastering (`scripts/audio_pro_engine.py`)
-- **Official Brand Voice:** `hi-IN-MadhurNeural` (Edge-TTS, ₹0, 5.93 GB RAM safe — `Claribel Dervla` & `hi-IN-SwaraNeural` retired).
-- **Dynamic Documentary Prosody (`SCENE_PROSODY`):**
-  - Scene 1 (Hook): `rate="+14%"`, `pitch="+2Hz"`
-  - Scenes 2–5 (Body): `rate="+10%"`, `pitch="+0Hz"` to `"-2Hz"`
-  - Scene 6 (CTA / Loop): `rate="+12%"`, `pitch="+1Hz"`
-- **Phonetic Pre-Processor (`phonetic_hinglish()`):** Zero bookish Hindi (`"दशमलव/प्रतिशत"` banned → always `"पॉइंट / परसेंट"`, `"पी-एम" → "पीएम"`).
-- **Hook Ban:** `"रुकिए!"` permanently banned. Open every Short directly with a 0–3s Curiosity / Visual-Marvel hook.
-- **Audio Mastering:** 48 kHz mono/stereo, Studio EQ + Compressor + Sidechain Auto-Ducking BGM (`-21 dB`) + Soft SFX (`-10 dB`) → `-14 LUFS / -1.0 dBTP`.
+## 1. Active Brand Voice, Audio Mastering & Mandatory 2-Stage Neutral Audit Gate
+- **Official Brand Voice (Upgraded 26 Dec 2026 per Umang Directive):** **`Cartesia AI` (`sonic-3`, Hindi voice `Anuj — Engaging Narrator` / `Siya — Bright Conversationalist`, Free Tier `₹0`, credentials in gitignored `.secrets/cartesia_config.json`)** — 100% natural, expressive human-like storytelling delivery at **`1.10x–1.12x` native Cartesia speed** (zero FFmpeg `atempo` warping, zero artificial hyphens like `जी-पी-यू`) for crisp `28–33s` Shorts-feed energy.
+- **Post-Processing Chain (Iw4Api-sWiA Standard):** Studio EQ/De-reverb + Aggressive micro-pause removal (`>0.10s` silences trimmed for crisp energetic conversational pacing) + Sidechain Auto-Ducking BGM (`-21 dB`) + Soft SFX (`-10 dB`) → Loudness Normalization **`-14 LUFS / -1.0 dBTP`**.
+- **Hook Ban:** `"रुकिए!"` permanently banned. Open every Short directly with an energetic 0–3s Curiosity / Edutainment Visual-Marvel hook.
 - **Tail Padding:** YouTube seamless loop `<= 0.05s` silence; IG & FB `pad_tail_sec=0.30` + `total_frames = int(round((dur + 0.35) * capture_fps))` so final spoken words NEVER clip under `-shortest`.
+- **MANDATORY 2-STAGE NEUTRAL SUBAGENT AUDIT GATE (VIDEO, SOCIAL & STORE PDF — ZERO BYPASS):** Before ANY video, social post, or ₹29 Store PDF is delivered or uploaded, (1) invoke **Neutral Critic Subagent #1** to audit all 6 dimensions brutally; (2) fix ALL reported flaws; (3) invoke **Independent Verifier Subagent #2** to verify the upgraded V2 asset passes `>= 8.5/10`.
+- **Platform Visual Design Engine & Mass-Viral Typography (Upgraded 26 Dec 2026 per Umang Directive):** Use **Canva Pro (`canva_canva` MCP)** + **Anti-Ad / Anti-Professor Creator Formula** (*The Tatva / Brut / Finshots* — bright top 65% photo/human emotion, bottom-only soft fade, yellow highlighter brush, hand-drawn arrows, max 7–10 words on Cover, **ZERO pitch-black SaaS ad boxes!**).
+  - **Locked Viral Fonts:** Hindi = **`Baloo 2 ExtraBold` / `Teko Bold` / `Anek Devanagari ExtraBold`** (`Hind` body); English = **`Poppins Black` / `Montserrat Black` / `Anton`** (`Inter` body).
+  - **Chai-Tapri Copywriting Test:** Translate all policy/tech jargon into everyday Indian/student impact (e.g., *"₹65 में Supercomputer — छात्रों के लिए क्या बदलेगा?"*, never academic *"Sovereign Compute Outlay"*).
+  - **Canva Multi-Platform Workflow:** Build Master in IG/FB `1080×1350` → batch resize via Canva `resize-design` to X `1600×900` & YouTube Thumbnail `1280×720`.
 
 ---
 
@@ -30,10 +30,10 @@
 ## 3. Platform-Specific Publishing, SEO & Scheduling Matrix (100% Zero-Permission API Stack)
 | Platform | Automation Script | Category / Format / Hashtags | Scheduling & Cadence |
 | :--- | :--- | :--- | :--- |
-| **YouTube (`@BharatLens_HQ`)** | `scripts/youtube_auto_upload.py` | **Category `27` (Education)** locked; 12–15 verified SEO tags; 4–6 hashtags in description; Related Video linked in Studio | Proven Peak Slots ONLY: **`12:30 IST`, `18:30 IST`, `20:30 IST`** (`≥6h` gap). Add **2 Long-Form Videos/Week (6–8 min)** linked via Shorts Related Video. |
-| **Facebook (`Bharat Lens`)** | `scripts/meta_auto_upload.py` (`--fb-schedule-unix`) | **0 external `http/https` URLs in main Reel caption** (`strip_urls_for_fb_reel()`); website link strictly in **First Comment** | Always native `video_state="SCHEDULED"`, **`6–11h` spacing** (max ~3/day default). |
-| **Instagram (`@bharatlens_hq`)** | `scripts/schedule_ig_local.py` → `meta_auto_upload.py --ig-reel-file` | Direct Meta `rupload.facebook.com` TV-range `yuv420p`; 4–5 clean hashtags; upgrade static 4:5 to **4-Slide Carousel** where supported | Windows Task Scheduler (`-StartWhenAvailable`), **`6–11h` spacing** (max ~3/day default). |
-| **X (`@BharatLens_HQ`)** | `scripts/buffer_x_auto.py` (Buffer Free GraphQL + TUS) | **0-Hashtag** permanently locked; **Language Match** (English tweet + English card OR Hinglish tweet + Hindi card); **0 URLs in Tweet 1** (URL strictly in separate Reply) | Max **2–3/day** spaced **`6–12h+`** via Buffer Free API (`₹0`). |
+| **YouTube (`@BharatLens_HQ`)** | `scripts/youtube_auto_upload.py` | **Category `27` (Education)** locked; 12–15 verified SEO tags; 4–6 hashtags in description; Related Video linked in Studio | **3–4 Shorts/Day spaced 3–4 hours apart** (Peak slots: `08:30`, `12:30`, `16:30`/`18:30`, `20:30 IST`); overflow 1–2 videos roll cleanly to next day's open slot. Add **2 Long-Form Videos/Week (6–8 min)**. |
+| **Facebook (`Bharat Lens`)** | `scripts/meta_auto_upload.py` (`--fb-schedule-unix`) | **0 external `http/https` URLs in main Reel caption** (`strip_urls_for_fb_reel()`); website link strictly in **First Comment** | Always native `video_state="SCHEDULED"`, **3–4/day spaced 3–4 hours apart** (overflow to next open day). |
+| **Instagram (`@bharatlens_hq`)** | `scripts/schedule_ig_local.py` → `meta_auto_upload.py --ig-reel-file` | Direct Meta `rupload.facebook.com` TV-range `yuv420p`; 4–5 clean hashtags; V3 Newsroom cover / 4-Slide Carousel | Windows Task Scheduler (`-StartWhenAvailable`), **3–4/day spaced 3–4 hours apart** (overflow to next open day). |
+| **X (`@BharatLens_HQ`)** | `scripts/buffer_x_auto.py` (Buffer Free GraphQL + TUS) | **0-Hashtag** permanently locked; **Language Match** (English tweet + English V3 Newsroom card); **0 URLs in Tweet 1** (URL strictly in separate Reply) | **3/day spaced 4+ hours apart** via Buffer Free API (`₹0`). |
 | **Website (`bharatlenshq.com`)** | `scripts/website_publish_helper.py` | Clean Static SEO HTML **`/articles/<slug>/index.html`** + **`/store/index.html`** (`NewsArticle` JSON-LD, `1280×720` `og:image`, clean hash-free `sitemap.xml`); Store Multi-Keyword Search Bar + Quick Topic Chips | 2 Deep-Dive Articles + 1 High-Craft Combined Analysis Report PDF (`₹29`) per loop + **₹99 Monthly Mega Bundle** (upon Razorpay Live approval). Embed **`Noto Sans`** in all Store PDFs for crisp `₹` glyph. |
 
 ---
