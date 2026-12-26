@@ -1,7 +1,9 @@
 # Project Golden Star — Handoff
 
 ## Done
-- **DAY 4 GRAND SLAM COMPLETE (`5/5` Loops • `18/18` Overall Cycles — 26 Dec 2026):**
+- **DAY 4 GRAND SLAM COMPLETE (`5/5` Loops • `18/18` Overall Cycles — Official Score: `6.42 / 10`, 9th Consecutive Record: `5.1 → 5.4 → 5.9 → 5.95 → 6.0 → 6.2 → 6.35 → 6.4 → 6.42` — 26 Dec 2026):**
+  - **New Daily Public Publishing Cap Enacted (`RULE_BOOK.md` Art. 34):** Production up to **5 loops/day**, while **public releases on YouTube, Instagram, and Facebook are capped at max 3 videos/Reels per calendar day** (`08:30`, `14:30`, `20:30 IST`), automatically scheduling all extra loops into `Day+1`, `Day+2`! X capped at **max 2/day** (`08:30`, `20:30 IST`) via Buffer Free API.
+  - **Store PDF Policy Locked (Discretionary Optimal):** **1 High-Craft Combined Analysis Report PDF per Loop (`₹29`, 5 PDFs/day — linked to both loop articles) + Weekly Super-Bundle PDF (`₹79`–`₹99`)** for maximum quality, buyer trust, and conversion.
   - **5-Platform 100% Zero-Permission API Stack LIVE (ZERO Browser Upload Prompts Forever!):**
     - **YouTube (`scripts/youtube_auto_upload.py`):** Native `publishAt` 6h–12h Peak Scheduling.
     - **Website (`https://bharatlenshq.com`, commit `fedb245`):** **`28` Total Articles • `26` Total Store SKUs** + **Zero-CLS Core Web Vitals CSS Fix** + **Upgraded Store Multi-Keyword Search Bar & 1-Click Quick Topic Chips** (`js/store-checkout.js`).
