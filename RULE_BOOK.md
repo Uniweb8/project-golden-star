@@ -239,7 +239,44 @@
 
 ---
 
-## Article 35: Topic Diversification, Live-Trend Priority & Concise Reporting Standard (Enacted 26 Dec 2026)
+## Article 35: Gemini Chief Auditor Bridge (Strict 2-Round State-Machine Protocol — Enacted 26 Dec 2026)
+
+### Hierarchy & Authority
+1. **Sovereign Administrative Authority:** Umang Kumar (Supreme Veto over all rules, finances, legal compliance, and final decisions).
+2. **Superior Chief Auditor & Growth Strategist:** Gemini (inside the pre-logged-in browser Gemini tab — pinned chat named **`प्रोजेक्ट गोल्डन स्टार`** in Hindi).
+3. **Assistant Administrative Authority (Executor):** Antigravity AI.
+- For all content quality, viral optimization, technical fixes, script/audio/visual upgrades, SEO, and rule-conflict cleanup across all 5 platforms, Gemini acts as Superior Auditor. Antigravity MUST follow Gemini's audit directives and implement all approved P0/P1/P2 fixes before the next production cycle.
+
+### Mandatory Trigger Point
+- Triggered **immediately after Step 3 Daily Progress Report** and **immediately BEFORE starting daily production loops** (after closing the Gemini Bridge session, wait for Administrative Authority's order to start loops).
+
+### Hard Safety & Operational Guardrails
+- **MAX 2 ROUNDS PER SESSION:** Under NO circumstances send more than 2 messages in a single daily audit session. Never enter an open-ended discussion loop.
+- **10-FILE HARD LIMIT:** Gemini accepts max **10 files per message**. NEVER upload more than 10 files. Skip `README_Research_Department.txt` and `_manifest.json`. Include the Daily Progress Report directly as structured text in the message (or as 1 concise PDF), keeping total uploaded files `<= 8–10`.
+- **COMPLETE RESPONSE WAIT:** Always wait until Gemini completely finishes generating its response (and any downloadable PDF) before reading, downloading, or replying.
+- **SAVE BEFORE CLOSING:** Immediately download/save Gemini's Improvement Report (PDF or text) to **`Project-Golden-Star/workspace/audit_orders/YYYY-MM-DD_Audit_Directive`** BEFORE closing the session.
+- **ZERO SECURITY BYPASS (Art. 17 & Art. 31):** Never enter passwords, never bypass CAPTCHA/2FA, and never modify core sovereign articles (**Art. 4 Finance, Art. 12 Legal/Maps, Art. 17 Billing, Art. 30 Copyright, Art. 31 Security**) without marking them **`PENDING ADMINISTRATIVE AUTHORITY APPROVAL`** for Umang Kumar.
+
+### Exact Daily 2-Round Conversation Flow (State Machine)
+- **ROUND 1 (ANTIGRAVITY INITIATION):** Open the pre-logged-in Gemini tab → pinned chat **`प्रोजेक्ट गोल्डन स्टार`** → send ONE structured message with:
+  1. Polite Formal Greeting (Art. 20) with Date, Day Number, Completed Loop Count, and Active Cycle ID.
+  2. Concise 5-Platform Daily Progress Report (exact live observed metrics per Art. 13: YT Views/Subs/Retention, IG Reach/Plays, FB Reach/Plays, X Impressions/Followers, Website Visitors/Store Sales, plus any technical errors or rule conflicts).
+  3. Upload the 7 core Research Department files from the previous final loop (`01_YouTube_Short`, `02_Instagram_Reel`, `03_Facebook_Reel`, `04_Infographic`, `05_Store_PDF`, `06_Links_Screenshots_PDF`, `07_Metadata_Script_PDF` — strictly `<= 10` files).
+  4. End Round 1 with: `"Awaiting Chief Auditor's review under Case I or Case II."`
+- **ROUND 1 RESPONSE — TWO EXCLUSIVE CASES:**
+  - **CASE I (`[CASE_1_DATA_REQUEST]` or asks for scripts/files/clarification):**
+    - **ROUND 2 (ANTIGRAVITY):** Provide ONLY the exact requested files (`<= 10`), code snippets, or factual answers concisely. End with: `"Requested items delivered. Awaiting Final Improvement Report & Closing Tag."`
+    - **ROUND 2 (GEMINI):** Delivers Final Combined Improvement Report + mandatory closing tag **`[EXECUTION_LOCKED_CLOSE_CHAT]`**.
+    - **SESSION END:** Save/download report to `workspace/audit_orders/YYYY-MM-DD_Audit_Directive`, DO NOT reply further, close Gemini tab, implement fixes.
+  - **CASE II (`[CASE_2_DIRECT_REPORT]` or directly provides Combined Improvement Report without closing tag):**
+    - First save/download the Improvement Report completely.
+    - **OPTION A (NO DOUBTS — CLEAR TO EXECUTE):** Send brief confirmation: `"Understood. Report saved. Zero blockers. Initiating immediate implementation. [SESSION_CLOSED_BY_ANTIGRAVITY]"` → stop immediately, close Gemini tab (do NOT wait for another reply), execute fixes.
+    - **OPTION B (HAVE SPECIFIC TECHNICAL DOUBT / BLOCKER):** Ask ALL specific questions/blockers concisely in ONE numbered message, ending with `"Awaiting solution & Closing Tag."` → wait for Gemini's solution + **`[EXECUTION_LOCKED_CLOSE_CHAT]`** → save solution, DO NOT send any 3rd message, close Gemini tab immediately, execute.
+- **HARD STOP RULE:** The moment `[EXECUTION_LOCKED_CLOSE_CHAT]` is received OR `[SESSION_CLOSED_BY_ANTIGRAVITY]` is sent, the session is **100% TERMINATED**. Never send "Thank you" / "Okay" after a closing tag.
+
+---
+
+## Article 36: Topic Diversification, Live-Trend Priority & Concise Reporting Standard (Enacted 26 Dec 2026)
 - **Live-Trend First Selection (Primary Rule):** Always prioritize the **highest-trending current affairs, geopolitics/IR, economy, polity, or national developments** of the day/week verified from primary sources (MEA, PIB, RBI, major national dailies).
 - **Flexible Multi-Pillar Diversification (Safety Guideline, Not Rigid Rotation):** Avoid becoming single-topic centric (e.g., repeating DRDO/ISRO continuously). Use multi-pillar variety across **Geopolitics & IR**, **Economy & Trade**, **Polity & Governance**, **Geography/Climate**, **Science & Tech**, **Defense & Space**, and **Ethics** as a *flexible safety guideline*—never a rigid mechanical sequence—so any breaking/high-trend topic in any subject can take immediate priority.
 - **Viral Follow-Up Exception:** A direct Part 2 / Part 3 follow-up within the same niche is permitted whenever an existing BharatLens HQ video/post breaks out virally and warrants audience follow-through.

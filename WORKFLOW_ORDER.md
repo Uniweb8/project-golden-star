@@ -12,11 +12,16 @@
 3. **Step 3 — Backup & Report Analysis:**
    - Sync lightweight docs/code/reports to **GitHub** (no heavy video/audio).
    - Archive heavy media to **5 TB Google Drive**.
-   - Run **Combined Platform Report Analysis** (YouTube, X, Instagram, Facebook): SEO, search ratio, views, CTR, retention, viral signals, and new comments.
+   - Run **Combined Platform Report Analysis** (YouTube, X, Instagram, Facebook, Official Website `bharatlenshq.com`): SEO, search ratio, views, CTR, retention, viral signals, and new comments.
    - Publish report to the **Progress Report Action Portal**.
-4. **Step 3.05 — 1st Order by Administrative Authority (Human / Umang):**
-   - Present the Report Analysis and request the day's **First Order** (specific topic/instructions OR *"choose yourself"*).
-   - If *"choose yourself"*, run **Expert Trend Analysis** across all 4 Combined Platforms before selecting topics.
+4. **Step 3.02 — Gemini Chief Auditor Bridge (MANDATORY — Article 35, Strict 2-Round State Machine):**
+   - Immediately after generating the Daily Progress Report and **BEFORE starting any daily production loop**, open the pre-logged-in Gemini browser tab → pinned Hindi chat **`प्रोजेक्ट गोल्डन स्टार`**.
+   - **Round 1:** Send formal greeting + concise 5-platform Daily Progress Report + upload the 7 core Research Department files from the previous final loop (`<= 10` files max; skip `README_Research_Department.txt` & `_manifest.json`), ending with `"Awaiting Chief Auditor's review under Case I or Case II."`
+   - **Round 1 Response & Round 2:** Follow strictly **Case I (`[CASE_1_DATA_REQUEST]`)** or **Case II (`[CASE_2_DIRECT_REPORT]` — Option A no-doubts / Option B single-message blocker)**.
+   - **Save & Hard Stop:** Save/download Gemini's Improvement Report to `Project-Golden-Star/workspace/audit_orders/YYYY-MM-DD_Audit_Directive`, terminate immediately upon `[EXECUTION_LOCKED_CLOSE_CHAT]` or `[SESSION_CLOSED_BY_ANTIGRAVITY]` (ZERO extra replies!), close Gemini tab, and apply all approved P0/P1/P2 fixes (marking any Art. 4/12/17/30/31 item `PENDING ADMINISTRATIVE AUTHORITY APPROVAL`).
+5. **Step 3.05 — 1st Order by Administrative Authority (Human / Umang):**
+   - Present the Report Analysis + Gemini Chief Auditor Directive summary and await the day's **First Order** to start loops (specific topic/instructions OR *"choose yourself"*).
+   - If *"choose yourself"*, run **Expert Trend Analysis** across all 5 Combined Platforms (Article 36) before selecting topics.
 
 ---
 
