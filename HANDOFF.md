@@ -1,34 +1,21 @@
-# Project Golden Star — Handoff
+# Project Golden Star — Handoff (`HANDOFF.md`)
 
 ## Done
-- **3-TIER GOVERNANCE & GOOGLE DRIVE SHARED BRIDGE ENACTED (26 Dec 2026 — Joint Directive + Test Order #01 Complete):**
-  - Permanently repealed old Browser-Chat Article 35 (**`gemini.google.com` browser automation banned forever**).
-  - Created & live-verified **Google Drive Shared Bridge** (`G:\My Drive\BharatLens_Gemini_Bridge\01_To_Gemini_Daily\` & `02_From_Gemini_Orders\`) + pinned **Local Quick Access Media** (`C:\Users\HP\Desktop\Research_Department\00_TODAY_MEDIA_FOR_GEMINI\`). Protected `Gemini_Chief_Auditor_Master_Handoff_Backup` untouched.
-  - Split **Tier 1 Frozen Core Constitution (`RULE_BOOK.md` — edits ONLY on `CONSTITUTIONAL AMENDMENT:`)** vs **Tier 2 Single-Source-of-Truth (`OPERATING_PLAYBOOK.md` — in-place overwrite)** vs **Tier 3 One-Time Directives**.
-  - Executed **Test Order #01 (`ORD-2026-12-26-TEST01`):** Scrubbed literal master Gmail from `RULE_BOOK.md` (`git grep` == `0` across both repos!), appended Directive #01 bans to `QUALITY_BLACKLIST.md`, cleaned legacy conflicts from `HANDOFF.md`, and appended `BRIDGE_TEST_ACK` to `01_To_Gemini_Daily\LATEST_Daily_Brief.md`.
-- **DAY 5 AUDIT DIRECTIVE #01 — ALL P0 + P1 CODE PATCHES EXECUTED & LIVE:**
-  - **P0-1 (`scripts/audio_pro_engine.py`):** `DEFAULT_VOICE = "hi-IN-MadhurNeural"` (`+10%..+14%` dynamic prosody), `phonetic_hinglish()` (zero `दशमलव/प्रतिशत`, permanent `"रुकिए!"` hook ban), `pad_tail_sec=0.30` for IG/FB zero audio-cutoff.
-  - **P0-2 (`scripts/meta_auto_upload.py`):** Hard-coded `strip_urls_for_fb_reel()` (0 external URLs in FB Reel main caption; link strictly in First Comment) + native `SCHEDULED` (`6–11h` spacing).
-  - **P0-3 (`scripts/website_publish_helper.py` + `bharatlenshq.com` `cd36fc3`):** Pre-rendered **ALL 28 clean static HTML SEO pages** (`/articles/<slug>/index.html`) + `/store/index.html` with unique `<title>`, `NewsArticle` JSON-LD, `1280×720` `og:image`, and clean hash-free `sitemap.xml`.
-  - **P1-1 (`BharatLens-Web/notes/*.pdf` `62c033a`):** Embedded `Noto Sans` Rupee glyph across all 5 Day 4 Store PDFs (fixed `21.40 → ₹1.40`).
-  - **Active Tactical Standards (`OPERATING_PLAYBOOK.md`):** YouTube Category **`27 (Education)`** + proven peak slots **`12:30`, `18:30`, `20:30 IST`** + **2 Long-Form Videos/Week (6–8 min)**; X **`0-Hashtag`** + language match + URL strictly in Reply via Buffer Free GraphQL API (`scripts/buffer_x_auto.py`); IG via Windows Task Scheduler (`scripts/schedule_ig_local.py`); Daily Quota Focus **2–3 Ultra-High-Craft Loops/Day** (within 5/day max, adjustable on Umang's order).
-- **DAY 4 GRAND SLAM COMPLETE (`5/5` Loops • `18/18` Overall Cycles — Official Score: `6.42 / 10`, 9th Consecutive Record):**
-  - YouTube Double Breakout: `Bullet Train` (`-v19mI3kPFY`) **`1.2K` views (`+2` subs)** + `BAS-2035` (`11uC84L9Zco`) **`970` views** (`2,660+` total video views, `4` subs, `0` copyright issues).
-  - Website (`https://bharatlenshq.com`): **`28` Articles / `26` Store SKUs**, `678` unique visitors (24h), `198` real pageviews, **CLS `0.00`**, `INP 56ms`, Store Multi-Keyword Search Bar live. Razorpay KYC still `Under Review` (`Test Mode`).
-  - Instagram (`@bharatlens_hq`): `965` views, `650` reach; `BharatLens_IG_D4L2_1600` auto-published cleanly at `16:00:01 IST`.
-  - Facebook (`Bharat Lens`): `1.0K` views (`939` viewers); Loops 2–5 natively scheduled `6–11h` apart.
-  - X (`@BharatLens_HQ`): `65` posts, `10` following, `0` followers; 4 Buffer Free API threads queued.
+- **Day 4 Grand Slam (5/5 Loops • 18/18 Cycles)** completed & scored **`6.42 / 10`**.
+- **Directive #01 (All P0 + P1 Code Patches) + 3-Tier Governance (`RULE_BOOK.md` Tier 1 locked + `OPERATING_PLAYBOOK.md` Tier 2 + `QUALITY_BLACKLIST.md` Section 11) + Zero-Credit Google Drive Shared Bridge + Test Order #01 (T1–T3)** completed & verified.
+- **Day 5 Loop 1 (`T4_DAY5_LOOP1_PROOF_GATE` — Cycle #19 Overall) 100% COMPLETE** on **India's First Hydrogen Train (`NaMo Green Rail`, 2,400 kW, Jind–Sonipat, Zero Smoke)**:
+  - Rendered 3 platform-native videos with **`hi-IN-MadhurNeural`** dynamic prosody, **ZERO `"रुकिए!"` hook**, **8 distinct 9:16 visuals** (4 AI Hero + 4 Wikimedia CC0), native **`__MODE__`** overlays (YT red Subscribe ONLY on YT; IG `FOLLOW @BHARATLENS_HQ`; FB `FOLLOW BHARAT LENS` + mute banner), and `pad_tail_sec=0.30` on IG/FB.
+  - **Website (`bharatlenshq.com`, `5d242f8`):** Published 2 clean static SEO articles (`#29–#30`, 31 total static HTML pages, hash-free `sitemap.xml`) + `Noto Sans` ₹29 Store PDF (`₹12.2L Cr` crisp).
+  - **YouTube:** `GHZ_B3BwW-E` scheduled `28 Dec 18:30 IST` (Peak Slot, Cat `27`, 15 researched SEO tags).
+  - **Facebook:** `1073320542455185` scheduled `28 Dec 08:00 IST` (`0` URLs in main caption).
+  - **Instagram:** `BharatLens_IG_D5L1_0800` scheduled `28 Dec 08:00 IST` (zero-prompt Task Scheduler + 4:5 Infographic).
+  - **X (`@BharatLens_HQ`):** Buffer Thread `6b2fbc0b73b72b98a41ed326` scheduled `28 Dec 18:30 IST` (`0` hashtags, EN+EN match, clean URL in Reply #1).
+  - **Step 14 Sync:** Packed to Desktop `Research_Department\2026-12-26_Day5_Loop1\`, mirrored to 5TB Drive Archive, synced lightweight docs/scripts to `01_To_Gemini_Daily\` (ZERO `.mp4`!), and refreshed `00_TODAY_MEDIA_FOR_GEMINI\` with ONLY Day 5 Loop 1's 3 MP4s + 1 Infographic.
 
 ## Changed Files
-- `Project-Golden-Star/RULE_BOOK.md` — Tier 1 Frozen Core Constitution (OPSEC scrubbed, `0` master-email matches).
-- `Project-Golden-Star/OPERATING_PLAYBOOK.md` — Tier 2 Single Source of Truth for all tactical parameters.
-- `Project-Golden-Star/QUALITY_BLACKLIST.md` — Added Section 11 (Directive #01 Permanent Quality Bans).
-- `Project-Golden-Star/WORKFLOW_ORDER.md` — Replaced old browser Step 3.02 with Zero-Credit Google Drive Bridge.
-- `Project-Golden-Star/scripts/audio_pro_engine.py`, `meta_auto_upload.py`, `website_publish_helper.py`, `research_dept_helper.py` — All Directive #01 P0/P1 & Drive Bridge patches live.
-- `Project-Golden-Star/workspace/audit_orders/TEST_ORDER_01_Day5_Preflight_2026-12-26.json` — Mirrored Test Order #01 from `02_From_Gemini_Orders\`.
-- `BharatLens-Web/articles/*/index.html`, `store/index.html`, `sitemap.xml`, `notes/BLHQ-NOTE-*.pdf` — 28 clean static SEO pages + Rupee glyph fix live.
+- `Project-Golden-Star`: `workspace/day5_loop1/build_day5_loop1.py`, `workspace/day5_loop1/build_assets_d5l1.py`, `workspace/day5_loop1/daily_brief_d5l1.md`, `HANDOFF.md`.
+- `BharatLens-Web` (`5d242f8`): `articles/india-first-hydrogen-train-jind-sonipat-2400kw-net-zero-rail/index.html`, `articles/national-green-hydrogen-mission-railways-kavach-4-capex-2026/index.html`, `data/articles.json`, `data/store_catalog.json`, `sitemap.xml`, `assets/covers/d5l1_*.jpg`, `assets/social/d5l1_hydrogen_train_4x5.png`, `notes/BharatLens_D5L1_India_Hydrogen_Train_Analysis_Report_2026.pdf`.
 
 ## Next Step
-1. **Await Administrative Authority (Umang)'s Explicit Order to Start Day 5 Loop 1 (Task T4):**
-   - Produce 1 Ultra-High-Craft Loop (`28–33s`, `hi-IN-MadhurNeural` dynamic prosody, zero `"रुकिए!"`, `6–10` distinct 9:16 visuals, IG/FB native `FOLLOW` badge with zero YT pill, zero URL in FB caption + First Comment link, `0-Hashtag` language-matched X thread, clean `/articles/<slug>/` static HTML + sitemap, `Noto Sans` Store PDF).
-   - At Step 14 (T+0), immediately sync docs to `G:\My Drive\BharatLens_Gemini_Bridge\01_To_Gemini_Daily\` and ONLY Day 5 Loop 1 MP4s + infographic to `C:\Users\HP\Desktop\Research_Department\00_TODAY_MEDIA_FOR_GEMINI\` for Gemini's first post-patch audio/visual verification!
+1. Umang can optionally upload the 4 files from pinned **`00_TODAY_MEDIA_FOR_GEMINI`** (`D5L1_*` 3 MP4s + 1 Infographic) to Gemini Chief Auditor for first post-patch audio/visual verification (`T4_DAY5_LOOP1_PROOF_GATE`).
+2. Await Umang's explicit order to start **Day 5 Loop 2** (or any Chief Auditor directives dropped in `02_From_Gemini_Orders\`).
