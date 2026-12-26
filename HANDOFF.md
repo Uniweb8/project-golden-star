@@ -1,6 +1,13 @@
 # Project Golden Star — Handoff
 
 ## Done
+- **DAY 5 AUDIT DIRECTIVE #01 (26 Dec 2026 — ALL P0 + P1 CODE PATCHES EXECUTED & PUSHED!):**
+  - Saved full Gemini Chief Auditor Directive #01 at `workspace/audit_orders/2026-12-26_Day5_Audit_Directive.md` (Article 35).
+  - **P0-1 (`scripts/audio_pro_engine.py`):** Switched default voice to `hi-IN-MadhurNeural` (`+10%..+14%` dynamic prosody), added `phonetic_hinglish()` (zero `दशमलव/प्रतिशत`, permanent `"रुकिए!"` hook ban), added `pad_tail_sec=0.30` for IG/FB zero audio-cutoff!
+  - **P0-2 (`scripts/meta_auto_upload.py`):** Hard-coded regex URL stripping in `upload_fb_reel()` main caption + auto First Comment link posting (eliminates Meta 0-view external-link suppression!).
+  - **P0-3 (`scripts/website_publish_helper.py` + `bharatlenshq.com` commit `cd36fc3`):** Pre-rendered **ALL 28 clean static HTML SEO pages** (`/articles/<slug>/index.html`) + `/store/index.html` with unique `<title>`, `NewsArticle` JSON-LD, `1280×720` `og:image`, and clean hash-free `sitemap.xml`!
+  - **P1-1 (`BharatLens-Web/notes/*.pdf`):** Embedded `Noto Sans` Rupee glyph across all 5 Day 4 Store PDFs (fixed `21.40 → ₹1.40` bug!).
+  - **Rule-Conflict Cleanup Enacted (`RULE_BOOK.md`):** Locked `hi-IN-MadhurNeural`, YouTube Category `27 (Education)` + peak slots `12:30 / 18:30 / 20:30 IST`, X `0-Hashtag` + matching language, IG/FB native `FOLLOW` badge, and temporary focus on 2–3 Ultra-High-Craft Loops/Day (within 5/day max, adjustable on Umang's order) + 2 Long-Form YT Videos/Week!
 - **DAY 4 GRAND SLAM COMPLETE (`5/5` Loops • `18/18` Overall Cycles — Official Score: `6.42 / 10`, 9th Consecutive Record: `5.1 → 5.4 → 5.9 → 5.95 → 6.0 → 6.2 → 6.35 → 6.4 → 6.42` — 26 Dec 2026):**
   - **Flexible Daily Public Publishing Guideline (`RULE_BOOK.md` Art. 34):** Default target **~3 public videos/Reels per day** (`08:30`, `14:30`, `20:30 IST`) with extra loops auto-scheduled ahead — **not a rigid binding cap**; Antigravity has full discretion to publish **4–5 spaced uploads/day** (`≥3.5–4h` apart) whenever breaking trends, viral reach, or backlog management warrant it.
   - **Store PDF Policy Locked (Discretionary Optimal):** **1 High-Craft Combined Analysis Report PDF per Loop (`₹29`, 5 PDFs/day — linked to both loop articles) + Weekly Super-Bundle PDF (`₹79`–`₹99`)** for maximum quality, buyer trust, and conversion.

@@ -17,6 +17,7 @@ Project Golden Star — 100% Free Official Meta Graph API Auto-Uploader (Faceboo
 import argparse
 import json
 import os
+import re
 import time
 import requests
 
@@ -49,10 +50,21 @@ def verify(cfg):
     print(json.dumps({"status": "META_API_VERIFIED", "facebook_page": r_fb, "instagram": r_ig}, ensure_ascii=False, indent=2))
 
 
-def upload_fb_reel(cfg, video_path: str, caption: str, schedule_unix: int = None):
+def strip_urls_for_fb_reel(caption: str):
+    """P0 Audit Directive #01: Strip ALL external http/https URLs from Facebook Reel main caption
+    so Meta Reels algorithm never suppresses reach to 0 views. Returns (clean_caption, extracted_urls)."""
+    urls = re.findall(r"https?://\S+", caption or "")
+    cleaned = re.sub(r"https?://\S+", "", caption or "")
+    cleaned = re.sub(r"[ \t]+(\n)", r"\1", cleaned)
+    cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
+    return cleaned, urls
+
+
+def upload_fb_reel(cfg, video_path: str, caption: str, schedule_unix: int = None, first_comment: str = None):
     token = cfg["page_access_token"]
     page_id = cfg["page_id"]
     fsize = os.path.getsize(video_path)
+    clean_cap, stripped_urls = strip_urls_for_fb_reel(caption)
 
     # 1. Start upload session
     init = requests.post(
@@ -76,13 +88,13 @@ def upload_fb_reel(cfg, video_path: str, caption: str, schedule_unix: int = None
             timeout=300,
         ).json()
 
-    # 3. Finish & publish (or schedule natively 10m–30d ahead!)
+    # 3. Finish & publish (or schedule natively 10m–30d ahead — 0 external URLs in main caption!)
     fin_data = {
         "access_token": token,
         "video_id": vid_id,
         "upload_phase": "finish",
         "video_state": "SCHEDULED" if schedule_unix else "PUBLISHED",
-        "description": caption,
+        "description": clean_cap,
     }
     if schedule_unix:
         fin_data["scheduled_publish_time"] = str(int(schedule_unix))
@@ -91,8 +103,30 @@ def upload_fb_reel(cfg, video_path: str, caption: str, schedule_unix: int = None
         data=fin_data,
         timeout=60,
     ).json()
+
+    # 4. If published live & URL/comment exists, post link strictly as First Comment!
+    comment_res = None
+    comment_text = first_comment or (f"📖 पूरा डेटा रिपोर्ट और Analysis Report PDF: {stripped_urls[0]}" if stripped_urls else None)
+    if not schedule_unix and comment_text and fin.get("post_id"):
+        try:
+            comment_res = requests.post(
+                f"{GRAPH}/{fin['post_id']}/comments",
+                data={"message": comment_text, "access_token": token},
+                timeout=30,
+            ).json()
+        except Exception as e:
+            comment_res = {"error": str(e)}
+
     status_lbl = "FB_REEL_SCHEDULED" if schedule_unix else "FB_REEL_PUBLISHED"
-    print(json.dumps({"status": status_lbl, "video_id": vid_id, "scheduled_publish_time": schedule_unix, "upload": up, "finish": fin}, ensure_ascii=False, indent=2))
+    print(json.dumps({
+        "status": status_lbl,
+        "video_id": vid_id,
+        "scheduled_publish_time": schedule_unix,
+        "stripped_urls_from_main_caption": stripped_urls,
+        "first_comment": comment_res,
+        "upload": up,
+        "finish": fin,
+    }, ensure_ascii=False, indent=2))
 
 
 def upload_fb_photo(cfg, image_path: str, caption: str, schedule_unix: int = None):

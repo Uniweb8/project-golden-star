@@ -180,7 +180,16 @@ def pack_loop(spec_path):
     with open(os.path.join(dest, "_manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-    print(json.dumps({"status": "RESEARCH_PACKED_OK", "folder": dest, "files": copied}, ensure_ascii=False))
+    # Mirror ONLY the 7 core audit files immediately to 5TB Google Drive for Zero-Prompt Gemini "+ Add from Drive" Bridge (Article 35)
+    drive_synced = False
+    if os.path.exists(r"G:\My Drive"):
+        drive_dest = os.path.join(DRIVE_ROOT, folder_name)
+        os.makedirs(drive_dest, exist_ok=True)
+        for fname in copied:
+            shutil.copy2(os.path.join(dest, fname), os.path.join(drive_dest, fname))
+        drive_synced = True
+
+    print(json.dumps({"status": "RESEARCH_PACKED_OK", "folder": dest, "drive_bridge_synced": drive_synced, "files": copied}, ensure_ascii=False))
 
 
 def cleanup_expired(hours=48):

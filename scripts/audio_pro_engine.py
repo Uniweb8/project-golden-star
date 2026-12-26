@@ -1,11 +1,35 @@
 import json
 import os
+import re
 import subprocess
 import numpy as np
 import soundfile as sf
 from pedalboard import Pedalboard, HighpassFilter, PeakFilter, Compressor, Limiter
 
 SR = 48000
+
+# P0 Audit Directive #01 (26 Dec 2026) — Official Brand Voice & Documentary Prosody Standard
+DEFAULT_VOICE = "hi-IN-MadhurNeural"
+SCENE_PROSODY = {
+    1: {"rate": "+14%", "pitch": "+2Hz"},   # Curiosity / Visual-Marvel Hook
+    2: {"rate": "+10%", "pitch": "+0Hz"},   # Core Fact / Contrast
+    3: {"rate": "+10%", "pitch": "-1Hz"},   # Deep Data
+    4: {"rate": "+10%", "pitch": "+1Hz"},   # Scale / Impact
+    5: {"rate": "+10%", "pitch": "-2Hz"},   # Strategic Takeaway
+    6: {"rate": "+12%", "pitch": "+1Hz"},   # CTA / Seamless Loop
+}
+
+
+def phonetic_hinglish(text: str) -> str:
+    """Enforce natural spoken Hindi/Hinglish (ZERO bookish 'दशमलव/प्रतिशत', ZERO banned 'रुकिए!' hook)."""
+    s = (text or "").strip()
+    s = re.sub(r"^\s*रुकिए[!।\s]*", "", s)
+    s = s.replace("दशमलव", "पॉइंट").replace("प्रतिशत", "परसेंट")
+    s = s.replace("पी-एम", "पीएम").replace("डी-आर-डी-ओ", "डीआरडीओ")
+    # Convert decimal percentages like 55.9% -> 55 पॉइंट 9 परसेंट
+    s = re.sub(r"(\d+)\.(\d+)\s*%", r"\1 पॉइंट \2 परसेंट", s)
+    s = re.sub(r"(\d+)\s*%", r"\1 परसेंट", s)
+    return s.strip()
 
 def _env_ad(n: int, attack_s: float = 0.005, release_exp: float = 8.0) -> np.ndarray:
     t = np.arange(n, dtype=np.float32) / SR
@@ -185,13 +209,20 @@ def trim_silence_and_speed(raw_wav: str, line_meta_json: str, out_voice_wav: str
     sf.write(out_voice_wav, np.clip(voice, -0.95, 0.95).astype(np.float32), SR)
     return cur_t, new_lines
 
-def build_broadcast_mix(voice_wav: str, sfx_events: list, total_dur: float, work_dir: str, out_final_wav: str) -> str:
-    """Layer SFX events, duck BGM under voice with sidechaincompress, and master to -14 LUFS / -1.0 dBTP."""
+def build_broadcast_mix(voice_wav: str, sfx_events: list, total_dur: float, work_dir: str, out_final_wav: str, pad_tail_sec: float = 0.0) -> str:
+    """Layer SFX events, duck BGM under voice with sidechaincompress, and master to -14 LUFS / -1.0 dBTP.
+    Pass pad_tail_sec=0.30 for IG/FB Reels so final spoken words never clip under FFmpeg -shortest!"""
+    eff_dur = total_dur + max(0.0, float(pad_tail_sec))
     sfx_bank = generate_sfx_bank(os.path.join(work_dir, "sfx"))
     bgm_raw = os.path.join(work_dir, "bgm_raw.wav")
-    generate_news_pulse_bgm(total_dur, bgm_raw)
+    generate_news_pulse_bgm(eff_dur, bgm_raw)
 
     voice, _ = sf.read(voice_wav, dtype="float32")
+    if pad_tail_sec > 0:
+        voice = np.concatenate([voice, np.zeros(int(pad_tail_sec * SR), dtype=np.float32)])
+        padded_wav = os.path.join(work_dir, "voice_padded.wav")
+        sf.write(padded_wav, np.clip(voice, -0.95, 0.95), SR)
+        voice_wav = padded_wav
     n = len(voice)
 
     # Render SFX track by sample placement
@@ -224,7 +255,7 @@ def build_broadcast_mix(voice_wav: str, sfx_events: list, total_dur: float, work
             f"equalizer=f=3800:t=q:w=1.2:g=3.0,"
             f"acompressor=threshold=-18dB:ratio=3:attack=10:release=80:makeup=3dB,"
             f"asplit=2[v_sc][v_mix];"
-            f"[1:a]atrim=0:{total_dur:.3f},volume=-21dB[bgm_lvl];"
+            f"[1:a]atrim=0:{eff_dur:.3f},volume=-21dB[bgm_lvl];"
             f"[bgm_lvl][v_sc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=250[bgm_duck];"
             f"[2:a]volume=-10dB[sfx_soft];"
             f"[v_mix][bgm_duck][sfx_soft]amix=inputs=3:duration=first:dropout_transition=2:normalize=0,"
