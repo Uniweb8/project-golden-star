@@ -196,3 +196,26 @@
 - **Resolution & Escalation Standard:**
   - Proactively diagnose and resolve routine technical/configuration alerts (within Article 17 zero-unauthorized-billing limits) and log them in the report.
   - Draft or respond promptly and politely to genuine reader/support queries; escalate legal notices, commercial sponsorships, pricing negotiations, or payment/account-verification actions to the Administrative Authority before external commitment.
+
+
+---
+
+## Article 33 — Research Department (End-of-Day Last-Loop Review Package, 48-Hour Retention & 5TB Google Drive Archive)
+- **Status:** Enacted by Administrative Authority (26 Dec 2026 — Effective Day 4 onward).
+- **Local Easy-Access Folder:** `C:\Users\HP\Desktop\Research_Department\` (directly on Laptop Desktop for 1-click access).
+- **5TB Cloud Archive Mirror:** `G:\My Drive\BharatLens_Research_Department_Archive\` (mounted 5 TB paid Google Drive).
+- **Date-Wise Structure (Zero Mixing):** Every active day gets its own isolated dated folder: `YYYY-MM-DD_DayN_LoopK\` (e.g., `2026-12-26_Day4_Loop5\`).
+- **Which Loop Gets Packed (Mandatory End-of-Day Trigger):**
+  - Strictly the **FINAL Loop of the day** — triggered automatically when Loop 5 completes OR immediately whenever the Administrative Authority says *"आज के लिए बस इतना ही / आज इतना loop तक ही रखते हैं"*.
+  - *(Critical Execution Rule: Do NOT delete the final loop's rendered MP4 videos during Step 14 cleanup until they have been copied & verified inside `Research_Department\YYYY-MM-DD_DayN_LoopK\`!)*
+- **Mandatory 7-Item Contents Inside Every Dated Folder (Clearly Named by Platform):**
+  1. `01_YouTube_Short_60fps.mp4` — Final uploaded YouTube Short video.
+  2. `02_Instagram_Reel_30fps.mp4` — Final uploaded Instagram Reel video.
+  3. `03_Facebook_Reel_30fps.mp4` — Final uploaded Facebook Mute-Banner Reel video.
+  4. `04_Infographic_4x5_IG_FB.png` — Final 4:5 Infographic posted on IG & FB.
+  5. `05_Analysis_Report_Store_PDF.pdf` — That loop's 3-page A4 BharatLens HQ Store Analysis Report PDF.
+  6. `06_Posts_Links_And_Screenshots.pdf` — Clean A4 PDF containing **both live clickable URLs AND embedded visual screenshots** of every post that cannot be dropped directly as a standalone video file (X/Twitter 5-Tweet Thread, Website 2 Deep-Dive Articles, YouTube/IG/FB live posts).
+  7. `07_Master_Metadata_Headings_Tags_Script.pdf` — Clean A4 PDF compiling **all Headings, Titles, Descriptions, Tags, Hashtags, Captions, Full Spoken Script, Phonetic Breakdown & Related Video Cross-Links** across all 5 platforms for precision auditing by the Administrative Authority.
+- **Strict 48-Hour Local Retention & Auto-Archival Rule:**
+  - Each dated folder remains locally on `Desktop\Research_Department\` for **48 hours (2 days)** so the Administrative Authority can inspect it and issue improvement directives.
+  - At the start of Day `N+2` (once `>= 48 hours` old), Antigravity automatically backs up the expired folder into `G:\My Drive\BharatLens_Research_Department_Archive\` (5 TB Google Drive), verifies the copy, and deletes the expired local copy from `Desktop\Research_Department\` via `scripts/research_dept_helper.py --cleanup-expired` so the laptop SSD never bloats!
