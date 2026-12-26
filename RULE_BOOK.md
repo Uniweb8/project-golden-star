@@ -219,3 +219,28 @@
 - **Strict 48-Hour Local Retention & Auto-Archival Rule:**
   - Each dated folder remains locally on `Desktop\Research_Department\` for **48 hours (2 days)** so the Administrative Authority can inspect it and issue improvement directives.
   - At the start of Day `N+2` (once `>= 48 hours` old), Antigravity automatically backs up the expired folder into `G:\My Drive\BharatLens_Research_Department_Archive\` (5 TB Google Drive), verifies the copy, and deletes the expired local copy from `Desktop\Research_Department\` via `scripts/research_dept_helper.py --cleanup-expired` so the laptop SSD never bloats!
+
+
+---
+
+## Article 34 — X (Twitter) Revival Mandate, Hybrid Hashtag Rule & Anti-Burst Scheduling (Verified Committee Directive)
+- **Status:** Enacted via Neutral-Verified 5-Agent X Committee under Administrative Authority Pre-Permission & Article 26 Latest-Rule Precedence (26 Dec 2026).
+- **Supersedes Old `0-Hashtag` Ban on X (`QUALITY_BLACKLIST.md` Sec. 6 & 10.2):**
+  - Every original X post/thread uses the **5-Tag Hybrid Split Architecture** (zero inline hashtags inside sentences!):
+    - **Tweet 1 Bottom Block:** **1–2 Live India Trending / High-Emotion Hashtags** (e.g., `#GoodGovernanceDay`, `#AtalBihariVajpayee`, `#NewIndia`, `#BharatRising`, or top live India X Trends — even when broader than the niche topic).
+    - **Reply #1 (or separated bottom block on single posts):** **3–4 Niche Topic-Specific Trending Hashtags** (e.g., `#DRDO #ProjectKusha #IndianArmy #MakeInIndia` or `#ISRO #Chandrayaan4 #SpaceIndia #BharatRising`).
+- **Mandatory Visual-First Gate & Anti-Burst 6-Hour Spacing (All Social Platforms):**
+  - Zero plain-text cold threads on X! Every original Tweet 1 MUST attach a **1080×1350 4:5 Dark Navy Infographic** or **Native 25–30s Video** (120–180 chars hook, ZERO external URLs in Tweet 1; website links placed strictly in the final self-reply or Bio).
+  - Cap original X broadcasts at **max 2–3/day** spaced **≥6 hours apart** (`08:30`, `14:30`, `20:30 IST` — Days 4–7 capped at 2/day `08:30` & `20:30 IST`). Apply matching **6-hour+ native scheduling spacing** on **YouTube (`publishAt`)**, **Facebook (`--fb-schedule-unix`)**, **Instagram (`scripts/schedule_ig_local.py` -> Meta Graph API `rupload` via Windows Task Scheduler)**, and **X (`scripts/buffer_x_auto.py` -> Buffer Official Free GraphQL API + TUS Media Upload)** so zero uploads cannibalize one another and **ZERO browser file-upload permission prompts** are ever triggered across any of the 5 Combined Platforms!
+- **Cold-Start Graph Bootstrap & Human-Authenticity Engagement:**
+  - Curated official following list (10+ verified Indian Space/Defense/Economy/News accounts active) + crisp authority Bio + Pinned visual post + cross-platform `@BharatLens_HQ` Follow CTAs on YouTube & `bharatlenshq.com`.
+  - Third-party replies/discussions on other accounts are performed authentically by the Administrative Authority (Human / Umang) directly in X (Antigravity may draft factual talking points on request, never automated third-party commenting).
+- **KPIs & Safeguards:** 7-Day Target: `50–120` Followers & `150–400` Avg Views; 30-Day Target: `800–1,500` Followers & `1,500–3,000` Avg Views. Strictly **₹0 Free Tier** (Article 17 — X Premium REJECTED), Survey of India/verified data only (Article 12), zero personal/secret leaks (Article 31). Full audit archived in `docs/X_Committee_Report_2026_12_26.md`.
+
+---
+
+## Article 35: Topic Diversification, Live-Trend Priority & Concise Reporting Standard (Enacted 26 Dec 2026)
+- **Live-Trend First Selection (Primary Rule):** Always prioritize the **highest-trending current affairs, geopolitics/IR, economy, polity, or national developments** of the day/week verified from primary sources (MEA, PIB, RBI, major national dailies).
+- **Flexible Multi-Pillar Diversification (Safety Guideline, Not Rigid Rotation):** Avoid becoming single-topic centric (e.g., repeating DRDO/ISRO continuously). Use multi-pillar variety across **Geopolitics & IR**, **Economy & Trade**, **Polity & Governance**, **Geography/Climate**, **Science & Tech**, **Defense & Space**, and **Ethics** as a *flexible safety guideline*—never a rigid mechanical sequence—so any breaking/high-trend topic in any subject can take immediate priority.
+- **Viral Follow-Up Exception:** A direct Part 2 / Part 3 follow-up within the same niche is permitted whenever an existing BharatLens HQ video/post breaks out virally and warrants audience follow-through.
+- **Concise UPSC Answer-Writing Reporting (CCS Conduct Rules 1964 Alignment):** Routine chat reports and briefings to the Administrative Authority must be crisp, direct, and structured using clear headings, Markdown table-boxes, and short bullets rather than long unnecessary paragraphs (full detail reserved only for formal A4 reports or when explicitly required).

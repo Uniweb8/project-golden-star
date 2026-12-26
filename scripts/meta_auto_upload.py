@@ -49,7 +49,7 @@ def verify(cfg):
     print(json.dumps({"status": "META_API_VERIFIED", "facebook_page": r_fb, "instagram": r_ig}, ensure_ascii=False, indent=2))
 
 
-def upload_fb_reel(cfg, video_path: str, caption: str):
+def upload_fb_reel(cfg, video_path: str, caption: str, schedule_unix: int = None):
     token = cfg["page_access_token"]
     page_id = cfg["page_id"]
     fsize = os.path.getsize(video_path)
@@ -76,30 +76,38 @@ def upload_fb_reel(cfg, video_path: str, caption: str):
             timeout=300,
         ).json()
 
-    # 3. Finish & publish
+    # 3. Finish & publish (or schedule natively 10m–30d ahead!)
+    fin_data = {
+        "access_token": token,
+        "video_id": vid_id,
+        "upload_phase": "finish",
+        "video_state": "SCHEDULED" if schedule_unix else "PUBLISHED",
+        "description": caption,
+    }
+    if schedule_unix:
+        fin_data["scheduled_publish_time"] = str(int(schedule_unix))
     fin = requests.post(
         f"{GRAPH}/{page_id}/video_reels",
-        data={
-            "access_token": token,
-            "video_id": vid_id,
-            "upload_phase": "finish",
-            "video_state": "PUBLISHED",
-            "description": caption,
-        },
+        data=fin_data,
         timeout=60,
     ).json()
-    print(json.dumps({"status": "FB_REEL_PUBLISHED", "video_id": vid_id, "upload": up, "finish": fin}, ensure_ascii=False, indent=2))
+    status_lbl = "FB_REEL_SCHEDULED" if schedule_unix else "FB_REEL_PUBLISHED"
+    print(json.dumps({"status": status_lbl, "video_id": vid_id, "scheduled_publish_time": schedule_unix, "upload": up, "finish": fin}, ensure_ascii=False, indent=2))
 
 
-def upload_fb_photo(cfg, image_path: str, caption: str):
+def upload_fb_photo(cfg, image_path: str, caption: str, schedule_unix: int = None):
+    data = {"caption": caption, "published": "false" if schedule_unix else "true", "access_token": cfg["page_access_token"]}
+    if schedule_unix:
+        data["scheduled_publish_time"] = str(int(schedule_unix))
     with open(image_path, "rb") as f:
         res = requests.post(
             f"{GRAPH}/{cfg['page_id']}/photos",
-            data={"caption": caption, "published": "true", "access_token": cfg["page_access_token"]},
+            data=data,
             files={"source": f},
             timeout=60,
         ).json()
-    print(json.dumps({"status": "FB_PHOTO_PUBLISHED", "response": res}, ensure_ascii=False, indent=2))
+    status_lbl = "FB_PHOTO_SCHEDULED" if schedule_unix else "FB_PHOTO_PUBLISHED"
+    print(json.dumps({"status": status_lbl, "scheduled_publish_time": schedule_unix, "response": res}, ensure_ascii=False, indent=2))
 
 
 def upload_ig_media(cfg, media_type: str, media_url: str, caption: str, cover_url: str = None):
@@ -191,6 +199,7 @@ def main():
     p.add_argument("--verify", action="store_true")
     p.add_argument("--fb-reel")
     p.add_argument("--fb-photo")
+    p.add_argument("--fb-schedule-unix", type=int, default=None, help="Optional Unix timestamp (10m-30d ahead) for native FB scheduling")
     p.add_argument("--ig-reel-file")
     p.add_argument("--ig-reel-url")
     p.add_argument("--ig-cover-url")
@@ -210,9 +219,9 @@ def main():
             cap = f.read().strip()
 
     if args.fb_reel:
-        upload_fb_reel(cfg, args.fb_reel, cap)
+        upload_fb_reel(cfg, args.fb_reel, cap, args.fb_schedule_unix)
     if args.fb_photo:
-        upload_fb_photo(cfg, args.fb_photo, cap)
+        upload_fb_photo(cfg, args.fb_photo, cap, args.fb_schedule_unix)
     if args.ig_reel_file:
         upload_ig_reel_file(cfg, args.ig_reel_file, cap)
     if args.ig_reel_url:
