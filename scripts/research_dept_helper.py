@@ -12,13 +12,22 @@ import argparse, base64, datetime, html, json, os, shutil, sys
 from playwright.sync_api import sync_playwright
 
 LOCAL_ROOT = r"C:\Users\HP\Desktop\Research_Department"
+LOCAL_MEDIA_QUICK = os.path.join(LOCAL_ROOT, "00_TODAY_MEDIA_FOR_GEMINI")
 DRIVE_ROOT = r"G:\My Drive\BharatLens_Research_Department_Archive"
+BRIDGE_TO_GEMINI = r"G:\My Drive\BharatLens_Gemini_Bridge\01_To_Gemini_Daily"
+BRIDGE_SCRIPTS = os.path.join(BRIDGE_TO_GEMINI, "active_scripts")
+BRIDGE_FROM_GEMINI = r"G:\My Drive\BharatLens_Gemini_Bridge\02_From_Gemini_Orders"
+PROJ_ROOT = r"C:\Users\HP\.gemini\antigravity\scratch\Project-Golden-Star"
 
 
 def ensure_roots():
     os.makedirs(LOCAL_ROOT, exist_ok=True)
+    os.makedirs(LOCAL_MEDIA_QUICK, exist_ok=True)
     if os.path.exists(r"G:\My Drive"):
         os.makedirs(DRIVE_ROOT, exist_ok=True)
+        os.makedirs(BRIDGE_TO_GEMINI, exist_ok=True)
+        os.makedirs(BRIDGE_SCRIPTS, exist_ok=True)
+        os.makedirs(BRIDGE_FROM_GEMINI, exist_ok=True)
 
 
 def render_html_to_pdf(html_str, out_pdf):
@@ -180,8 +189,10 @@ def pack_loop(spec_path):
     with open(os.path.join(dest, "_manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
-    # Mirror ONLY the 7 core audit files immediately to 5TB Google Drive for Zero-Prompt Gemini "+ Add from Drive" Bridge (Article 35)
+    # 1. T+0 Immediate Mirror of Complete Dated Folder to 5TB Google Drive Archive (Amended Article 33)
     drive_synced = False
+    bridge_synced = False
+    media_quick_files = []
     if os.path.exists(r"G:\My Drive"):
         drive_dest = os.path.join(DRIVE_ROOT, folder_name)
         os.makedirs(drive_dest, exist_ok=True)
@@ -189,7 +200,53 @@ def pack_loop(spec_path):
             shutil.copy2(os.path.join(dest, fname), os.path.join(drive_dest, fname))
         drive_synced = True
 
-    print(json.dumps({"status": "RESEARCH_PACKED_OK", "folder": dest, "drive_bridge_synced": drive_synced, "files": copied}, ensure_ascii=False))
+        # 2. T+0 Immediate Sync of Lightweight Docs/PDFs/Playbooks ONLY to 01_To_Gemini_Daily (ZERO .mp4!)
+        doc_map = {
+            "05_Analysis_Report_Store_PDF.pdf": "LATEST_Analysis_Report_Store_PDF.pdf",
+            "06_Posts_Links_And_Screenshots.pdf": "LATEST_Posts_Links_And_Screenshots.pdf",
+            "07_Master_Metadata_Headings_Tags_Script.pdf": "LATEST_Metadata_Headings_Tags_Script.pdf",
+        }
+        for src_name, dst_name in doc_map.items():
+            sp = os.path.join(dest, src_name)
+            if os.path.exists(sp):
+                shutil.copy2(sp, os.path.join(BRIDGE_TO_GEMINI, dst_name))
+        if spec.get("daily_brief") and os.path.exists(spec["daily_brief"]):
+            shutil.copy2(spec["daily_brief"], os.path.join(BRIDGE_TO_GEMINI, "LATEST_Daily_Brief.md"))
+        for doc_src, doc_dst in [
+            ("HANDOFF.md", "LATEST_HANDOFF.md"),
+            ("RULE_BOOK.md", "LATEST_RULE_BOOK.md"),
+            ("OPERATING_PLAYBOOK.md", "LATEST_OPERATING_PLAYBOOK.md"),
+            ("QUALITY_BLACKLIST.md", "LATEST_QUALITY_BLACKLIST.md"),
+        ]:
+            dp = os.path.join(PROJ_ROOT, doc_src)
+            if os.path.exists(dp):
+                shutil.copy2(dp, os.path.join(BRIDGE_TO_GEMINI, doc_dst))
+        for sc_path in spec.get("changed_scripts", []):
+            if sc_path and os.path.exists(sc_path):
+                shutil.copy2(sc_path, os.path.join(BRIDGE_SCRIPTS, os.path.basename(sc_path)))
+        bridge_synced = True
+
+    # 3. Refresh Local Quick Access Media Folder (00_TODAY_MEDIA_FOR_GEMINI — ONLY TODAY'S MP4 & PNG/JPG!)
+    for old_f in os.listdir(LOCAL_MEDIA_QUICK):
+        fp = os.path.join(LOCAL_MEDIA_QUICK, old_f)
+        if os.path.isfile(fp):
+            os.remove(fp)
+    loop_prefix = spec.get("loop_prefix", "")
+    for fname in copied:
+        ext = os.path.splitext(fname)[1].lower()
+        if ext in (".mp4", ".png", ".jpg", ".jpeg", ".webp"):
+            out_name = f"{loop_prefix}{fname}" if loop_prefix else fname
+            shutil.copy2(os.path.join(dest, fname), os.path.join(LOCAL_MEDIA_QUICK, out_name))
+            media_quick_files.append(out_name)
+
+    print(json.dumps({
+        "status": "RESEARCH_PACKED_OK",
+        "folder": dest,
+        "drive_archive_synced": drive_synced,
+        "gemini_bridge_docs_synced": bridge_synced,
+        "today_media_quick_access": media_quick_files,
+        "files": copied,
+    }, ensure_ascii=False))
 
 
 def cleanup_expired(hours=48):
@@ -197,6 +254,8 @@ def cleanup_expired(hours=48):
     now = datetime.datetime.now()
     archived, skipped = [], []
     for name in sorted(os.listdir(LOCAL_ROOT)):
+        if name == "00_TODAY_MEDIA_FOR_GEMINI":
+            continue
         fp = os.path.join(LOCAL_ROOT, name)
         if not os.path.isdir(fp):
             continue

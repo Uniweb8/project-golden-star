@@ -7,21 +7,18 @@
 ---
 
 ## Phase I: Initialization & Intelligence (Steps 1 – 3.05)
-1. **Step 1 — Rule Book:** Read `RULE_BOOK.md` and check for any latest Administrative Authority amendments.
+1. **Step 1 — 3-Tier Governance Check:** Read Tier 1 `RULE_BOOK.md` (Frozen Core Constitution) and Tier 2 `OPERATING_PLAYBOOK.md` (Active Tactical Parameters). NEVER edit `RULE_BOOK.md` without explicit `CONSTITUTIONAL AMENDMENT:` keyword.
 2. **Step 2 — Handoff:** Read `HANDOFF.md` to restore exact continuity, pending tasks, and previous session summary.
 3. **Step 3 — Backup & Report Analysis:**
    - Sync lightweight docs/code/reports to **GitHub** (no heavy video/audio).
    - Archive heavy media to **5 TB Google Drive**.
    - Run **Combined Platform Report Analysis** (YouTube, X, Instagram, Facebook, Official Website `bharatlenshq.com`): SEO, search ratio, views, CTR, retention, viral signals, and new comments.
-   - Publish report to the **Progress Report Action Portal**.
-4. **Step 3.02 — Gemini Chief Auditor Bridge (MANDATORY — Article 35, Strict 2-Round State Machine):**
-   - Immediately after generating the Daily Progress Report and **BEFORE starting any daily production loop**, open the pre-logged-in Gemini browser tab → pinned Hindi chat **`प्रोजेक्ट गोल्डन स्टार`**.
-   - **Round 1:** Send formal greeting + concise 5-platform Daily Progress Report + upload the 7 core Research Department files from the previous final loop (`<= 10` files max; skip `README_Research_Department.txt` & `_manifest.json`), ending with `"Awaiting Chief Auditor's review under Case I or Case II."`
-   - **Round 1 Response & Round 2:** Follow strictly **Case I (`[CASE_1_DATA_REQUEST]`)** or **Case II (`[CASE_2_DIRECT_REPORT]` — Option A no-doubts / Option B single-message blocker)**.
-   - **Save & Hard Stop:** Save/download Gemini's Improvement Report to `Project-Golden-Star/workspace/audit_orders/YYYY-MM-DD_Audit_Directive`, terminate immediately upon `[EXECUTION_LOCKED_CLOSE_CHAT]` or `[SESSION_CLOSED_BY_ANTIGRAVITY]` (ZERO extra replies!), close Gemini tab, and apply all approved P0/P1/P2 fixes (marking any Art. 4/12/17/30/31 item `PENDING ADMINISTRATIVE AUTHORITY APPROVAL`).
+4. **Step 3.02 — Google Drive Shared Bridge Check (Article 35 — ZERO Browser `gemini.google.com` Automation):**
+   - HARD BAN: Never open, click, read, or automate `gemini.google.com` in any browser!
+   - When instructed by Umang, read the newest Audit Directive from **`G:\My Drive\BharatLens_Gemini_Bridge\02_From_Gemini_Orders\`**, mirror a local copy to `Project-Golden-Star\workspace\audit_orders\`, and implement all approved P0/P1/P2 fixes.
 5. **Step 3.05 — 1st Order by Administrative Authority (Human / Umang):**
-   - Present the Report Analysis + Gemini Chief Auditor Directive summary and await the day's **First Order** to start loops (specific topic/instructions OR *"choose yourself"*).
-   - If *"choose yourself"*, run **Expert Trend Analysis** across all 5 Combined Platforms (Article 36) before selecting topics.
+   - Present the concise Table-Box Report Analysis and await the day's **First Order** to start loops (specific topic/instructions OR *"choose yourself"*).
+   - If *"choose yourself"*, run **Live-Trend Analysis** across all 5 Combined Platforms per `OPERATING_PLAYBOOK.md` before selecting topics.
 
 ---
 
@@ -67,5 +64,6 @@
     - Upload/schedule across YouTube, X, Instagram, and Facebook (pausing immediately if Login/2FA/OTP/CAPTCHA is needed).
 17. **Step 13 — Everything Checkup:**
     - Verify every upload is live/scheduled properly, thumbnails/tags applied, zero copyright claims, zero formatting errors.
-18. **Step 14 — Portal Confirmation:**
-    - Log final confirmation, links, timestamps, and remarks in the **Project Golden Star Master Hub Register** & **History Logger**, and update `HANDOFF.md`.
+18. **Step 14 — Portal Confirmation, T+0 Google Drive Bridge Sync & Local Quick Access Media:**
+    - Log final confirmation, links, timestamps, and remarks in `golden_star_state.json` & `HANDOFF.md`.
+    - Immediately (T+0 min) run `scripts/research_dept_helper.py` to: (a) sync `LATEST_Daily_Brief.md`, PDFs, playbooks & changed scripts to **`G:\My Drive\BharatLens_Gemini_Bridge\01_To_Gemini_Daily\`** (ZERO `.mp4`), (b) refresh **`C:\Users\HP\Desktop\Research_Department\00_TODAY_MEDIA_FOR_GEMINI\`** with ONLY today's ready-to-upload MP4/PNG/JPG media, and (c) mirror the dated folder to `G:\My Drive\BharatLens_Research_Department_Archive\` (48h local retention before automatic SSD cleanup).

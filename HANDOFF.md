@@ -1,6 +1,10 @@
 # Project Golden Star — Handoff
 
 ## Done
+- **3-TIER GOVERNANCE & GOOGLE DRIVE SHARED BRIDGE ENACTED (26 Dec 2026 — Joint Directive Approved):**
+  - Permanently repealed old Browser-Chat Article 35 (`gemini.google.com` browser automation banned forever).
+  - Created & synced **Google Drive Shared Bridge** (`G:\My Drive\BharatLens_Gemini_Bridge\01_To_Gemini_Daily\` & `02_From_Gemini_Orders\`) + pinned **Local Quick Access Media** (`C:\Users\HP\Desktop\Research_Department\00_TODAY_MEDIA_FOR_GEMINI\`).
+  - Split **Tier 1 Frozen Core Constitution (`RULE_BOOK.md` — edits ONLY on `CONSTITUTIONAL AMENDMENT:`)** vs **Tier 2 Single-Source-of-Truth (`OPERATING_PLAYBOOK.md` — in-place overwrite)** vs **Tier 3 One-Time Directives**. Protected `Gemini_Chief_Auditor_Master_Handoff_Backup` untouched.
 - **DAY 5 AUDIT DIRECTIVE #01 (26 Dec 2026 — ALL P0 + P1 CODE PATCHES EXECUTED & PUSHED!):**
   - Saved full Gemini Chief Auditor Directive #01 at `workspace/audit_orders/2026-12-26_Day5_Audit_Directive.md` (Article 35).
   - **P0-1 (`scripts/audio_pro_engine.py`):** Switched default voice to `hi-IN-MadhurNeural` (`+10%..+14%` dynamic prosody), added `phonetic_hinglish()` (zero `दशमलव/प्रतिशत`, permanent `"रुकिए!"` hook ban), added `pad_tail_sec=0.30` for IG/FB zero audio-cutoff!
