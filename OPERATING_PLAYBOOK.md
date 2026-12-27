@@ -66,3 +66,17 @@
 ### 4. Antigravity X Growth Vault (Tom Crawshaw Hybrid Method — Option A, ₹0)
 - All 5 permanent context files live in `workspace/x_growth_vault/` (`01_bharatlens_viral_swipe_file.md`, `02_x_copy_principles.json`, `03_writing_principles.md`, `04_lead_magnet_templates.md`, `05_x_feedback_log.md`).
 - **Mandatory Workflow:** Read `x_growth_vault/` before drafting EVERY X thread; cap at **2–3 threads/day** (`0` hashtags, **ZERO URLs in Tweet 1**, link strictly in Tweet 2); publish **max 2×/week** Free/₹5 Executive Cheat-Sheet Lead Magnets driving traffic to `bharatlenshq.com/#store`.
+
+
+---
+
+## Sovereign Process Upgrade Charter (Locked 27 Dec 2026 — Day 6 Review Commission)
+
+1. **Anti-"AI Look" Multi-Theme Rotation Mandate:** Never repeat the exact same color theme, layout, or visual structure back-to-back. Rotate distinct broadcast themes (*Geopolitical War-Room*, *Editorial Cream/Red Newspaper*, *Cyber-Tech Emerald*, *Split-Screen Versus/Bar Chart*, *Live Route Map Zoom*) + real moving video B-roll so every Short/Reel feels uniquely handcrafted.
+2. **Quality-First Single-Pass Render (`studio_v5.py`):** Approved strictly with zero quality compromise, higher creative density (moving video clips + animated charts + unique platform captions), and bug-free modular plumbing (NOT copy-paste content — every platform gets tailored hooks/captions).
+3. **3-Stage Verification + Mandatory Gate-3 "Real Viewer Persona" Audit:**
+   - **Gate-0:** Pre-render Visual Contact Sheet check (0 wasted renders).
+   - **Gate-1 & Gate-2:** Neutral Verifier Technical/Audio/Visual QA.
+   - **Gate-3 (New):** Independent **Real-Viewer Persona Agent** reviews YT Short, IG Reel/Cover, FB Reel, and X Thread strictly from an everyday scroller's eyes (2-second scroll-stop power, human authenticity, share/comment trigger) before publishing.
+4. **2-Way Engagement Velocity Engine:** Pinned First Comments on live Shorts (with Free Cheat-Sheet/Quiz funnel), 2–3 weekly YouTube Community Polls, and A/B hook-style telemetry.
+5. **5–6 Day Periodic Review Commission:** Every 5–6 days, conduct a full multi-dimensional process, viral-retention, and website-SEO review with Authority before locking the next upgrade wave.

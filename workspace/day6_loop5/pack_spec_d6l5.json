@@ -1,0 +1,33 @@
+{
+  "folder_name": "2026-12-27_Day6_Loop5",
+  "loop_prefix": "D6L5_",
+  "date": "2026-12-27",
+  "day_loop": "Day 6 • Loop 5 (Cycle #26 — Final 5/5)",
+  "title": "India's ₹20,000 Cr Bharat SMR 100 GW Nuclear Mission & 2,843 km Dedicated Freight Corridors",
+  "yt_video": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\Bharat-SMR-100GW-Nuclear-DFC-YT-Short-30fps.mp4",
+  "ig_video": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\Bharat-SMR-100GW-Nuclear-DFC-IG-Reel-30fps.mp4",
+  "fb_video": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\Bharat-SMR-100GW-Nuclear-DFC-FB-Reel-30fps.mp4",
+  "infographic": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\Bharat-SMR-100GW-V5-Emerald-IG-FB-Cover.png",
+  "store_pdf": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\BharatLens_D6L5_Bharat_SMR_100GW_Nuclear_DFC_Freight_2026.pdf",
+  "daily_brief": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\day6_loop5\\daily_brief_d6l5.md",
+  "changed_scripts": [
+    "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\day6_loop5\\build_d6l5_master.py",
+    "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\day6_loop5\\build_d6l5_assets.py"
+  ],
+  "links": [
+    {"platform": "YouTube Short (Scheduled 30 Dec 18:30 IST)", "url": "https://youtube.com/shorts/L8u7d3UIBJ8"},
+    {"platform": "Facebook Reel (Scheduled 31 Dec 19:30 IST)", "url": "https://www.facebook.com/reel/1843747950041662"},
+    {"platform": "Instagram Reel-Only (Scheduled 31 Dec 20:30 IST)", "url": "https://bharatlenshq.com/assets/social/d6l5_bharat_smr_v5_cover.png"},
+    {"platform": "X Thread via Buffer (Scheduled 31 Dec 18:30 IST)", "url": "https://x.com/BharatLens_HQ (Buffer ID: 6b30b51108ffecf39eced160)"},
+    {"platform": "Website Article #43 (Bharat SMR 100 GW Nuclear)", "url": "https://bharatlenshq.com/articles/india-20000-crore-bharat-smr-nuclear-energy-mission-100gw-2047/"},
+    {"platform": "Website Article #44 (2,843 km Dedicated Freight Corridors)", "url": "https://bharatlenshq.com/articles/india-2843km-dedicated-freight-corridors-wdfc-edfc-logistics-cost-2026/"},
+    {"platform": "HQ Store 6-Page Global PDF #11", "url": "https://bharatlenshq.com/notes/BharatLens_D6L5_Bharat_SMR_100GW_Nuclear_DFC_Freight_2026.pdf"}
+  ],
+  "screenshots": [
+    {"label": "V5 Cyber-Emerald IG/FB Cover (100 GW Bharat SMR)", "path": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\Bharat-SMR-100GW-V5-Emerald-IG-FB-Cover.png"},
+    {"label": "V5 Cyber-Emerald X Split Card (100 GW SMR + DFC)", "path": "C:\\Users\\HP\\.gemini\\antigravity\\scratch\\Project-Golden-Star\\workspace\\05_finished_good\\day6_loop5\\Bharat-SMR-100GW-V5-Emerald-X-Card.png"}
+  ],
+  "yt_title": "12× Nuclear Jump! India's ₹20,000 Cr Bharat SMR (100 GW) & 2,843 km DFC #Shorts",
+  "yt_tags": "Bharat SMR,100 GW Nuclear,Nuclear Energy India,Small Modular Reactor,Dedicated Freight Corridor,WDFC,EDFC,India Energy 2047,AI Data Center Power,India Logistics Cost,Make in India,BharatLens HQ,BARC,DAE,Shorts",
+  "script": "Scene 1: 12x Nuclear Jump to 100 GW (₹20,000 Cr Bharat SMR) | Scene 2: 8.1 GW -> 5 indigenous SMRs by 2033 | Scene 3: 24/7 zero-carbon power for AI & Steel | Scene 4: 2,843 km Dedicated Freight Corridors (100 km/h double-stack) | Scene 5: Logistics cost 13% -> 8% of GDP | Scene 6: 100 GW Green Hub CTA"
+}
