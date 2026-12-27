@@ -17,7 +17,7 @@ def main():
     ap.add_argument("--job-id", required=True, help="e.g. BharatLens_IG_D4L2_1600")
     ap.add_argument("--run-at", required=True, help="Local ISO time e.g. 2026-12-26T16:00:00")
     ap.add_argument("--reel-file", required=True)
-    ap.add_argument("--photo-url", required=True)
+    ap.add_argument("--photo-url", default="", help="Deprecated: Meta Rescue Rule bans duplicate static photo right after Reel")
     ap.add_argument("--caption-file", required=True)
     args = ap.parse_args()
 
@@ -36,8 +36,7 @@ with open(log, "a", encoding="utf-8") as lf:
     lf.write(f"=== TRIGGERED AT {{datetime.datetime.now().isoformat()}} ===\\n")
     r1 = subprocess.run([sys.executable, {META_PY!r}, "--ig-reel-file", {staged_mp4!r}, "--caption-file", {staged_cap!r}], capture_output=True, text=True)
     lf.write("IG_REEL_RC=" + str(r1.returncode) + "\\n" + r1.stdout + r1.stderr + "\\n")
-    r2 = subprocess.run([sys.executable, {META_PY!r}, "--ig-photo-url", {args.photo_url!r}, "--caption-file", {staged_cap!r}], capture_output=True, text=True)
-    lf.write("IG_PHOTO_RC=" + str(r2.returncode) + "\\n" + r2.stdout + r2.stderr + "\\n")
+    # Meta Rescue Rule (27 Dec 2026): ZERO duplicate static photo right after Reel (prevents Instagram spam-filter!)
     if r1.returncode == 0 and os.path.exists({staged_mp4!r}):
         os.remove({staged_mp4!r})
         lf.write("STAGED_MP4_CLEANED_OK\\n")

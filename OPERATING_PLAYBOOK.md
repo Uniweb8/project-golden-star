@@ -43,3 +43,26 @@
 - **Editorial Topic Selection:** Live-Trend First across Geopolitics/IR, Economy, Polity/Governance, Environment/Energy, Science/Tech, Defense/Space, and Ethics (flexible diversification safety guideline, not rigid mechanical rotation; Part 2/3 follow-ups allowed when a video goes viral).
 - **Reporting Format (CCS Conduct Rules 1964 Alignment):** Crisp, UPSC Answer-Writing style using headings, Markdown table-boxes, and concise bullets (zero unnecessary long paragraphs).
 - **Daily Email Monitoring:** Check master Gmail + `contact@`, `partnerships@`, `legal@bharatlenshq.com` aliases once daily (or multiple times on event days) and report Razorpay KYC / platform alerts factually.
+
+
+---
+
+## Day 6 Governance & Growth Rescue Amendments (27 Dec 2026 — Approved by Umang Kumar)
+
+### 1. Sovereign Pre-Approval Gate for All Gemini Chief Auditor Directives
+- **STRICT RULE:** NEVER auto-implement any recommendation or order from `02_From_Gemini_Orders\`!
+- Whenever Umang confirms Gemini has completed an audit/report, Antigravity MUST first:
+  1. Read the directive completely and cross-check every item against Umang's Sovereign Rules (`RULE_BOOK.md` & `OPERATING_PLAYBOOK.md`) for contradictions or rule-bypasses.
+  2. Present a clear **Table-Box Breakdown + Contradiction Check + Recommendations** to Umang.
+  3. Wait for Umang's explicit approval before implementing any change.
+
+### 2. Daily Live Telemetry Rule (24-Hour Feedback Loop)
+- Every active day, **at least ONE freshly upgraded video MUST be published LIVE immediately (same day)** — even if the day's scheduled slots are already full — so we get real 24-hour Retention, CTR, and View telemetry on our latest quality upgrades. Remaining videos of the day go into the spaced schedule queue.
+
+### 3. Meta Rescue Rule (Instagram & Facebook Anti-Spam Recovery)
+- **Instagram (`@bharatlens_hq`):** Max **1–2 Reels/day** spaced **8–12 hours apart**; **ZERO duplicate static photo posts** immediately after a Reel (`schedule_ig_local.py` permanently stripped of `--ig-photo-url`).
+- **Facebook (`Bharat Lens`):** Max **1–2 Reels/day** spaced **8–12 hours apart**; **ZERO external URLs** in main Reel captions.
+
+### 4. Antigravity X Growth Vault (Tom Crawshaw Hybrid Method — Option A, ₹0)
+- All 5 permanent context files live in `workspace/x_growth_vault/` (`01_bharatlens_viral_swipe_file.md`, `02_x_copy_principles.json`, `03_writing_principles.md`, `04_lead_magnet_templates.md`, `05_x_feedback_log.md`).
+- **Mandatory Workflow:** Read `x_growth_vault/` before drafting EVERY X thread; cap at **2–3 threads/day** (`0` hashtags, **ZERO URLs in Tweet 1**, link strictly in Tweet 2); publish **max 2×/week** Free/₹5 Executive Cheat-Sheet Lead Magnets driving traffic to `bharatlenshq.com/#store`.
