@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bharatlens-email-receipt",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "bharatlenshq.com/api/send-receipt",
+      "zone_name": "bharatlenshq.com"
+    },
+    {
+      "pattern": "bharatlenshq.com/api/submit-grievance",
+      "zone_name": "bharatlenshq.com"
+    },
+    {
+      "pattern": "bharatlenshq.com/api/chat",
+      "zone_name": "bharatlenshq.com"
+    }
+  ],
+  "send_email": [
+    {
+      "name": "EMAIL"
+    }
+  ]
+}

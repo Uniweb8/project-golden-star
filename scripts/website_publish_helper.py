@@ -24,7 +24,7 @@ SITEMAP_PATH = os.path.join(WEB_DIR, "sitemap.xml")
 BASE_URL = "https://bharatlenshq.com"
 
 
-def render_static_article_page(a: dict) -> str:
+def render_static_article_page(a: dict, all_articles: list = None) -> str:
     slug = a["id"]
     clean_url = f"{BASE_URL}/articles/{slug}/"
     spa_url = f"{BASE_URL}/#article/{slug}"
@@ -50,6 +50,8 @@ def render_static_article_page(a: dict) -> str:
         "publisher": {
             "@type": "Organization",
             "name": "BharatLens HQ",
+            "alternateName": ["BharatLens Headquarter", "Bharat Lens", "BharatLens"],
+            "knowsAbout": ["International News", "India Geopolitics", "Global Economy", "Indian Defense", "ISRO Space", "Infrastructure Intelligence", "World Affairs", "Policy Analysis"],
             "logo": {"@type": "ImageObject", "url": f"{BASE_URL}/assets/icon-512.png"}
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": clean_url},
@@ -70,6 +72,19 @@ def render_static_article_page(a: dict) -> str:
     )
     srcs_html = ", ".join(html.escape(str(x)) for x in a.get("sources", []))
 
+    # Internal Topic-Cluster SEO Linking (3 Related BharatLens Articles — boosts Google crawl depth & Discover!)
+    related_html = ""
+    if all_articles:
+        others = [x for x in all_articles if x.get("id") != slug]
+        same_cat = [x for x in others if x.get("category") == cat]
+        picks = (same_cat + [x for x in others if x not in same_cat])[:3]
+        if picks:
+            rcards = "".join(
+                f"<a class='rel-card' href='{BASE_URL}/articles/{x['id']}/'><div class='rel-cat'>{html.escape(str(x.get('category','Briefing')))}</div><div class='rel-t'>{html.escape(str(x.get('title','')))}</div></a>"
+                for x in picks
+            )
+            related_html = f"<section class='rel-wrap'><h2>Related BharatLens HQ Briefings</h2><div class='rel-grid'>{rcards}</div></section>"
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -78,6 +93,10 @@ def render_static_article_page(a: dict) -> str:
   <title>{html.escape(title)} | BharatLens HQ</title>
   <meta name="description" content="{html.escape(summary)}" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=6" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6" />
   <link rel="canonical" href="{clean_url}" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="BharatLens HQ" />
@@ -120,6 +139,12 @@ def render_static_article_page(a: dict) -> str:
     .btn{{display:inline-block;background:#0B5ED7;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;font-size:14px;}}
     .btn.alt{{background:#0B2545;}}
     .sources{{margin-top:18px;font-size:13px;color:#64748B;border-top:1px solid #E2E8F0;padding-top:12px;}}
+    .rel-wrap{{margin-top:26px;padding-top:18px;border-top:1px solid #E2E8F0;}}
+    .rel-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px;}}
+    .rel-card{{display:block;padding:14px;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:10px;text-decoration:none;color:#0B2545;}}
+    .rel-card:hover{{border-color:#0B5ED7;background:#EFF6FF;}}
+    .rel-cat{{font-size:11px;font-weight:800;color:#B45309;text-transform:uppercase;margin-bottom:4px;}}
+    .rel-t{{font-size:14px;font-weight:700;line-height:1.38;}}
     footer{{text-align:center;padding:24px;font-size:13px;color:#64748B;}}
   </style>
 </head>
@@ -129,7 +154,8 @@ def render_static_article_page(a: dict) -> str:
     <nav>
       <a href="{BASE_URL}/">All Reports</a>
       <a href="{BASE_URL}/store/">HQ Store &amp; PDFs</a>
-      <a href="{spa_url}">Interactive Poll &amp; Reader</a>
+      <a href="{spa_url}">Interactive View</a>
+      <a href="{BASE_URL}/grievance.html">Grievance</a>
       <a href="{BASE_URL}/contact.html">Contact</a>
     </nav>
   </header>
@@ -137,23 +163,25 @@ def render_static_article_page(a: dict) -> str:
     <article>
       <div class="kicker">{html.escape(cat)} &bull; {html.escape(series)} &bull; {html.escape(date_str)} &bull; {html.escape(read_time)}</div>
       <h1>{html.escape(title)}</h1>
-      {f'<div class="hi-sub">{html.escape(title_hi)}</div>' if title_hi else ''}
-      <div class="meta">By BharatLens HQ Research Desk &bull; Verified Primary-Source Briefing &bull; contact@bharatlenshq.com</div>
+      <div class="meta">By BharatLens HQ Research Desk &bull; Verified Primary-Source Global Intelligence &bull; contact@bharatlenshq.com</div>
       <img class="hero-img" src="{og_img}" alt="{html.escape(title)}" width="1280" height="720" loading="eager" />
       <p class="summary">{html.escape(summary)}</p>
       {stats_html}
       {secs_html}
       <div class="cta-box">
-        <div><strong>Download Print-Ready A4 UPSC Analysis Report PDF (&#8377;29)</strong><br/><span style="font-size:13px;color:#475569;">Includes verified data tables, Prelims MCQs &amp; Mains prompts.</span></div>
+        <div><strong>Download 6-Page Global Intelligence Dossier PDF (&#8377;19 Launch Offer — 35% OFF)</strong><br/><span style="font-size:13px;color:#475569;">Dual INR/USD analytics, inline SVG charts, Strategic Risk Radar &amp; 2030 ROI Forecast.</span></div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a class="btn" href="{BASE_URL}/store/">Open BharatLens HQ Store</a>
-          <a class="btn alt" href="{spa_url}">Open Interactive View &amp; Poll</a>
+          <a class="btn" href="{BASE_URL}/#store">Open BharatLens HQ Store</a>
+          <a class="btn alt" href="{spa_url}">Interactive View</a>
         </div>
       </div>
+      {related_html}
       <div class="sources"><strong>Primary Sources:</strong> {srcs_html or 'Official Government / PIB Releases'}</div>
     </article>
   </main>
   <footer>&copy; 2026 BharatLens HQ (bharatlenshq.com). All Rights Reserved. Protected under Indian Copyright Act, 1957.</footer>
+  <script src="/js/article-engage.js?v=1.0" defer></script>
+  <script src="/js/support-chatbot.js?v=1.0"></script>
 </body>
 </html>
 """
@@ -164,7 +192,7 @@ def render_static_store_page(products: list) -> str:
     for p in products:
         title = html.escape(str(p.get("shortTitle") or p.get("title", "")))
         summary = html.escape(str(p.get("summary", "")))
-        price = p.get("priceInr", 0)
+        price = p.get("priceInr", p.get("price", 0))
         price_lbl = "FREE" if p.get("isFree") or price == 0 else f"&#8377;{price}"
         cards += f"<div class='card'><h3>{title}</h3><p>{summary}</p><div class='price'>{price_lbl} &bull; <a href='{BASE_URL}/#store'>View in Interactive Store &rarr;</a></div></div>"
     return f"""<!DOCTYPE html>
@@ -172,8 +200,8 @@ def render_static_store_page(products: list) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BharatLens HQ Store — Official UPSC Analysis Report PDFs, Software &amp; Research</title>
-  <meta name="description" content="Browse official BharatLens HQ UPSC GS-II &amp; GS-III Analysis Report PDFs, software kits, and verified research dossiers." />
+  <title>BharatLens HQ Store — Global Intelligence Dossiers, Quick-Sheets &amp; Research PDFs</title>
+  <meta name="description" content="Browse official BharatLens HQ Global Intelligence Dossiers, ₹5 Executive Quick-Sheets, software kits, and verified research reports (Flat 35% OFF Launch Offer)." />
   <link rel="canonical" href="{BASE_URL}/store/" />
   <meta property="og:title" content="BharatLens HQ Store — Official Digital &amp; Print Storefront" />
   <meta property="og:description" content="Download verified A4 UPSC Analysis Report PDFs, software kits &amp; research dossiers." />
@@ -214,7 +242,7 @@ def rebuild_static_and_sitemap(articles: list, products: list = None):
         os.makedirs(slug_dir, exist_ok=True)
         out_html = os.path.join(slug_dir, "index.html")
         with open(out_html, "w", encoding="utf-8") as f:
-            f.write(render_static_article_page(a))
+            f.write(render_static_article_page(a, articles))
         generated.append(f"articles/{a['id']}/index.html")
 
     store_dir = os.path.join(WEB_DIR, "store")
@@ -233,6 +261,9 @@ def rebuild_static_and_sitemap(articles: list, products: list = None):
         f'  <url><loc>{BASE_URL}/refund-policy.html</loc><lastmod>{today}</lastmod><priority>0.5</priority><changefreq>monthly</changefreq></url>',
         f'  <url><loc>{BASE_URL}/shipping-policy.html</loc><lastmod>{today}</lastmod><priority>0.5</priority><changefreq>monthly</changefreq></url>',
         f'  <url><loc>{BASE_URL}/contact.html</loc><lastmod>{today}</lastmod><priority>0.6</priority><changefreq>monthly</changefreq></url>',
+        f'  <url><loc>{BASE_URL}/about.html</loc><lastmod>{today}</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>',
+        f'  <url><loc>{BASE_URL}/tools.html</loc><lastmod>{today}</lastmod><priority>0.8</priority><changefreq>weekly</changefreq></url>',
+        f'  <url><loc>{BASE_URL}/grievance.html</loc><lastmod>{today}</lastmod><priority>0.6</priority><changefreq>monthly</changefreq></url>',
     ]
     for a in articles:
         lines.append(
