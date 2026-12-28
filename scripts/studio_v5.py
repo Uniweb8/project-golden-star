@@ -354,9 +354,16 @@ def render_loop(spec_path):
     os.makedirs(work_dir, exist_ok=True)
     os.makedirs(out_dir, exist_ok=True)
 
+    # 30-35s Crisp Length & Hook Guardrail (Solution #3 — 28 Dec 2026)
+    spoken_chars = sum(len(s.get("spoken", "")) for s in spec["scenes"])
+    if spoken_chars > 580:
+        print(f"[GUARDRAIL WARN] Spoken chars = {spoken_chars} (>580 target for 30-35s viral loop!). Trim future scripts to 440-560 chars.", flush=True)
+
     bg_uris, g0_path = prepare_bgs_and_gate0(spec["bg_sources"], work_dir)
     print(f"[GATE-0] Contact sheet ready -> {g0_path}", flush=True)
     voice_wav, total_dur, meta_lines = synth_cartesia(spec["scenes"], work_dir, spec.get("voice", "anuj"))
+    if total_dur > 37.0:
+        print(f"[GUARDRAIL WARN] Duration = {total_dur:.2f}s (>35s viral target!).", flush=True)
     yt_wav = os.path.join(work_dir, "master_yt.wav")
     igfb_wav = os.path.join(work_dir, "master_igfb.wav")
     bf = spec.get("bgm_freq", 110.0)
@@ -391,6 +398,29 @@ def render_loop(spec_path):
     proc.stdin.close()
     if proc.wait() != 0:
         raise RuntimeError("YT FFmpeg render failed")
+
+    # Solution #2: Optional Real Moving Video B-Roll Hook (Scene 1 / 0-5s) — overlays crisp HUD onto real moving MP4!
+    hook_video = spec.get("hook_video_bg", "")
+    if hook_video and os.path.exists(hook_video):
+        s1_end = meta_lines[0]["end"]
+        raw_yt = yt_mp4.replace(".mp4", "_prehook.mp4")
+        os.replace(yt_mp4, raw_yt)
+        fc = (
+            f"[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,trim=0:{s1_end:.3f},setpts=PTS-STARTPTS,eq=brightness=-0.12:contrast=1.12[hv];"
+            f"[1:v]trim=0:{s1_end:.3f},setpts=PTS-STARTPTS[hud];"
+            f"[hv][hud]blend=all_mode=screen:all_opacity=0.82[s1];"
+            f"[1:v]trim={s1_end:.3f},setpts=PTS-STARTPTS[rest];"
+            f"[s1][rest]concat=n=2:v=1:a=0,format=yuv420p[vout]"
+        )
+        subprocess.run([
+            "ffmpeg", "-y", "-v", "warning", "-stream_loop", "-1", "-i", hook_video, "-i", raw_yt,
+            "-filter_complex", fc, "-map", "[vout]", "-map", "1:a:0",
+            "-c:v", "libx264", "-preset", "veryfast", "-b:v", "12M", "-maxrate", "14M", "-bufsize", "24M",
+            "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_trc", "bt709", "-color_primaries", "bt709",
+            "-r", "30", "-c:a", "copy", "-movflags", "+faststart", "-shortest", yt_mp4
+        ], check=True)
+        os.remove(raw_yt)
+        print(f"[MOTION HOOK] Real moving video B-roll composited for 0–{s1_end:.2f}s!", flush=True)
 
     for tag, dst in [("IG", ig_mp4), ("FB", fb_mp4)]:
         subprocess.run([
