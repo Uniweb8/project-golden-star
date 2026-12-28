@@ -80,3 +80,8 @@
    - **Gate-3 (New):** Independent **Real-Viewer Persona Agent** reviews YT Short, IG Reel/Cover, FB Reel, and X Thread strictly from an everyday scroller's eyes (2-second scroll-stop power, human authenticity, share/comment trigger) before publishing.
 4. **2-Way Engagement Velocity Engine:** Pinned First Comments on live Shorts (with Free Cheat-Sheet/Quiz funnel), 2–3 weekly YouTube Community Polls, and A/B hook-style telemetry.
 5. **5–6 Day Periodic Review Commission:** Every 5–6 days, conduct a full multi-dimensional process, viral-retention, and website-SEO review with Authority before locking the next upgrade wave.
+6. **Monday & Thursday Long-Form YouTube Charter (Locked 28 Dec 2026 by Sovereign Authority):**
+   - **Cadence:** Publish **1 Long-Form 16:9 HD YouTube Video (`1920×1080`) every Monday & Thursday** (Direct Public on launch day).
+   - **Duration Ramp:** Minimum **5 minutes**, launch target **6–12 minutes** (scale progressively to **12 → 15 → 20 minutes** as long-form reach grows; 1-hour documentaries reserved for rare landmark events).
+   - **Thumbnail Mandate:** High-craft custom **`1280×720`** HD thumbnail with bold visual storytelling, high contrast, and crisp 3–5 word curiosity hook.
+   - **Credit Discipline:** Monitor Cartesia monthly free credits (resets 1st of month) so Long-Form + Daily Loops stay comfortably within budget.

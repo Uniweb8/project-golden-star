@@ -153,10 +153,10 @@ def render_static_article_page(a: dict, all_articles: list = None) -> str:
     <a class="brand" href="{BASE_URL}/">BharatLens HQ</a>
     <nav>
       <a href="{BASE_URL}/">All Reports</a>
-      <a href="{BASE_URL}/store/">HQ Store &amp; PDFs</a>
-      <a href="{spa_url}">Interactive View</a>
+      <a href="{BASE_URL}/tracker.html">Live Tracker</a>
+      <a href="{BASE_URL}/compare.html">India vs World</a>
+      <a href="{BASE_URL}/store/">HQ Store &amp; Kits</a>
       <a href="{BASE_URL}/grievance.html">Grievance</a>
-      <a href="{BASE_URL}/contact.html">Contact</a>
     </nav>
   </header>
   <main>
@@ -255,6 +255,8 @@ def rebuild_static_and_sitemap(articles: list, products: list = None):
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
         f'  <url><loc>{BASE_URL}/</loc><lastmod>{today}</lastmod><priority>1.0</priority><changefreq>daily</changefreq></url>',
+        f'  <url><loc>{BASE_URL}/tracker.html</loc><lastmod>{today}</lastmod><priority>0.95</priority><changefreq>daily</changefreq></url>',
+        f'  <url><loc>{BASE_URL}/compare.html</loc><lastmod>{today}</lastmod><priority>0.95</priority><changefreq>weekly</changefreq></url>',
         f'  <url><loc>{BASE_URL}/store/</loc><lastmod>{today}</lastmod><priority>0.9</priority><changefreq>daily</changefreq></url>',
         f'  <url><loc>{BASE_URL}/privacy-policy.html</loc><lastmod>{today}</lastmod><priority>0.5</priority><changefreq>monthly</changefreq></url>',
         f'  <url><loc>{BASE_URL}/terms-and-conditions.html</loc><lastmod>{today}</lastmod><priority>0.5</priority><changefreq>monthly</changefreq></url>',
@@ -290,7 +292,7 @@ def main():
 
     added_articles = []
     added_products = []
-    files_to_add = ["sitemap.xml", "articles", "store"]
+    files_to_add = ["sitemap.xml", "articles", "store", "notes", "kits", "assets/covers"]
 
     if args.articles_json:
         with open(args.articles_json, "r", encoding="utf-8") as f:

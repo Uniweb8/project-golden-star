@@ -64,6 +64,8 @@ def main():
     parser.add_argument("--category", default="27", help="YouTube categoryId (27 = Education, 28 = Science & Tech)")
     parser.add_argument("--lang", default="hi", help="Default audio/video language (hi = Hindi)")
     parser.add_argument("--privacy", default="unlisted", choices=["public", "unlisted", "private"])
+    parser.add_argument("--publish-at", default="", help="Optional ISO-8601 schedule time (e.g. 2026-12-25T20:30:00+05:30); forces privacy=private")
+    parser.add_argument("--thumbnail", default="", help="Optional path to custom 1280x720 thumbnail JPG/PNG")
     args = parser.parse_args()
 
     yt = get_service()
@@ -96,6 +98,13 @@ def main():
 
     tags = [t.strip() for t in args.tags.split(",") if t.strip()]
 
+    status_obj = {
+        "privacyStatus": "private" if args.publish_at else args.privacy,
+        "selfDeclaredMadeForKids": False,
+    }
+    if args.publish_at:
+        status_obj["publishAt"] = args.publish_at
+
     body = {
         "snippet": {
             "title": args.title[:100],
@@ -105,10 +114,7 @@ def main():
             "defaultLanguage": args.lang,
             "defaultAudioLanguage": args.lang,
         },
-        "status": {
-            "privacyStatus": args.privacy,
-            "selfDeclaredMadeForKids": False,
-        },
+        "status": status_obj,
     }
 
     media = MediaFileUpload(args.file, mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
@@ -122,10 +128,20 @@ def main():
             print(f"Progress: {int(status.progress() * 100)}%")
 
     vid_id = response["id"]
+    thumb_status = "NONE"
+    if args.thumbnail and os.path.exists(args.thumbnail):
+        try:
+            mime = "image/png" if args.thumbnail.lower().endswith(".png") else "image/jpeg"
+            yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(args.thumbnail, mimetype=mime)).execute()
+            thumb_status = "SET_OK"
+        except Exception as te:
+            thumb_status = f"THUMB_WARN: {te}"
     print(json.dumps({
         "status": "UPLOADED",
         "video_id": vid_id,
+        "thumbnail": thumb_status,
         "studio_edit_url": f"https://studio.youtube.com/video/{vid_id}/edit",
+        "watch_url": f"https://www.youtube.com/watch?v={vid_id}",
         "shorts_url": f"https://youtube.com/shorts/{vid_id}",
         "privacyStatus": response.get("status", {}).get("privacyStatus"),
     }, ensure_ascii=False, indent=2))

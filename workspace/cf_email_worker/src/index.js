@@ -5,7 +5,7 @@ export default {
     const allowed = origin === "https://bharatlenshq.com" || origin === "https://www.bharatlenshq.com" || origin.endsWith(".bharatlens-web.pages.dev");
     const corsHeaders = {
       "Access-Control-Allow-Origin": allowed ? origin : "https://bharatlenshq.com",
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
       "Content-Type": "application/json",
     };
@@ -13,8 +13,87 @@ export default {
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: corsHeaders });
     }
+
+    // ROUTE 5: SUNDAY BRIEF STATS (GET /api/brief-stats — zero PII)
+    if (request.method === "GET" && url.pathname.endsWith("/brief-stats")) {
+      try {
+        let count = 0;
+        if (env.SUNDAY_BRIEF_KV) {
+          const list = await env.SUNDAY_BRIEF_KV.list({ prefix: "sub:" });
+          count = (list.keys || []).length;
+        }
+        return new Response(JSON.stringify({ ok: true, subscribersCount: count }), { status: 200, headers: corsHeaders });
+      } catch (err) {
+        return new Response(JSON.stringify({ ok: false, error: String(err && err.message || err) }), { status: 500, headers: corsHeaders });
+      }
+    }
+
     if (request.method !== "POST") {
       return new Response(JSON.stringify({ ok: false, error: "Method not allowed" }), { status: 405, headers: corsHeaders });
+    }
+
+    // ROUTE 4: BHARATLENS SUNDAY INTELLIGENCE BRIEF (/api/subscribe-brief — Cloudflare KV ₹0/mo + Welcome Email)
+    if (url.pathname.endsWith("/subscribe-brief")) {
+      try {
+        const b = await request.json();
+        const email = String(b.email || "").trim().toLowerCase().slice(0, 140);
+        const name = String(b.name || "BharatLens HQ Reader").trim().slice(0, 80);
+        const topic = String(b.topic || "All Strategic Briefings").trim().slice(0, 80);
+        const source = String(b.source || "website").trim().slice(0, 60);
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          return new Response(JSON.stringify({ ok: false, error: "Please enter a valid email address." }), { status: 400, headers: corsHeaders });
+        }
+
+        let alreadySubscribed = false;
+        if (env.SUNDAY_BRIEF_KV) {
+          const key = "sub:" + email;
+          const existing = await env.SUNDAY_BRIEF_KV.get(key);
+          if (existing) alreadySubscribed = true;
+          await env.SUNDAY_BRIEF_KV.put(key, JSON.stringify({
+            email, name, topic, source,
+            subscribedAt: existing ? (JSON.parse(existing).subscribedAt || new Date().toISOString()) : new Date().toISOString(),
+            updatedAt: new Date().toISOString(),
+            active: true,
+          }));
+        }
+
+        if (!alreadySubscribed) {
+          const welcomeHtml = `
+            <div style="font-family:Arial,Helvetica,sans-serif;max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;">
+              <div style="background:#0B2545;color:#ffffff;padding:22px 24px;">
+                <div style="font-size:11.5px;letter-spacing:1.4px;color:#FACC15;font-weight:700;">BHARAT LENS HQ • SUNDAY INTELLIGENCE BRIEF</div>
+                <h2 style="margin:6px 0 0;font-size:21px;">Welcome to India's Primary-Source Strategic Briefing!</h2>
+              </div>
+              <div style="padding:24px;color:#0F172A;line-height:1.65;">
+                <p style="margin-top:0;">Hello ${name},</p>
+                <p>You are officially subscribed to the <strong>BharatLens Sunday Intelligence Brief</strong> — 1 crisp 3-minute verified briefing every Sunday morning covering India's Space, Defense, Infrastructure, Energy &amp; Geopolitics.</p>
+                <div style="background:#ECFDF5;border:1.5px solid #10B981;border-radius:10px;padding:16px;margin:18px 0;">
+                  <div style="font-weight:800;color:#065F46;font-size:14px;margin-bottom:8px;">🎁 YOUR INSTANT FREE ANALYST RESOURCES:</div>
+                  <ul style="margin:0;padding-left:18px;font-size:14px;">
+                    <li style="margin-bottom:6px;"><a href="https://bharatlenshq.com/notes/BLHQ-SAMPLE-PREVIEW.pdf" style="color:#0B5ED7;font-weight:700;">Download Free 2-Page Sample Study Dossier (PDF)</a></li>
+                    <li style="margin-bottom:6px;"><a href="https://bharatlenshq.com/tracker.html" style="color:#0B5ED7;font-weight:700;">Explore Live India Megaprojects Tracker (26+ Projects + Free CSV)</a></li>
+                    <li><a href="https://bharatlenshq.com/compare.html" style="color:#0B5ED7;font-weight:700;">Use India vs. World Strategic Comparator (1-Click Share PNG)</a></li>
+                  </ul>
+                </div>
+                <p style="font-size:12.5px;color:#475569;">Selected Interest: <strong>${topic}</strong> • Zero spam, unsubscribe anytime by replying to contact@bharatlenshq.com.</p>
+                <p style="font-size:12px;color:#64748B;border-top:1px solid #e2e8f0;padding-top:12px;">BharatLens HQ • https://bharatlenshq.com • Primary-Source Verified Research</p>
+              </div>
+            </div>`;
+          const welcomeText = `Welcome to the BharatLens Sunday Intelligence Brief!\n\nFree Sample PDF: https://bharatlenshq.com/notes/BLHQ-SAMPLE-PREVIEW.pdf\nLive Megaprojects Tracker: https://bharatlenshq.com/tracker.html\nIndia vs World Comparator: https://bharatlenshq.com/compare.html\n\nEvery Sunday morning: 1 crisp 3-minute verified briefing. Support: contact@bharatlenshq.com`;
+          await env.EMAIL.send({
+            from: { email: "orders@bharatlenshq.com", name: "BharatLens Sunday Brief" },
+            to: email,
+            subject: "Welcome to BharatLens Sunday Intelligence Brief + Free Sample PDF",
+            html: welcomeHtml,
+            text: welcomeText,
+          });
+        }
+
+        return new Response(JSON.stringify({ ok: true, alreadySubscribed }), { status: 200, headers: corsHeaders });
+      } catch (err) {
+        return new Response(JSON.stringify({ ok: false, error: String(err && err.message || err) }), { status: 500, headers: corsHeaders });
+      }
     }
 
     // ROUTE 3: AI SUPPORT CHATBOT (/api/chat — Gemini 2.5 Flash, Auto-Language, Encrypted Secret!)
@@ -36,9 +115,15 @@ CRITICAL RULES:
 2. CLEAN POINT-WISE DESIGN: Keep replies concise, warm, structured with short headings and bullet points (- or •). Never write long walls of text.
 3. PLATFORM KNOWLEDGE (100% ACCURATE):
    - Brand: BharatLens HQ (https://bharatlenshq.com) — Independent Indian Geopolitics, Economy, Defense, Space & Infrastructure intelligence platform.
+   - Free Interactive Strategic Tools (₹0):
+     * Live India Megaprojects Tracker (26+ Projects + Free CSV): https://bharatlenshq.com/tracker.html
+     * India vs. World Comparator (1-Click Share PNG): https://bharatlenshq.com/compare.html
+     * India Macro Budget Converter (₹ Cr ⇄ $ USD B): https://bharatlenshq.com/tools.html
+     * Free Weekly Sunday Intelligence Brief (Email): https://bharatlenshq.com/#home-lead-banner
    - Store Offers (🔥 Flat 35% OFF Launch Offer active!):
-     * ₹5 Starter Edition: "India 2026 Strategic Quick-Sheet" (1-Page Executive Cheat-Sheet covering India's top 8 flagship programs) — https://bharatlenshq.com/#store
-     * ₹19 Global Intelligence Dossiers (6-Page Economist-grade PDFs, down from ₹29/₹99): Great Nicobar Mega Port & RBI $700B Forex (#07), Ganga Expressway & Biopharma SHAKTI (#06), IndiaAI Mission ₹65/hr GPUs & Vadhavan Port (#05), Hydrogen Train (#04), etc.
+     * ₹1 Reader Trial PDF & ₹5 Executive Quick-Sheet Starter Edition
+     * ₹19 Global Intelligence Dossiers (6-Page PDFs — all existing PDF notes remain live!)
+     * ₹29 4-File Time-Saver Research Kits (6-Page PDF + HD Poster PNG + Excel CSV Dataset + 5-Slide Executive Deck ZIP) — https://bharatlenshq.com/#store
    - 3-Tier Checkout System (Live Razorpay PCI-DSS — ₹0 fee on Bank UPI!):
      1) Very Quick Payment (Default for PDFs): No login, no email needed -> instant Auto-Download + On-Screen Download/View button.
      2) Quick Payment (Name + Email): No registration needed -> Auto-Download + On-Screen button + automatic email from orders@bharatlenshq.com.

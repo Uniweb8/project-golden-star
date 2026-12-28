@@ -4,6 +4,12 @@
   "main": "src/index.js",
   "compatibility_date": "2026-01-01",
   "workers_dev": false,
+  "kv_namespaces": [
+    {
+      "binding": "SUNDAY_BRIEF_KV",
+      "id": "abfcacfc5d8247429581a835cc910940"
+    }
+  ],
   "routes": [
     {
       "pattern": "bharatlenshq.com/api/send-receipt",
@@ -15,6 +21,14 @@
     },
     {
       "pattern": "bharatlenshq.com/api/chat",
+      "zone_name": "bharatlenshq.com"
+    },
+    {
+      "pattern": "bharatlenshq.com/api/subscribe-brief",
+      "zone_name": "bharatlenshq.com"
+    },
+    {
+      "pattern": "bharatlenshq.com/api/brief-stats",
       "zone_name": "bharatlenshq.com"
     }
   ],
