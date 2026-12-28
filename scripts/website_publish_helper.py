@@ -93,6 +93,9 @@ def render_static_article_page(a: dict, all_articles: list = None) -> str:
   <title>{html.escape(title)} | BharatLens HQ</title>
   <meta name="description" content="{html.escape(summary)}" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
+  <!-- Google Analytics 4 (GA4) — BharatLens HQ Web (Real Human & Enhanced Measurement) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z95RZBN94"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1Z95RZBN94');</script>
   <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=6" />
   <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=6" />
@@ -203,6 +206,9 @@ def render_static_store_page(products: list) -> str:
   <title>BharatLens HQ Store — Global Intelligence Dossiers, Quick-Sheets &amp; Research PDFs</title>
   <meta name="description" content="Browse official BharatLens HQ Global Intelligence Dossiers, ₹5 Executive Quick-Sheets, software kits, and verified research reports (Flat 35% OFF Launch Offer)." />
   <link rel="canonical" href="{BASE_URL}/store/" />
+  <!-- Google Analytics 4 (GA4) — BharatLens HQ Web -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1Z95RZBN94"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1Z95RZBN94');</script>
   <meta property="og:title" content="BharatLens HQ Store — Official Digital &amp; Print Storefront" />
   <meta property="og:description" content="Download verified A4 UPSC Analysis Report PDFs, software kits &amp; research dossiers." />
   <meta property="og:url" content="{BASE_URL}/store/" />

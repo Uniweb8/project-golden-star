@@ -20,6 +20,10 @@
   - **Loop 5 (`Cycle #31` — GIFT City IFSC $100B Assets & 450 Leased Aircraft | `versus_split`, Gate-3 `9.0/10`):** YT Short `eVOk_KR3WOo` (`1 Jan 18:30`), FB `2035915903745514` (`3 Jan 12:30`), IG `BharatLens_IG_D7L5_0930` (`3 Jan 09:30`), X Local Scheduler `BharatLens_X_D7L5` (`3 Jan 12:30`), Web `#53–#54` (**`54` Total Articles / `55` Static SEO Pages!**) + PDF #16 + 4-File Kit.
   - All 5 loops synced via Step 14 to Desktop, 5TB Drive & Gemini Bridge.
 - **Built `scripts/schedule_x_local.py`:** Automatic `₹0` Windows Task Scheduler fallback for X threads whenever Buffer Free's `10/10` queue is full.
+- **Viral Solutions #1–#4 & Real-Human GA4 Analytics Live (`0105386`, `d3bfc4b`):**
+  - Locked **Zero Morning YT Slots** (`08:30–10:30 AM IST` banned) + **Option A (`3` Peak Uploads/Day: `12:30 PM`, `05:30 PM`, `08:30 PM IST`; Mon/Thu = 2 Shorts + 1 Long Video)**.
+  - Added Real Moving Video Hook support (`hook_video_bg`) + `30–35s` crisp duration guardrail in `scripts/studio_v5.py`.
+  - Created official **Google Analytics 4 (`BharatLens HQ Web`, Measurement ID `G-1Z95RZBN94`, Property `571804714`)** on Master Gmail with **Enhanced Measurement ON** (Scroll Depth, Outbound Clicks, File Downloads, Real Human vs Bot Filter) and deployed across all **67 HTML pages** (`d3bfc4b`) + `website_publish_helper.py`!
 - **Cartesia Free Credits Remaining:** ~`4,400` chars safely remaining for `29–31 Dec` before fresh `20,000` reset on `1 Jan 2027`.
 
 ## Changed Files

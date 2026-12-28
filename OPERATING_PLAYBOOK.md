@@ -86,6 +86,8 @@
    - **Thumbnail Mandate:** High-craft custom **`1280×720`** HD thumbnail with bold visual storytelling, high contrast, and crisp 3–5 word curiosity hook.
    - **Credit Discipline:** Monitor Cartesia monthly free credits (resets 1st of month) so Long-Form + Daily Loops stay comfortably within budget.
 7. **Day 7 Viral Breakout Rules (Locked 28 Dec 2026 by Sovereign Authority — Solutions #1, #2 & #3):**
-   - **ZERO Morning YouTube Slots (`08:30–10:30 AM IST` BANNED):** All YouTube Shorts (including Daily Live Tests) publish strictly in proven Peak Windows: **`12:30 PM`, `17:30–18:30 PM`, and `20:30 PM IST`**.
+   - **ZERO Morning YouTube Slots (`08:30–10:30 AM IST` BANNED):** All YouTube Shorts (including Daily Live Tests) publish strictly in proven Peak Windows: **`12:30 PM`, `17:30 PM`, and `20:30 PM IST`**.
+   - **Option A Locked — Max 3 Public YouTube Uploads/Day (28 Dec 2026):** Strictly **`3` peak uploads/day (`12:30 PM`, `05:30 PM`, `08:30 PM IST`)** on normal days, and **`2 Shorts + 1 Long Video = 3 total`** on Mondays & Thursdays — staying cleanly inside YouTube's official 3-notification/24h cap while maximizing viral tickets without self-cannibalization.
+   - **Real Human Web Telemetry Mandate (28 Dec 2026):** Always separate **Real Human Visitors (GA4 + GSC Organic + India Pageviews)** from **Bot/Crawler Requests (Cloudflare)** in every daily progress report.
    - **Real Moving Video B-Roll Hook (Frame 0–3s):** `studio_v5.py` supports real moving MP4 video B-roll (`video_bg`) + kinetic 0–1.5s motion to push `Stayed-to-Watch` from `48%` → **`70%+`**.
    - **Crisp `30–35s` Shorts Length & "Chai-Tapri" 0-Second Hook:** Keep total spoken Hindi script tightly within **`440–560 chars`** (`30–35s` target) with everyday curiosity/contrast hooks (zero policy jargon on Frame 0).
