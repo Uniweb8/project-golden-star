@@ -87,7 +87,7 @@ def publish_loop(cfg_path):
     ])
     results["instagram"] = {"rc": rc, "out": out[-400:]}
 
-    # 5. X Thread via Buffer Free (0 hashtags, 0 URL in Tweet 1!)
+    # 5. X Thread via Buffer Free (with automatic Local Task Scheduler fallback if 10/10 Buffer Free slots full!)
     x_json_file = os.path.join(cfg["work_dir"], "x_thread.json")
     open(x_json_file, "w", encoding="utf-8").write(json.dumps(cfg["x_thread"], ensure_ascii=False, indent=2))
     rc, out, err = run_step("BUFFER_X", [
@@ -96,6 +96,14 @@ def publish_loop(cfg_path):
         "--mode", "customScheduled",
         "--due-at", cfg["x_due_at"],
     ])
+    if "LimitReachedError" in (out or ""):
+        x_job = f"BharatLens_X_{cfg['loop_prefix']}"
+        rc, out, err = run_step("X_LOCAL_FALLBACK", [
+            PY, os.path.join(SCRIPTS, "schedule_x_local.py"),
+            "--job-id", x_job,
+            "--run-at", cfg["x_due_at"][:19],
+            "--thread-json", x_json_file,
+        ])
     results["x_buffer"] = {"rc": rc, "out": out[-400:]}
 
     # 6. Step 14 Research Dept + Gemini Bridge Sync
